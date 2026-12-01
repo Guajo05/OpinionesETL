@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using OpinionesETL.Application.Interfaces;
-using OpinionesETL.Infrastructure.Staging;
 using OpinionesETL.Infrastructure.Loaders;
+using OpinionesETL.Infrastructure.Staging;
 
 namespace OpinionesETL.Worker;
 
@@ -11,6 +11,7 @@ public sealed class EtlWorker : BackgroundService
     private readonly IEnumerable<IExtractor> _extractors;
     private readonly StagingWriter _stagingWriter;
     private readonly DimensionLoader _dimensionLoader;
+    private readonly FactLoader _factLoader;
     private readonly IHostApplicationLifetime _lifetime;
 
     public EtlWorker(
@@ -18,23 +19,25 @@ public sealed class EtlWorker : BackgroundService
         IEnumerable<IExtractor> extractors,
         StagingWriter stagingWriter,
         DimensionLoader dimensionLoader,
+        FactLoader factLoader,
         IHostApplicationLifetime lifetime)
     {
         _logger = logger;
         _extractors = extractors;
         _stagingWriter = stagingWriter;
         _dimensionLoader = dimensionLoader;
+        _factLoader = factLoader;
         _lifetime = lifetime;
     }
 
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
         var totalStopwatch = Stopwatch.StartNew();
-        _logger.LogInformation("=== INICIANDO PROCESO DE EXTRACCIÓN ETL ===");
+        _logger.LogInformation("=== INICIANDO PROCESO ETL COMPLETO ===");
 
         try
         {
-            // 1. EXTRACCIÓN
+            _logger.LogInformation("--- FASE 1: EXTRACCIÓN ---");
             var extractionTasks = _extractors.Select(async extractor =>
             {
                 _logger.LogInformation("Iniciando extractor: {Source}", extractor.SourceName);
@@ -48,20 +51,23 @@ public sealed class EtlWorker : BackgroundService
             });
 
             var allResults = await Task.WhenAll(extractionTasks);
-            totalStopwatch.Stop();
 
             var totalRecords = allResults.SelectMany(r => r).Sum(r => r.Count);
-            _logger.LogInformation("=== EXTRACCIÓN COMPLETADA ===");
-            _logger.LogInformation("Total de conjuntos de datos extraídos: {Sets}", allResults.SelectMany(r => r).Count());
-            _logger.LogInformation("Total de registros extraídos: {TotalRecords}", totalRecords);
-            _logger.LogInformation("Tiempo total del proceso: {Elapsed} ms", totalStopwatch.ElapsedMilliseconds);
+            _logger.LogInformation("Extracción finalizada: {TotalRecords} registros en {Elapsed} ms",
+                totalRecords, totalStopwatch.ElapsedMilliseconds);
 
-            // 2. CARGA (LOAD)
+            _logger.LogInformation("--- FASE 2: CARGA DE DIMENSIONES ---");
             await _dimensionLoader.LoadDimensionsAsync(stoppingToken);
+
+            _logger.LogInformation("--- FASE 3: CARGA DE HECHOS ---");
+            await _factLoader.LoadFactsAsync(stoppingToken);
+
+            totalStopwatch.Stop();
+            _logger.LogInformation("=== PROCESO ETL COMPLETADO EN {Elapsed} ms ===", totalStopwatch.ElapsedMilliseconds);
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Error crítico durante el proceso de ETL");
+            _logger.LogError(ex, "Error crítico durante el proceso ETL");
         }
         finally
         {

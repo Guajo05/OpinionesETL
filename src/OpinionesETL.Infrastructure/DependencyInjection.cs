@@ -1,19 +1,19 @@
-﻿using Microsoft.Extensions.Configuration; // <-- NUEVO
+﻿using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using OpinionesETL.Application.Configuration;
 using OpinionesETL.Application.Interfaces;
 using OpinionesETL.Infrastructure.Extractors;
-using OpinionesETL.Infrastructure.Loaders; // <-- NUEVO
+using OpinionesETL.Infrastructure.Loaders;
 using OpinionesETL.Infrastructure.Staging;
 
 namespace OpinionesETL.Infrastructure;
 
 public static class DependencyInjection
 {
-    public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration) // <-- Agregamos IConfiguration
+    public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration)
     {
-        // ... (Tu configuración de HttpClient se queda igual) ...
         services.AddHttpClient(ApiExtractor.HttpClientName, (sp, client) =>
         {
             var options = sp.GetRequiredService<IOptions<ApiSourceOptions>>().Value;
@@ -29,15 +29,23 @@ public static class DependencyInjection
         services.AddSingleton<IExtractor, CsvExtractor>();
         services.AddSingleton<IExtractor, DatabaseExtractor>();
         services.AddSingleton<IExtractor, ApiExtractor>();
+
         services.AddSingleton<StagingWriter>();
 
-        // NUEVO REGISTRO PARA EL LOADER
         services.AddSingleton<DimensionLoader>(sp =>
         {
-            var logger = sp.GetRequiredService<Microsoft.Extensions.Logging.ILogger<DimensionLoader>>();
+            var logger = sp.GetRequiredService<ILogger<DimensionLoader>>();
             var connString = configuration["Sources:DataWarehouse:ConnectionString"]
                 ?? "Server=(localdb)\\MSSQLLocalDB;Database=OpinionesDW;Trusted_Connection=True;TrustServerCertificate=True";
             return new DimensionLoader(connString, logger);
+        });
+
+        services.AddSingleton<FactLoader>(sp =>
+        {
+            var logger = sp.GetRequiredService<ILogger<FactLoader>>();
+            var connString = configuration["Sources:DataWarehouse:ConnectionString"]
+                ?? "Server=(localdb)\\MSSQLLocalDB;Database=OpinionesDW;Trusted_Connection=True;TrustServerCertificate=True";
+            return new FactLoader(connString, logger);
         });
 
         return services;
