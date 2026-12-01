@@ -1,5 +1,4 @@
-﻿using System.Globalization;
-using System.Text.Json;
+﻿using System.Text.Json;
 using Microsoft.Data.SqlClient;
 using Microsoft.Extensions.Logging;
 using OpinionesETL.Domain.Models;
@@ -12,11 +11,10 @@ public sealed class FactLoader
     private readonly string _connectionString;
     private readonly ILogger<FactLoader> _logger;
 
-    // Diccionarios para mapear los IDs de origen a los IDs del DW
-    private Dictionary<string, int> _dictClientes = new();
-    private Dictionary<string, int> _dictProductos = new();
-    private Dictionary<string, int> _dictFuentes = new();
-    private Dictionary<string, int> _dictClasificaciones = new();
+    private readonly Dictionary<int, int> _dictClientes = new();
+    private readonly Dictionary<int, int> _dictProductos = new();
+    private readonly Dictionary<string, int> _dictFuentes = new();
+    private readonly Dictionary<string, int> _dictClasificaciones = new();
 
     public FactLoader(string connectionString, ILogger<FactLoader> logger)
     {
@@ -31,13 +29,11 @@ public sealed class FactLoader
         await using var connection = new SqlConnection(_connectionString);
         await connection.OpenAsync(cancellationToken);
 
-        // 1. Cargar Dimensiones en Memoria para no saturar la BD
         await LoadDictionariesAsync(connection, cancellationToken);
 
         var stagingFolder = PathResolver.Resolve("data/staging");
         int totalInsertados = 0;
 
-        // 2. Procesar los diferentes archivos del Staging
         totalInsertados += await ProcessFileAsync(connection, Path.Combine(stagingFolder, "db_web_reviews.json"), "Web", "Web", cancellationToken);
         totalInsertados += await ProcessFileAsync(connection, Path.Combine(stagingFolder, "api_social_comments.json"), "Red Social", "Social", cancellationToken);
         totalInsertados += await ProcessFileAsync(connection, Path.Combine(stagingFolder, "csv_surveys.json"), "CSV", "Encuesta", cancellationToken);
@@ -47,23 +43,20 @@ public sealed class FactLoader
 
     private async Task LoadDictionariesAsync(SqlConnection connection, CancellationToken ct)
     {
-        // Clientes
         await using (var cmd = new SqlCommand("SELECT IdClienteOrigen, IdCliente FROM Dim_Cliente WHERE IdClienteOrigen IS NOT NULL", connection))
         await using (var reader = await cmd.ExecuteReaderAsync(ct))
         {
             while (await reader.ReadAsync(ct))
-                _dictClientes[reader.GetInt32(0).ToString()] = reader.GetInt32(1);
+                _dictClientes[reader.GetInt32(0)] = reader.GetInt32(1);
         }
 
-        // Productos
         await using (var cmd = new SqlCommand("SELECT IdProductoOrigen, IdProducto FROM Dim_Producto", connection))
         await using (var reader = await cmd.ExecuteReaderAsync(ct))
         {
             while (await reader.ReadAsync(ct))
-                _dictProductos[reader.GetInt32(0).ToString()] = reader.GetInt32(1);
+                _dictProductos[reader.GetInt32(0)] = reader.GetInt32(1);
         }
 
-        // Fuentes (Clave: "TipoFuente|Canal")
         await using (var cmd = new SqlCommand("SELECT TipoFuente, Canal, IdFuente FROM Dim_Fuente", connection))
         await using (var reader = await cmd.ExecuteReaderAsync(ct))
         {
@@ -74,7 +67,6 @@ public sealed class FactLoader
             }
         }
 
-        // Clasificaciones
         await using (var cmd = new SqlCommand("SELECT ValorSentimiento, IdClasificacion FROM Dim_Clasificacion", connection))
         await using (var reader = await cmd.ExecuteReaderAsync(ct))
         {
@@ -95,37 +87,31 @@ public sealed class FactLoader
 
         foreach (var row in result.Records)
         {
-            // Extraer datos dependiendo de la fuente
             var idOrigen = row.GetValueOrDefault("IdComment") ?? row.GetValueOrDefault("IdOpinion") ?? row.GetValueOrDefault("IdSurvey") ?? Guid.NewGuid().ToString();
             var comentario = row.GetValueOrDefault("Comentario") ?? row.GetValueOrDefault("Texto") ?? "Sin comentario";
-            var fechaStr = row.GetValueOrDefault("Fecha") ?? DateTime.Today.ToString("yyyy-MM-dd");
-            var idProductoStr = row.GetValueOrDefault("IdProducto");
-            var idClienteStr = row.GetValueOrDefault("IdCliente");
+            var fechaStr = row.GetValueOrDefault("Fecha") ?? "2025-01-01";
 
-            // Obtener el puntaje (si existe)
             byte? puntaje = null;
             if (byte.TryParse(row.GetValueOrDefault("Puntaje") ?? row.GetValueOrDefault("Score"), out var p)) puntaje = p;
 
-            // Validar Canal (si el JSON trae un canal específico como Instagram)
             var canalEspecifico = row.GetValueOrDefault("Fuente") ?? row.GetValueOrDefault("Canal") ?? defaultCanal;
 
-            // Obtener Llaves Sustitutas (Surrogate Keys)
-            int idProducto = GetProductId(idProductoStr);
-            int idCliente = GetClientId(idClienteStr);
-            int idFuente = GetFuenteId(tipoFuente, canalEspecifico, defaultCanal);
+            int idProducto = GetProductId(row.GetValueOrDefault("IdProducto"));
+            int idCliente = GetClientId(row.GetValueOrDefault("IdCliente"));
+            int idFuente = await GetOrCreateFuenteIdAsync(connection, tipoFuente, canalEspecifico, defaultCanal, ct);
             int idClasificacion = GetClassificationId(comentario, puntaje);
 
-            // Calcular IdTiempo (AAAAMMDD)
-            int idTiempo = 19000101;
+            int idTiempo = 20200101;
             if (DateTime.TryParse(fechaStr, out var fecha))
-                idTiempo = int.Parse(fecha.ToString("yyyyMMdd"));
+            {
+                if (fecha.Year >= 2020 && fecha.Year <= 2030)
+                    idTiempo = int.Parse(fecha.ToString("yyyyMMdd"));
+            }
 
-            // Clasificación para los indicadores (0 o 1)
-            int esPositiva = idClasificacion == _dictClasificaciones["1"] ? 1 : 0;
-            int esNegativa = idClasificacion == _dictClasificaciones["-1"] ? 1 : 0;
-            int esNeutra = idClasificacion == _dictClasificaciones["0"] ? 1 : 0;
+            int esPositiva = idClasificacion == _dictClasificaciones.GetValueOrDefault("1") ? 1 : 0;
+            int esNegativa = idClasificacion == _dictClasificaciones.GetValueOrDefault("-1") ? 1 : 0;
+            int esNeutra = idClasificacion == _dictClasificaciones.GetValueOrDefault("0") ? 1 : 0;
 
-            // Insertar (Evitando duplicados)
             var query = @"
                 IF NOT EXISTS (SELECT 1 FROM Fact_Opinion WHERE IdOpinionOrigen = @IdOrigen AND IdFuente = @IdFuente)
                 BEGIN
@@ -156,42 +142,59 @@ public sealed class FactLoader
         return insertados;
     }
 
-    // --- Métodos Auxiliares para Mapeo ---
+    private async Task<int> GetOrCreateFuenteIdAsync(SqlConnection connection, string tipo, string canal, string defaultCanal, CancellationToken ct)
+    {
+        var key = $"{tipo}|{canal}";
+        if (_dictFuentes.TryGetValue(key, out var id)) return id;
+
+        key = $"{tipo}|{defaultCanal}";
+        if (_dictFuentes.TryGetValue(key, out id)) return id;
+
+        var query = @"
+            INSERT INTO Dim_Fuente (TipoFuente, Canal) 
+            OUTPUT INSERTED.IdFuente 
+            VALUES (@Tipo, @Canal)";
+
+        await using var cmd = new SqlCommand(query, connection);
+        cmd.Parameters.AddWithValue("@Tipo", tipo);
+        cmd.Parameters.AddWithValue("@Canal", canal);
+
+        var newId = (int)await cmd.ExecuteScalarAsync(ct);
+        _dictFuentes[key] = newId;
+        return newId;
+    }
+
     private int GetProductId(string? idOrigen)
     {
         if (string.IsNullOrEmpty(idOrigen)) return _dictProductos.Values.FirstOrDefault();
-        var cleanId = idOrigen.Replace("P", "").Replace("0", "");
-        return _dictProductos.TryGetValue(cleanId, out var id) ? id : _dictProductos.Values.FirstOrDefault();
+        var numericPart = new string(idOrigen.Where(char.IsDigit).ToArray());
+        if (int.TryParse(numericPart, out var id))
+            return _dictProductos.GetValueOrDefault(id, _dictProductos.Values.FirstOrDefault());
+        return _dictProductos.Values.FirstOrDefault();
     }
 
     private int GetClientId(string? idOrigen)
     {
-        if (string.IsNullOrEmpty(idOrigen)) return 0; // 0 = Cliente Desconocido
-        var cleanId = idOrigen.Replace("C", "").Replace("0", "");
-        return _dictClientes.TryGetValue(cleanId, out var id) ? id : 0;
+        if (string.IsNullOrEmpty(idOrigen)) return 0;
+        var numericPart = new string(idOrigen.Where(char.IsDigit).ToArray());
+        if (int.TryParse(numericPart, out var id))
+            return _dictClientes.GetValueOrDefault(id, 0);
+        return 0;
     }
-
-    private int GetFuenteId(string tipo, string canal, string defaultCanal)
-    {
-        var key = $"{tipo}|{canal}";
-        if (_dictFuentes.TryGetValue(key, out var id)) return id;
-        // Si no existe el canal exacto (ej. Instagram), usamos el genérico
-        return _dictFuentes.TryGetValue($"{tipo}|{defaultCanal}", out var defaultId) ? defaultId : _dictFuentes.Values.FirstOrDefault();
-    }
-
     private int GetClassificationId(string texto, byte? puntaje)
     {
-        // Regla simple: Si hay puntaje, usamos el puntaje. Si no, buscamos palabras clave.
         if (puntaje.HasValue)
         {
-            if (puntaje >= 4) return _dictClasificaciones["1"]; // Positiva
-            if (puntaje <= 2) return _dictClasificaciones["-1"]; // Negativa
-            return _dictClasificaciones["0"]; // Neutra
+            if (puntaje >= 4) return _dictClasificaciones["1"];
+            if (puntaje <= 2) return _dictClasificaciones["-1"];
+            return _dictClasificaciones["0"];
         }
 
         var lower = texto.ToLowerInvariant();
-        if (lower.Contains("malo") || lower.Contains("pésimo") || lower.Contains("no cumple")) return _dictClasificaciones["-1"];
-        if (lower.Contains("bueno") || lower.Contains("excelente") || lower.Contains("gran")) return _dictClasificaciones["1"];
+        if (lower.Contains("malo") || lower.Contains("pésimo") || lower.Contains("no cumple") || lower.Contains("mala calidad"))
+            return _dictClasificaciones["-1"];
+        if (lower.Contains("bueno") || lower.Contains("excelente") || lower.Contains("gran"))
+            return _dictClasificaciones["1"];
 
         return _dictClasificaciones["0"];
     }

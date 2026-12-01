@@ -2,1007 +2,5007 @@
   "SourceName": "csv:products",
   "Records": [
     {
-      "IdProducto": "1",
-      "Nombre": "Producto_1",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "2",
-      "Nombre": "Producto_2",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "3",
-      "Nombre": "Producto_3",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "4",
-      "Nombre": "Producto_4",
+      "IdProducto": "P00001",
+      "Nombre": "Vestido Zara V1",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "5",
-      "Nombre": "Producto_5",
+      "IdProducto": "P00002",
+      "Nombre": "Pelota de F\u00FAtbol V2",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "6",
-      "Nombre": "Producto_6",
+      "IdProducto": "P00003",
+      "Nombre": "Pelota de F\u00FAtbol V3",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00004",
+      "Nombre": "Aspiradora Roomba V4",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "7",
-      "Nombre": "Producto_7",
+      "IdProducto": "P00005",
+      "Nombre": "Tapete de Yoga V5",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00006",
+      "Nombre": "Zapatillas Nike V6",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "8",
-      "Nombre": "Producto_8",
+      "IdProducto": "P00007",
+      "Nombre": "Aspiradora Roomba V7",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00008",
+      "Nombre": "Raqueta de Tenis V8",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "9",
-      "Nombre": "Producto_9",
+      "IdProducto": "P00009",
+      "Nombre": "Sof\u00E1 Seccional V9",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "10",
-      "Nombre": "Producto_10",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "11",
-      "Nombre": "Producto_11",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "12",
-      "Nombre": "Producto_12",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "13",
-      "Nombre": "Producto_13",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "14",
-      "Nombre": "Producto_14",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "15",
-      "Nombre": "Producto_15",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "16",
-      "Nombre": "Producto_16",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "17",
-      "Nombre": "Producto_17",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "18",
-      "Nombre": "Producto_18",
+      "IdProducto": "P00010",
+      "Nombre": "Vestido Zara V10",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "19",
-      "Nombre": "Producto_19",
-      "Categor\u00EDa": "Deportes"
+      "IdProducto": "P00011",
+      "Nombre": "Smart TV Samsung 55 V11",
+      "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "20",
-      "Nombre": "Producto_20",
+      "IdProducto": "P00012",
+      "Nombre": "iPhone 15 Pro V12",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00013",
+      "Nombre": "Zapatillas Nike V13",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "21",
-      "Nombre": "Producto_21",
+      "IdProducto": "P00014",
+      "Nombre": "Bicicleta Est\u00E1tica V14",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "22",
-      "Nombre": "Producto_22",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "23",
-      "Nombre": "Producto_23",
+      "IdProducto": "P00015",
+      "Nombre": "Tapete de Yoga V15",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "24",
-      "Nombre": "Producto_24",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "25",
-      "Nombre": "Producto_25",
+      "IdProducto": "P00016",
+      "Nombre": "Mancuernas 10kg V16",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "26",
-      "Nombre": "Producto_26",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "27",
-      "Nombre": "Producto_27",
+      "IdProducto": "P00017",
+      "Nombre": "Camisa Polo V17",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "28",
-      "Nombre": "Producto_28",
+      "IdProducto": "P00018",
+      "Nombre": "Juego de S\u00E1banas V18",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "29",
-      "Nombre": "Producto_29",
+      "IdProducto": "P00019",
+      "Nombre": "Carro a Control Remoto V19",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00020",
+      "Nombre": "Smart TV Samsung 55 V20",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "30",
-      "Nombre": "Producto_30",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "31",
-      "Nombre": "Producto_31",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "32",
-      "Nombre": "Producto_32",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "33",
-      "Nombre": "Producto_33",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "34",
-      "Nombre": "Producto_34",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "35",
-      "Nombre": "Producto_35",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "36",
-      "Nombre": "Producto_36",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "37",
-      "Nombre": "Producto_37",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "38",
-      "Nombre": "Producto_38",
+      "IdProducto": "P00021",
+      "Nombre": "Zapatillas Nike V21",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "39",
-      "Nombre": "Producto_39",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "40",
-      "Nombre": "Producto_40",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "41",
-      "Nombre": "Producto_41",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "42",
-      "Nombre": "Producto_42",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "43",
-      "Nombre": "Producto_43",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "44",
-      "Nombre": "Producto_44",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "45",
-      "Nombre": "Producto_45",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "46",
-      "Nombre": "Producto_46",
+      "IdProducto": "P00022",
+      "Nombre": "Bicicleta Est\u00E1tica V22",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "47",
-      "Nombre": "Producto_47",
+      "IdProducto": "P00023",
+      "Nombre": "Aud\u00EDfonos Sony V23",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00024",
+      "Nombre": "Bicicleta Est\u00E1tica V24",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00025",
+      "Nombre": "iPhone 15 Pro V25",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00026",
+      "Nombre": "Carro a Control Remoto V26",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "48",
-      "Nombre": "Producto_48",
+      "IdProducto": "P00027",
+      "Nombre": "Bicicleta Est\u00E1tica V27",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00028",
+      "Nombre": "Carro a Control Remoto V28",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00029",
+      "Nombre": "Mu\u00F1eca Barbie V29",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00030",
+      "Nombre": "Mancuernas 10kg V30",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00031",
+      "Nombre": "Carro a Control Remoto V31",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00032",
+      "Nombre": "Tapete de Yoga V32",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00033",
+      "Nombre": "Aud\u00EDfonos Sony V33",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00034",
+      "Nombre": "Laptop HP Pavilion V34",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00035",
+      "Nombre": "Consola PS5 V35",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00036",
+      "Nombre": "Aspiradora Roomba V36",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "49",
-      "Nombre": "Producto_49",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "50",
-      "Nombre": "Producto_50",
+      "IdProducto": "P00037",
+      "Nombre": "Chaqueta de Cuero V37",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "51",
-      "Nombre": "Producto_51",
+      "IdProducto": "P00038",
+      "Nombre": "Laptop HP Pavilion V38",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "52",
-      "Nombre": "Producto_52",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "53",
-      "Nombre": "Producto_53",
+      "IdProducto": "P00039",
+      "Nombre": "Aspiradora Roomba V39",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "54",
-      "Nombre": "Producto_54",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "55",
-      "Nombre": "Producto_55",
+      "IdProducto": "P00040",
+      "Nombre": "Tapete de Yoga V40",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "56",
-      "Nombre": "Producto_56",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "57",
-      "Nombre": "Producto_57",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "58",
-      "Nombre": "Producto_58",
-      "Categor\u00EDa": "Electr\u00F3nica"
-    },
-    {
-      "IdProducto": "59",
-      "Nombre": "Producto_59",
+      "IdProducto": "P00041",
+      "Nombre": "Camisa Polo V41",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "60",
-      "Nombre": "Producto_60",
+      "IdProducto": "P00042",
+      "Nombre": "Tapete de Yoga V42",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00043",
+      "Nombre": "Pelota de F\u00FAtbol V43",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00044",
+      "Nombre": "L\u00E1mpara de Pie V44",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00045",
+      "Nombre": "Camisa Polo V45",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00046",
+      "Nombre": "iPhone 15 Pro V46",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "61",
-      "Nombre": "Producto_61",
-      "Categor\u00EDa": "Hogar"
+      "IdProducto": "P00047",
+      "Nombre": "Pelota de F\u00FAtbol V47",
+      "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "62",
-      "Nombre": "Producto_62",
+      "IdProducto": "P00048",
+      "Nombre": "Jeans Levis V48",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "63",
-      "Nombre": "Producto_63",
+      "IdProducto": "P00049",
+      "Nombre": "Pelota de F\u00FAtbol V49",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "64",
-      "Nombre": "Producto_64",
-      "Categor\u00EDa": "Hogar"
+      "IdProducto": "P00050",
+      "Nombre": "Guantes de Boxeo V50",
+      "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "65",
-      "Nombre": "Producto_65",
+      "IdProducto": "P00051",
+      "Nombre": "Chaqueta de Cuero V51",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00052",
+      "Nombre": "Lego Star Wars V52",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "66",
-      "Nombre": "Producto_66",
+      "IdProducto": "P00053",
+      "Nombre": "Consola PS5 V53",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "67",
-      "Nombre": "Producto_67",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "68",
-      "Nombre": "Producto_68",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "69",
-      "Nombre": "Producto_69",
+      "IdProducto": "P00054",
+      "Nombre": "Camisa Polo V54",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "70",
-      "Nombre": "Producto_70",
+      "IdProducto": "P00055",
+      "Nombre": "Vestido Zara V55",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00056",
+      "Nombre": "Aspiradora Roomba V56",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00057",
+      "Nombre": "Camisa Polo V57",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00058",
+      "Nombre": "Cafetera Nespresso V58",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00059",
+      "Nombre": "Zapatillas Nike V59",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00060",
+      "Nombre": "Tapete de Yoga V60",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00061",
+      "Nombre": "Consola PS5 V61",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "71",
-      "Nombre": "Producto_71",
-      "Categor\u00EDa": "Deportes"
+      "IdProducto": "P00062",
+      "Nombre": "Mu\u00F1eca Barbie V62",
+      "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "72",
-      "Nombre": "Producto_72",
+      "IdProducto": "P00063",
+      "Nombre": "Aud\u00EDfonos Sony V63",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "73",
-      "Nombre": "Producto_73",
-      "Categor\u00EDa": "Deportes"
+      "IdProducto": "P00064",
+      "Nombre": "L\u00E1mpara de Pie V64",
+      "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "74",
-      "Nombre": "Producto_74",
+      "IdProducto": "P00065",
+      "Nombre": "Juego de S\u00E1banas V65",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00066",
+      "Nombre": "Aspiradora Roomba V66",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00067",
+      "Nombre": "iPhone 15 Pro V67",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "75",
-      "Nombre": "Producto_75",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00068",
+      "Nombre": "Camisa Polo V68",
+      "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "76",
-      "Nombre": "Producto_76",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00069",
+      "Nombre": "L\u00E1mpara de Pie V69",
+      "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "77",
-      "Nombre": "Producto_77",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00070",
+      "Nombre": "Sof\u00E1 Seccional V70",
+      "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "78",
-      "Nombre": "Producto_78",
+      "IdProducto": "P00071",
+      "Nombre": "Laptop HP Pavilion V71",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "79",
-      "Nombre": "Producto_79",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00072",
+      "Nombre": "Vestido Zara V72",
+      "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "80",
-      "Nombre": "Producto_80",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "81",
-      "Nombre": "Producto_81",
+      "IdProducto": "P00073",
+      "Nombre": "Smart TV Samsung 55 V73",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "82",
-      "Nombre": "Producto_82",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "83",
-      "Nombre": "Producto_83",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "84",
-      "Nombre": "Producto_84",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "85",
-      "Nombre": "Producto_85",
+      "IdProducto": "P00074",
+      "Nombre": "Sof\u00E1 Seccional V74",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "86",
-      "Nombre": "Producto_86",
+      "IdProducto": "P00075",
+      "Nombre": "Sof\u00E1 Seccional V75",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "87",
-      "Nombre": "Producto_87",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "88",
-      "Nombre": "Producto_88",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "89",
-      "Nombre": "Producto_89",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "90",
-      "Nombre": "Producto_90",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "91",
-      "Nombre": "Producto_91",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "92",
-      "Nombre": "Producto_92",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "93",
-      "Nombre": "Producto_93",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "94",
-      "Nombre": "Producto_94",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "95",
-      "Nombre": "Producto_95",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "96",
-      "Nombre": "Producto_96",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "97",
-      "Nombre": "Producto_97",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "98",
-      "Nombre": "Producto_98",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "99",
-      "Nombre": "Producto_99",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "100",
-      "Nombre": "Producto_100",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "101",
-      "Nombre": "Producto_101",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "102",
-      "Nombre": "Producto_102",
+      "IdProducto": "P00076",
+      "Nombre": "iPhone 15 Pro V76",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "103",
-      "Nombre": "Producto_103",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00077",
+      "Nombre": "Bicicleta Est\u00E1tica V77",
+      "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "104",
-      "Nombre": "Producto_104",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "105",
-      "Nombre": "Producto_105",
+      "IdProducto": "P00078",
+      "Nombre": "Aud\u00EDfonos Sony V78",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "106",
-      "Nombre": "Producto_106",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "107",
-      "Nombre": "Producto_107",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "108",
-      "Nombre": "Producto_108",
+      "IdProducto": "P00079",
+      "Nombre": "Smart TV Samsung 55 V79",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "109",
-      "Nombre": "Producto_109",
+      "IdProducto": "P00080",
+      "Nombre": "Cafetera Nespresso V80",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00081",
+      "Nombre": "Bicicleta Est\u00E1tica V81",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00082",
+      "Nombre": "Zapatillas Nike V82",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00083",
+      "Nombre": "Jeans Levis V83",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00084",
+      "Nombre": "Vestido Zara V84",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00085",
+      "Nombre": "Chaqueta de Cuero V85",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00086",
+      "Nombre": "Smart TV Samsung 55 V86",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "110",
-      "Nombre": "Producto_110",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "111",
-      "Nombre": "Producto_111",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "112",
-      "Nombre": "Producto_112",
+      "IdProducto": "P00087",
+      "Nombre": "Bicicleta Est\u00E1tica V87",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "113",
-      "Nombre": "Producto_113",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "114",
-      "Nombre": "Producto_114",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "115",
-      "Nombre": "Producto_115",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "116",
-      "Nombre": "Producto_116",
+      "IdProducto": "P00088",
+      "Nombre": "Vestido Zara V88",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "117",
-      "Nombre": "Producto_117",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "118",
-      "Nombre": "Producto_118",
+      "IdProducto": "P00089",
+      "Nombre": "Smart TV Samsung 55 V89",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "119",
-      "Nombre": "Producto_119",
+      "IdProducto": "P00090",
+      "Nombre": "Juego de S\u00E1banas V90",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "120",
-      "Nombre": "Producto_120",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00091",
+      "Nombre": "Vestido Zara V91",
+      "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "121",
-      "Nombre": "Producto_121",
+      "IdProducto": "P00092",
+      "Nombre": "Jeans Levis V92",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00093",
+      "Nombre": "Cafetera Nespresso V93",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00094",
+      "Nombre": "Aspiradora Roomba V94",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00095",
+      "Nombre": "Zapatillas Nike V95",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00096",
+      "Nombre": "Zapatillas Nike V96",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00097",
+      "Nombre": "Bicicleta Est\u00E1tica V97",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "122",
-      "Nombre": "Producto_122",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "123",
-      "Nombre": "Producto_123",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "124",
-      "Nombre": "Producto_124",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "125",
-      "Nombre": "Producto_125",
+      "IdProducto": "P00098",
+      "Nombre": "Raqueta de Tenis V98",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "126",
-      "Nombre": "Producto_126",
+      "IdProducto": "P00099",
+      "Nombre": "Camisa Polo V99",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00100",
+      "Nombre": "Zapatillas Nike V100",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00101",
+      "Nombre": "Cafetera Nespresso V101",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00102",
+      "Nombre": "Aud\u00EDfonos Sony V102",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "127",
-      "Nombre": "Producto_127",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "128",
-      "Nombre": "Producto_128",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "129",
-      "Nombre": "Producto_129",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "130",
-      "Nombre": "Producto_130",
+      "IdProducto": "P00103",
+      "Nombre": "Laptop HP Pavilion V103",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "131",
-      "Nombre": "Producto_131",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "132",
-      "Nombre": "Producto_132",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "133",
-      "Nombre": "Producto_133",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "134",
-      "Nombre": "Producto_134",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "135",
-      "Nombre": "Producto_135",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "136",
-      "Nombre": "Producto_136",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "137",
-      "Nombre": "Producto_137",
+      "IdProducto": "P00104",
+      "Nombre": "Aud\u00EDfonos Sony V104",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "138",
-      "Nombre": "Producto_138",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "139",
-      "Nombre": "Producto_139",
+      "IdProducto": "P00105",
+      "Nombre": "Jeans Levis V105",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "140",
-      "Nombre": "Producto_140",
+      "IdProducto": "P00106",
+      "Nombre": "Rompecabezas 1000p V106",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00107",
+      "Nombre": "Guantes de Boxeo V107",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00108",
+      "Nombre": "Aspiradora Roomba V108",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00109",
+      "Nombre": "Aspiradora Roomba V109",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00110",
+      "Nombre": "Cafetera Nespresso V110",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00111",
+      "Nombre": "Jeans Levis V111",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00112",
+      "Nombre": "Mancuernas 10kg V112",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00113",
+      "Nombre": "Tapete de Yoga V113",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00114",
+      "Nombre": "Chaqueta de Cuero V114",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00115",
+      "Nombre": "Lego Star Wars V115",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00116",
+      "Nombre": "Aspiradora Roomba V116",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00117",
+      "Nombre": "Camisa Polo V117",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00118",
+      "Nombre": "Consola PS5 V118",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "141",
-      "Nombre": "Producto_141",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "142",
-      "Nombre": "Producto_142",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "143",
-      "Nombre": "Producto_143",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "144",
-      "Nombre": "Producto_144",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "145",
-      "Nombre": "Producto_145",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "146",
-      "Nombre": "Producto_146",
+      "IdProducto": "P00119",
+      "Nombre": "iPhone 15 Pro V119",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "147",
-      "Nombre": "Producto_147",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "148",
-      "Nombre": "Producto_148",
+      "IdProducto": "P00120",
+      "Nombre": "Juego de S\u00E1banas V120",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "149",
-      "Nombre": "Producto_149",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "150",
-      "Nombre": "Producto_150",
+      "IdProducto": "P00121",
+      "Nombre": "Camisa Polo V121",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "151",
-      "Nombre": "Producto_151",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "152",
-      "Nombre": "Producto_152",
+      "IdProducto": "P00122",
+      "Nombre": "Smart TV Samsung 55 V122",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "153",
-      "Nombre": "Producto_153",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "154",
-      "Nombre": "Producto_154",
+      "IdProducto": "P00123",
+      "Nombre": "Aud\u00EDfonos Sony V123",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "155",
-      "Nombre": "Producto_155",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "156",
-      "Nombre": "Producto_156",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "157",
-      "Nombre": "Producto_157",
+      "IdProducto": "P00124",
+      "Nombre": "Rompecabezas 1000p V124",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "158",
-      "Nombre": "Producto_158",
+      "IdProducto": "P00125",
+      "Nombre": "Mu\u00F1eca Barbie V125",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "159",
-      "Nombre": "Producto_159",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "160",
-      "Nombre": "Producto_160",
+      "IdProducto": "P00126",
+      "Nombre": "Consola PS5 V126",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "161",
-      "Nombre": "Producto_161",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "162",
-      "Nombre": "Producto_162",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "163",
-      "Nombre": "Producto_163",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "164",
-      "Nombre": "Producto_164",
+      "IdProducto": "P00127",
+      "Nombre": "Carro a Control Remoto V127",
       "Categor\u00EDa": "Juguetes"
     },
     {
-      "IdProducto": "165",
-      "Nombre": "Producto_165",
+      "IdProducto": "P00128",
+      "Nombre": "Vestido Zara V128",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00129",
+      "Nombre": "Carro a Control Remoto V129",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00130",
+      "Nombre": "Smart TV Samsung 55 V130",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "166",
-      "Nombre": "Producto_166",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "167",
-      "Nombre": "Producto_167",
+      "IdProducto": "P00131",
+      "Nombre": "Cafetera Nespresso V131",
       "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "168",
-      "Nombre": "Producto_168",
-      "Categor\u00EDa": "Juguetes"
+      "IdProducto": "P00132",
+      "Nombre": "Juego de S\u00E1banas V132",
+      "Categor\u00EDa": "Hogar"
     },
     {
-      "IdProducto": "169",
-      "Nombre": "Producto_169",
-      "Categor\u00EDa": "Ropa"
+      "IdProducto": "P00133",
+      "Nombre": "Mancuernas 10kg V133",
+      "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "170",
-      "Nombre": "Producto_170",
+      "IdProducto": "P00134",
+      "Nombre": "Laptop HP Pavilion V134",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "171",
-      "Nombre": "Producto_171",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "172",
-      "Nombre": "Producto_172",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "173",
-      "Nombre": "Producto_173",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "174",
-      "Nombre": "Producto_174",
+      "IdProducto": "P00135",
+      "Nombre": "Bicicleta Est\u00E1tica V135",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "175",
-      "Nombre": "Producto_175",
+      "IdProducto": "P00136",
+      "Nombre": "Guantes de Boxeo V136",
       "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "176",
-      "Nombre": "Producto_176",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "177",
-      "Nombre": "Producto_177",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "178",
-      "Nombre": "Producto_178",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "179",
-      "Nombre": "Producto_179",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "180",
-      "Nombre": "Producto_180",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "181",
-      "Nombre": "Producto_181",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "182",
-      "Nombre": "Producto_182",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "183",
-      "Nombre": "Producto_183",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "184",
-      "Nombre": "Producto_184",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "185",
-      "Nombre": "Producto_185",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "186",
-      "Nombre": "Producto_186",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "187",
-      "Nombre": "Producto_187",
-      "Categor\u00EDa": "Juguetes"
-    },
-    {
-      "IdProducto": "188",
-      "Nombre": "Producto_188",
-      "Categor\u00EDa": "Deportes"
-    },
-    {
-      "IdProducto": "189",
-      "Nombre": "Producto_189",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "190",
-      "Nombre": "Producto_190",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "191",
-      "Nombre": "Producto_191",
+      "IdProducto": "P00137",
+      "Nombre": "Laptop HP Pavilion V137",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "192",
-      "Nombre": "Producto_192",
-      "Categor\u00EDa": "Hogar"
+      "IdProducto": "P00138",
+      "Nombre": "Mancuernas 10kg V138",
+      "Categor\u00EDa": "Deportes"
     },
     {
-      "IdProducto": "193",
-      "Nombre": "Producto_193",
+      "IdProducto": "P00139",
+      "Nombre": "Rompecabezas 1000p V139",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00140",
+      "Nombre": "Camisa Polo V140",
       "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "194",
-      "Nombre": "Producto_194",
-      "Categor\u00EDa": "Deportes"
+      "IdProducto": "P00141",
+      "Nombre": "Vestido Zara V141",
+      "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "195",
-      "Nombre": "Producto_195",
-      "Categor\u00EDa": "Deportes"
+      "IdProducto": "P00142",
+      "Nombre": "Vestido Zara V142",
+      "Categor\u00EDa": "Ropa"
     },
     {
-      "IdProducto": "196",
-      "Nombre": "Producto_196",
-      "Categor\u00EDa": "Hogar"
-    },
-    {
-      "IdProducto": "197",
-      "Nombre": "Producto_197",
+      "IdProducto": "P00143",
+      "Nombre": "Consola PS5 V143",
       "Categor\u00EDa": "Electr\u00F3nica"
     },
     {
-      "IdProducto": "198",
-      "Nombre": "Producto_198",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "199",
-      "Nombre": "Producto_199",
-      "Categor\u00EDa": "Ropa"
-    },
-    {
-      "IdProducto": "200",
-      "Nombre": "Producto_200",
+      "IdProducto": "P00144",
+      "Nombre": "L\u00E1mpara de Pie V144",
       "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00145",
+      "Nombre": "Camisa Polo V145",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00146",
+      "Nombre": "Pelota de F\u00FAtbol V146",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00147",
+      "Nombre": "Carro a Control Remoto V147",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00148",
+      "Nombre": "Chaqueta de Cuero V148",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00149",
+      "Nombre": "Bicicleta Est\u00E1tica V149",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00150",
+      "Nombre": "Carro a Control Remoto V150",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00151",
+      "Nombre": "Mu\u00F1eca Barbie V151",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00152",
+      "Nombre": "Aspiradora Roomba V152",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00153",
+      "Nombre": "Rompecabezas 1000p V153",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00154",
+      "Nombre": "iPhone 15 Pro V154",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00155",
+      "Nombre": "Laptop HP Pavilion V155",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00156",
+      "Nombre": "Jeans Levis V156",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00157",
+      "Nombre": "iPhone 15 Pro V157",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00158",
+      "Nombre": "Mancuernas 10kg V158",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00159",
+      "Nombre": "Tapete de Yoga V159",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00160",
+      "Nombre": "Tapete de Yoga V160",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00161",
+      "Nombre": "Chaqueta de Cuero V161",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00162",
+      "Nombre": "Rompecabezas 1000p V162",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00163",
+      "Nombre": "Vestido Zara V163",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00164",
+      "Nombre": "Carro a Control Remoto V164",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00165",
+      "Nombre": "Guantes de Boxeo V165",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00166",
+      "Nombre": "Chaqueta de Cuero V166",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00167",
+      "Nombre": "Consola PS5 V167",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00168",
+      "Nombre": "Tapete de Yoga V168",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00169",
+      "Nombre": "Pelota de F\u00FAtbol V169",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00170",
+      "Nombre": "Consola PS5 V170",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00171",
+      "Nombre": "Zapatillas Nike V171",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00172",
+      "Nombre": "Tapete de Yoga V172",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00173",
+      "Nombre": "Carro a Control Remoto V173",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00174",
+      "Nombre": "Aud\u00EDfonos Sony V174",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00175",
+      "Nombre": "Zapatillas Nike V175",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00176",
+      "Nombre": "Aud\u00EDfonos Sony V176",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00177",
+      "Nombre": "Raqueta de Tenis V177",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00178",
+      "Nombre": "Sof\u00E1 Seccional V178",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00179",
+      "Nombre": "Lego Star Wars V179",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00180",
+      "Nombre": "Mu\u00F1eca Barbie V180",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00181",
+      "Nombre": "Aud\u00EDfonos Sony V181",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00182",
+      "Nombre": "Cafetera Nespresso V182",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00183",
+      "Nombre": "Lego Star Wars V183",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00184",
+      "Nombre": "Consola PS5 V184",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00185",
+      "Nombre": "Aud\u00EDfonos Sony V185",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00186",
+      "Nombre": "iPhone 15 Pro V186",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00187",
+      "Nombre": "iPhone 15 Pro V187",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00188",
+      "Nombre": "Jeans Levis V188",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00189",
+      "Nombre": "Carro a Control Remoto V189",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00190",
+      "Nombre": "Consola PS5 V190",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00191",
+      "Nombre": "Aud\u00EDfonos Sony V191",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00192",
+      "Nombre": "Smart TV Samsung 55 V192",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00193",
+      "Nombre": "Cafetera Nespresso V193",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00194",
+      "Nombre": "L\u00E1mpara de Pie V194",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00195",
+      "Nombre": "Pelota de F\u00FAtbol V195",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00196",
+      "Nombre": "Raqueta de Tenis V196",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00197",
+      "Nombre": "Carro a Control Remoto V197",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00198",
+      "Nombre": "Raqueta de Tenis V198",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00199",
+      "Nombre": "Jeans Levis V199",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00200",
+      "Nombre": "Raqueta de Tenis V200",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00201",
+      "Nombre": "Camisa Polo V201",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00202",
+      "Nombre": "Rompecabezas 1000p V202",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00203",
+      "Nombre": "Bicicleta Est\u00E1tica V203",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00204",
+      "Nombre": "Camisa Polo V204",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00205",
+      "Nombre": "Mu\u00F1eca Barbie V205",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00206",
+      "Nombre": "Chaqueta de Cuero V206",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00207",
+      "Nombre": "Aspiradora Roomba V207",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00208",
+      "Nombre": "Smart TV Samsung 55 V208",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00209",
+      "Nombre": "Cafetera Nespresso V209",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00210",
+      "Nombre": "L\u00E1mpara de Pie V210",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00211",
+      "Nombre": "Mu\u00F1eca Barbie V211",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00212",
+      "Nombre": "Chaqueta de Cuero V212",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00213",
+      "Nombre": "Mancuernas 10kg V213",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00214",
+      "Nombre": "Tapete de Yoga V214",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00215",
+      "Nombre": "Pelota de F\u00FAtbol V215",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00216",
+      "Nombre": "Tapete de Yoga V216",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00217",
+      "Nombre": "Consola PS5 V217",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00218",
+      "Nombre": "Pelota de F\u00FAtbol V218",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00219",
+      "Nombre": "Bicicleta Est\u00E1tica V219",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00220",
+      "Nombre": "Jeans Levis V220",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00221",
+      "Nombre": "Guantes de Boxeo V221",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00222",
+      "Nombre": "Rompecabezas 1000p V222",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00223",
+      "Nombre": "Raqueta de Tenis V223",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00224",
+      "Nombre": "Carro a Control Remoto V224",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00225",
+      "Nombre": "Chaqueta de Cuero V225",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00226",
+      "Nombre": "Bicicleta Est\u00E1tica V226",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00227",
+      "Nombre": "Guantes de Boxeo V227",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00228",
+      "Nombre": "Rompecabezas 1000p V228",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00229",
+      "Nombre": "Smart TV Samsung 55 V229",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00230",
+      "Nombre": "Juego de S\u00E1banas V230",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00231",
+      "Nombre": "Vestido Zara V231",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00232",
+      "Nombre": "Lego Star Wars V232",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00233",
+      "Nombre": "iPhone 15 Pro V233",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00234",
+      "Nombre": "Camisa Polo V234",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00235",
+      "Nombre": "Smart TV Samsung 55 V235",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00236",
+      "Nombre": "Rompecabezas 1000p V236",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00237",
+      "Nombre": "Zapatillas Nike V237",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00238",
+      "Nombre": "Lego Star Wars V238",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00239",
+      "Nombre": "Aspiradora Roomba V239",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00240",
+      "Nombre": "Carro a Control Remoto V240",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00241",
+      "Nombre": "Lego Star Wars V241",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00242",
+      "Nombre": "Lego Star Wars V242",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00243",
+      "Nombre": "Mancuernas 10kg V243",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00244",
+      "Nombre": "Pelota de F\u00FAtbol V244",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00245",
+      "Nombre": "Aspiradora Roomba V245",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00246",
+      "Nombre": "Consola PS5 V246",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00247",
+      "Nombre": "Mancuernas 10kg V247",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00248",
+      "Nombre": "Smart TV Samsung 55 V248",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00249",
+      "Nombre": "Laptop HP Pavilion V249",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00250",
+      "Nombre": "Rompecabezas 1000p V250",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00251",
+      "Nombre": "Guantes de Boxeo V251",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00252",
+      "Nombre": "Chaqueta de Cuero V252",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00253",
+      "Nombre": "Jeans Levis V253",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00254",
+      "Nombre": "Lego Star Wars V254",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00255",
+      "Nombre": "Jeans Levis V255",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00256",
+      "Nombre": "Vestido Zara V256",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00257",
+      "Nombre": "iPhone 15 Pro V257",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00258",
+      "Nombre": "Jeans Levis V258",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00259",
+      "Nombre": "Smart TV Samsung 55 V259",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00260",
+      "Nombre": "Lego Star Wars V260",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00261",
+      "Nombre": "Guantes de Boxeo V261",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00262",
+      "Nombre": "Juego de S\u00E1banas V262",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00263",
+      "Nombre": "Juego de S\u00E1banas V263",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00264",
+      "Nombre": "Tapete de Yoga V264",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00265",
+      "Nombre": "Mancuernas 10kg V265",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00266",
+      "Nombre": "Aud\u00EDfonos Sony V266",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00267",
+      "Nombre": "Chaqueta de Cuero V267",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00268",
+      "Nombre": "Cafetera Nespresso V268",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00269",
+      "Nombre": "Rompecabezas 1000p V269",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00270",
+      "Nombre": "Rompecabezas 1000p V270",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00271",
+      "Nombre": "Jeans Levis V271",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00272",
+      "Nombre": "Juego de S\u00E1banas V272",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00273",
+      "Nombre": "Guantes de Boxeo V273",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00274",
+      "Nombre": "Jeans Levis V274",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00275",
+      "Nombre": "Aspiradora Roomba V275",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00276",
+      "Nombre": "Aspiradora Roomba V276",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00277",
+      "Nombre": "Juego de S\u00E1banas V277",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00278",
+      "Nombre": "Carro a Control Remoto V278",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00279",
+      "Nombre": "Bicicleta Est\u00E1tica V279",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00280",
+      "Nombre": "Chaqueta de Cuero V280",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00281",
+      "Nombre": "Lego Star Wars V281",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00282",
+      "Nombre": "Lego Star Wars V282",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00283",
+      "Nombre": "Consola PS5 V283",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00284",
+      "Nombre": "Guantes de Boxeo V284",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00285",
+      "Nombre": "Bicicleta Est\u00E1tica V285",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00286",
+      "Nombre": "Rompecabezas 1000p V286",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00287",
+      "Nombre": "L\u00E1mpara de Pie V287",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00288",
+      "Nombre": "Laptop HP Pavilion V288",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00289",
+      "Nombre": "Sof\u00E1 Seccional V289",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00290",
+      "Nombre": "Mancuernas 10kg V290",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00291",
+      "Nombre": "Raqueta de Tenis V291",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00292",
+      "Nombre": "Zapatillas Nike V292",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00293",
+      "Nombre": "Guantes de Boxeo V293",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00294",
+      "Nombre": "Mancuernas 10kg V294",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00295",
+      "Nombre": "Consola PS5 V295",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00296",
+      "Nombre": "Camisa Polo V296",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00297",
+      "Nombre": "Cafetera Nespresso V297",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00298",
+      "Nombre": "Lego Star Wars V298",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00299",
+      "Nombre": "Mu\u00F1eca Barbie V299",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00300",
+      "Nombre": "Juego de S\u00E1banas V300",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00301",
+      "Nombre": "Smart TV Samsung 55 V301",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00302",
+      "Nombre": "Camisa Polo V302",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00303",
+      "Nombre": "Chaqueta de Cuero V303",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00304",
+      "Nombre": "Mancuernas 10kg V304",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00305",
+      "Nombre": "Tapete de Yoga V305",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00306",
+      "Nombre": "Juego de S\u00E1banas V306",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00307",
+      "Nombre": "Juego de S\u00E1banas V307",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00308",
+      "Nombre": "Consola PS5 V308",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00309",
+      "Nombre": "Aspiradora Roomba V309",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00310",
+      "Nombre": "Carro a Control Remoto V310",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00311",
+      "Nombre": "Camisa Polo V311",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00312",
+      "Nombre": "iPhone 15 Pro V312",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00313",
+      "Nombre": "Jeans Levis V313",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00314",
+      "Nombre": "Smart TV Samsung 55 V314",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00315",
+      "Nombre": "Carro a Control Remoto V315",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00316",
+      "Nombre": "Pelota de F\u00FAtbol V316",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00317",
+      "Nombre": "Laptop HP Pavilion V317",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00318",
+      "Nombre": "Laptop HP Pavilion V318",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00319",
+      "Nombre": "Carro a Control Remoto V319",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00320",
+      "Nombre": "Carro a Control Remoto V320",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00321",
+      "Nombre": "Raqueta de Tenis V321",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00322",
+      "Nombre": "Aud\u00EDfonos Sony V322",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00323",
+      "Nombre": "Pelota de F\u00FAtbol V323",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00324",
+      "Nombre": "Lego Star Wars V324",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00325",
+      "Nombre": "Mancuernas 10kg V325",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00326",
+      "Nombre": "Aud\u00EDfonos Sony V326",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00327",
+      "Nombre": "Rompecabezas 1000p V327",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00328",
+      "Nombre": "L\u00E1mpara de Pie V328",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00329",
+      "Nombre": "Vestido Zara V329",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00330",
+      "Nombre": "Chaqueta de Cuero V330",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00331",
+      "Nombre": "Raqueta de Tenis V331",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00332",
+      "Nombre": "Camisa Polo V332",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00333",
+      "Nombre": "Juego de S\u00E1banas V333",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00334",
+      "Nombre": "Vestido Zara V334",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00335",
+      "Nombre": "Bicicleta Est\u00E1tica V335",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00336",
+      "Nombre": "iPhone 15 Pro V336",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00337",
+      "Nombre": "Laptop HP Pavilion V337",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00338",
+      "Nombre": "Mancuernas 10kg V338",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00339",
+      "Nombre": "Cafetera Nespresso V339",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00340",
+      "Nombre": "Tapete de Yoga V340",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00341",
+      "Nombre": "Zapatillas Nike V341",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00342",
+      "Nombre": "Raqueta de Tenis V342",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00343",
+      "Nombre": "Tapete de Yoga V343",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00344",
+      "Nombre": "Jeans Levis V344",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00345",
+      "Nombre": "Sof\u00E1 Seccional V345",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00346",
+      "Nombre": "L\u00E1mpara de Pie V346",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00347",
+      "Nombre": "Aspiradora Roomba V347",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00348",
+      "Nombre": "Mu\u00F1eca Barbie V348",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00349",
+      "Nombre": "Zapatillas Nike V349",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00350",
+      "Nombre": "Mu\u00F1eca Barbie V350",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00351",
+      "Nombre": "Mancuernas 10kg V351",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00352",
+      "Nombre": "Aspiradora Roomba V352",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00353",
+      "Nombre": "Smart TV Samsung 55 V353",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00354",
+      "Nombre": "Jeans Levis V354",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00355",
+      "Nombre": "Chaqueta de Cuero V355",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00356",
+      "Nombre": "iPhone 15 Pro V356",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00357",
+      "Nombre": "Tapete de Yoga V357",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00358",
+      "Nombre": "Rompecabezas 1000p V358",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00359",
+      "Nombre": "Chaqueta de Cuero V359",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00360",
+      "Nombre": "Vestido Zara V360",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00361",
+      "Nombre": "Guantes de Boxeo V361",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00362",
+      "Nombre": "Zapatillas Nike V362",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00363",
+      "Nombre": "Zapatillas Nike V363",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00364",
+      "Nombre": "Mancuernas 10kg V364",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00365",
+      "Nombre": "Rompecabezas 1000p V365",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00366",
+      "Nombre": "Chaqueta de Cuero V366",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00367",
+      "Nombre": "Aspiradora Roomba V367",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00368",
+      "Nombre": "Zapatillas Nike V368",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00369",
+      "Nombre": "Lego Star Wars V369",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00370",
+      "Nombre": "Jeans Levis V370",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00371",
+      "Nombre": "Raqueta de Tenis V371",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00372",
+      "Nombre": "iPhone 15 Pro V372",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00373",
+      "Nombre": "Vestido Zara V373",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00374",
+      "Nombre": "Jeans Levis V374",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00375",
+      "Nombre": "Jeans Levis V375",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00376",
+      "Nombre": "Pelota de F\u00FAtbol V376",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00377",
+      "Nombre": "Jeans Levis V377",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00378",
+      "Nombre": "Aud\u00EDfonos Sony V378",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00379",
+      "Nombre": "Zapatillas Nike V379",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00380",
+      "Nombre": "Bicicleta Est\u00E1tica V380",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00381",
+      "Nombre": "Lego Star Wars V381",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00382",
+      "Nombre": "Sof\u00E1 Seccional V382",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00383",
+      "Nombre": "Consola PS5 V383",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00384",
+      "Nombre": "Guantes de Boxeo V384",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00385",
+      "Nombre": "Rompecabezas 1000p V385",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00386",
+      "Nombre": "Juego de S\u00E1banas V386",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00387",
+      "Nombre": "Lego Star Wars V387",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00388",
+      "Nombre": "Vestido Zara V388",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00389",
+      "Nombre": "Laptop HP Pavilion V389",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00390",
+      "Nombre": "Pelota de F\u00FAtbol V390",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00391",
+      "Nombre": "Tapete de Yoga V391",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00392",
+      "Nombre": "Guantes de Boxeo V392",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00393",
+      "Nombre": "Carro a Control Remoto V393",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00394",
+      "Nombre": "Cafetera Nespresso V394",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00395",
+      "Nombre": "Laptop HP Pavilion V395",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00396",
+      "Nombre": "Chaqueta de Cuero V396",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00397",
+      "Nombre": "Smart TV Samsung 55 V397",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00398",
+      "Nombre": "Smart TV Samsung 55 V398",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00399",
+      "Nombre": "Aspiradora Roomba V399",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00400",
+      "Nombre": "Laptop HP Pavilion V400",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00401",
+      "Nombre": "iPhone 15 Pro V401",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00402",
+      "Nombre": "Mancuernas 10kg V402",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00403",
+      "Nombre": "Guantes de Boxeo V403",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00404",
+      "Nombre": "Aud\u00EDfonos Sony V404",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00405",
+      "Nombre": "Chaqueta de Cuero V405",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00406",
+      "Nombre": "Aspiradora Roomba V406",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00407",
+      "Nombre": "Aud\u00EDfonos Sony V407",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00408",
+      "Nombre": "Raqueta de Tenis V408",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00409",
+      "Nombre": "Consola PS5 V409",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00410",
+      "Nombre": "Juego de S\u00E1banas V410",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00411",
+      "Nombre": "Sof\u00E1 Seccional V411",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00412",
+      "Nombre": "Sof\u00E1 Seccional V412",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00413",
+      "Nombre": "Rompecabezas 1000p V413",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00414",
+      "Nombre": "Aud\u00EDfonos Sony V414",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00415",
+      "Nombre": "Juego de S\u00E1banas V415",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00416",
+      "Nombre": "L\u00E1mpara de Pie V416",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00417",
+      "Nombre": "Aud\u00EDfonos Sony V417",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00418",
+      "Nombre": "Aspiradora Roomba V418",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00419",
+      "Nombre": "Aspiradora Roomba V419",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00420",
+      "Nombre": "Cafetera Nespresso V420",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00421",
+      "Nombre": "Camisa Polo V421",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00422",
+      "Nombre": "Chaqueta de Cuero V422",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00423",
+      "Nombre": "Zapatillas Nike V423",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00424",
+      "Nombre": "Jeans Levis V424",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00425",
+      "Nombre": "Aud\u00EDfonos Sony V425",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00426",
+      "Nombre": "L\u00E1mpara de Pie V426",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00427",
+      "Nombre": "Mancuernas 10kg V427",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00428",
+      "Nombre": "Mancuernas 10kg V428",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00429",
+      "Nombre": "Mu\u00F1eca Barbie V429",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00430",
+      "Nombre": "Laptop HP Pavilion V430",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00431",
+      "Nombre": "Lego Star Wars V431",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00432",
+      "Nombre": "Tapete de Yoga V432",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00433",
+      "Nombre": "Aud\u00EDfonos Sony V433",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00434",
+      "Nombre": "Cafetera Nespresso V434",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00435",
+      "Nombre": "Bicicleta Est\u00E1tica V435",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00436",
+      "Nombre": "Mu\u00F1eca Barbie V436",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00437",
+      "Nombre": "Vestido Zara V437",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00438",
+      "Nombre": "Raqueta de Tenis V438",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00439",
+      "Nombre": "Tapete de Yoga V439",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00440",
+      "Nombre": "Aspiradora Roomba V440",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00441",
+      "Nombre": "Zapatillas Nike V441",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00442",
+      "Nombre": "Cafetera Nespresso V442",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00443",
+      "Nombre": "Consola PS5 V443",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00444",
+      "Nombre": "Juego de S\u00E1banas V444",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00445",
+      "Nombre": "Sof\u00E1 Seccional V445",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00446",
+      "Nombre": "Juego de S\u00E1banas V446",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00447",
+      "Nombre": "Guantes de Boxeo V447",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00448",
+      "Nombre": "Smart TV Samsung 55 V448",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00449",
+      "Nombre": "L\u00E1mpara de Pie V449",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00450",
+      "Nombre": "Bicicleta Est\u00E1tica V450",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00451",
+      "Nombre": "Laptop HP Pavilion V451",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00452",
+      "Nombre": "Aud\u00EDfonos Sony V452",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00453",
+      "Nombre": "Vestido Zara V453",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00454",
+      "Nombre": "Zapatillas Nike V454",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00455",
+      "Nombre": "Lego Star Wars V455",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00456",
+      "Nombre": "Zapatillas Nike V456",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00457",
+      "Nombre": "Sof\u00E1 Seccional V457",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00458",
+      "Nombre": "Carro a Control Remoto V458",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00459",
+      "Nombre": "Aspiradora Roomba V459",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00460",
+      "Nombre": "Aspiradora Roomba V460",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00461",
+      "Nombre": "Juego de S\u00E1banas V461",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00462",
+      "Nombre": "Vestido Zara V462",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00463",
+      "Nombre": "Cafetera Nespresso V463",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00464",
+      "Nombre": "Carro a Control Remoto V464",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00465",
+      "Nombre": "Rompecabezas 1000p V465",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00466",
+      "Nombre": "Cafetera Nespresso V466",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00467",
+      "Nombre": "Pelota de F\u00FAtbol V467",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00468",
+      "Nombre": "Aspiradora Roomba V468",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00469",
+      "Nombre": "iPhone 15 Pro V469",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00470",
+      "Nombre": "Raqueta de Tenis V470",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00471",
+      "Nombre": "Aud\u00EDfonos Sony V471",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00472",
+      "Nombre": "Rompecabezas 1000p V472",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00473",
+      "Nombre": "Smart TV Samsung 55 V473",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00474",
+      "Nombre": "Lego Star Wars V474",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00475",
+      "Nombre": "Carro a Control Remoto V475",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00476",
+      "Nombre": "Pelota de F\u00FAtbol V476",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00477",
+      "Nombre": "Camisa Polo V477",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00478",
+      "Nombre": "Jeans Levis V478",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00479",
+      "Nombre": "Laptop HP Pavilion V479",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00480",
+      "Nombre": "Camisa Polo V480",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00481",
+      "Nombre": "Consola PS5 V481",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00482",
+      "Nombre": "Consola PS5 V482",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00483",
+      "Nombre": "Laptop HP Pavilion V483",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00484",
+      "Nombre": "Consola PS5 V484",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00485",
+      "Nombre": "Smart TV Samsung 55 V485",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00486",
+      "Nombre": "Vestido Zara V486",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00487",
+      "Nombre": "Mu\u00F1eca Barbie V487",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00488",
+      "Nombre": "Jeans Levis V488",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00489",
+      "Nombre": "Consola PS5 V489",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00490",
+      "Nombre": "Aspiradora Roomba V490",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00491",
+      "Nombre": "Zapatillas Nike V491",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00492",
+      "Nombre": "Aud\u00EDfonos Sony V492",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00493",
+      "Nombre": "Cafetera Nespresso V493",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00494",
+      "Nombre": "Aud\u00EDfonos Sony V494",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00495",
+      "Nombre": "Consola PS5 V495",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00496",
+      "Nombre": "Juego de S\u00E1banas V496",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00497",
+      "Nombre": "Tapete de Yoga V497",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00498",
+      "Nombre": "Aspiradora Roomba V498",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00499",
+      "Nombre": "Smart TV Samsung 55 V499",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00500",
+      "Nombre": "Consola PS5 V500",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00501",
+      "Nombre": "Jeans Levis V501",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00502",
+      "Nombre": "Carro a Control Remoto V502",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00503",
+      "Nombre": "Aud\u00EDfonos Sony V503",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00504",
+      "Nombre": "Mancuernas 10kg V504",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00505",
+      "Nombre": "Bicicleta Est\u00E1tica V505",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00506",
+      "Nombre": "Carro a Control Remoto V506",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00507",
+      "Nombre": "Vestido Zara V507",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00508",
+      "Nombre": "Aspiradora Roomba V508",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00509",
+      "Nombre": "Guantes de Boxeo V509",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00510",
+      "Nombre": "Bicicleta Est\u00E1tica V510",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00511",
+      "Nombre": "Mancuernas 10kg V511",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00512",
+      "Nombre": "Smart TV Samsung 55 V512",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00513",
+      "Nombre": "Guantes de Boxeo V513",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00514",
+      "Nombre": "iPhone 15 Pro V514",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00515",
+      "Nombre": "Zapatillas Nike V515",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00516",
+      "Nombre": "Bicicleta Est\u00E1tica V516",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00517",
+      "Nombre": "Smart TV Samsung 55 V517",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00518",
+      "Nombre": "Lego Star Wars V518",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00519",
+      "Nombre": "Zapatillas Nike V519",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00520",
+      "Nombre": "Rompecabezas 1000p V520",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00521",
+      "Nombre": "Smart TV Samsung 55 V521",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00522",
+      "Nombre": "Lego Star Wars V522",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00523",
+      "Nombre": "Zapatillas Nike V523",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00524",
+      "Nombre": "Guantes de Boxeo V524",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00525",
+      "Nombre": "Mu\u00F1eca Barbie V525",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00526",
+      "Nombre": "Aud\u00EDfonos Sony V526",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00527",
+      "Nombre": "Consola PS5 V527",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00528",
+      "Nombre": "Lego Star Wars V528",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00529",
+      "Nombre": "Tapete de Yoga V529",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00530",
+      "Nombre": "Bicicleta Est\u00E1tica V530",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00531",
+      "Nombre": "Bicicleta Est\u00E1tica V531",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00532",
+      "Nombre": "Guantes de Boxeo V532",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00533",
+      "Nombre": "Raqueta de Tenis V533",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00534",
+      "Nombre": "Rompecabezas 1000p V534",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00535",
+      "Nombre": "Laptop HP Pavilion V535",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00536",
+      "Nombre": "Mu\u00F1eca Barbie V536",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00537",
+      "Nombre": "Jeans Levis V537",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00538",
+      "Nombre": "Sof\u00E1 Seccional V538",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00539",
+      "Nombre": "Juego de S\u00E1banas V539",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00540",
+      "Nombre": "Pelota de F\u00FAtbol V540",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00541",
+      "Nombre": "Bicicleta Est\u00E1tica V541",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00542",
+      "Nombre": "Mancuernas 10kg V542",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00543",
+      "Nombre": "Laptop HP Pavilion V543",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00544",
+      "Nombre": "Jeans Levis V544",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00545",
+      "Nombre": "Rompecabezas 1000p V545",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00546",
+      "Nombre": "Cafetera Nespresso V546",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00547",
+      "Nombre": "Bicicleta Est\u00E1tica V547",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00548",
+      "Nombre": "Consola PS5 V548",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00549",
+      "Nombre": "Sof\u00E1 Seccional V549",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00550",
+      "Nombre": "Juego de S\u00E1banas V550",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00551",
+      "Nombre": "Aspiradora Roomba V551",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00552",
+      "Nombre": "Camisa Polo V552",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00553",
+      "Nombre": "Cafetera Nespresso V553",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00554",
+      "Nombre": "Guantes de Boxeo V554",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00555",
+      "Nombre": "Vestido Zara V555",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00556",
+      "Nombre": "iPhone 15 Pro V556",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00557",
+      "Nombre": "Cafetera Nespresso V557",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00558",
+      "Nombre": "Vestido Zara V558",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00559",
+      "Nombre": "Aspiradora Roomba V559",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00560",
+      "Nombre": "Aud\u00EDfonos Sony V560",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00561",
+      "Nombre": "Rompecabezas 1000p V561",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00562",
+      "Nombre": "Mu\u00F1eca Barbie V562",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00563",
+      "Nombre": "Jeans Levis V563",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00564",
+      "Nombre": "Mu\u00F1eca Barbie V564",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00565",
+      "Nombre": "Bicicleta Est\u00E1tica V565",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00566",
+      "Nombre": "Sof\u00E1 Seccional V566",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00567",
+      "Nombre": "Lego Star Wars V567",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00568",
+      "Nombre": "Lego Star Wars V568",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00569",
+      "Nombre": "Guantes de Boxeo V569",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00570",
+      "Nombre": "Chaqueta de Cuero V570",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00571",
+      "Nombre": "Consola PS5 V571",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00572",
+      "Nombre": "Jeans Levis V572",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00573",
+      "Nombre": "Pelota de F\u00FAtbol V573",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00574",
+      "Nombre": "Cafetera Nespresso V574",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00575",
+      "Nombre": "Rompecabezas 1000p V575",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00576",
+      "Nombre": "Consola PS5 V576",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00577",
+      "Nombre": "Bicicleta Est\u00E1tica V577",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00578",
+      "Nombre": "Guantes de Boxeo V578",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00579",
+      "Nombre": "Raqueta de Tenis V579",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00580",
+      "Nombre": "Camisa Polo V580",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00581",
+      "Nombre": "Guantes de Boxeo V581",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00582",
+      "Nombre": "Aud\u00EDfonos Sony V582",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00583",
+      "Nombre": "Smart TV Samsung 55 V583",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00584",
+      "Nombre": "Cafetera Nespresso V584",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00585",
+      "Nombre": "Pelota de F\u00FAtbol V585",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00586",
+      "Nombre": "Jeans Levis V586",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00587",
+      "Nombre": "Sof\u00E1 Seccional V587",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00588",
+      "Nombre": "Aspiradora Roomba V588",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00589",
+      "Nombre": "Pelota de F\u00FAtbol V589",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00590",
+      "Nombre": "Cafetera Nespresso V590",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00591",
+      "Nombre": "Aud\u00EDfonos Sony V591",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00592",
+      "Nombre": "Cafetera Nespresso V592",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00593",
+      "Nombre": "Tapete de Yoga V593",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00594",
+      "Nombre": "Aspiradora Roomba V594",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00595",
+      "Nombre": "iPhone 15 Pro V595",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00596",
+      "Nombre": "Cafetera Nespresso V596",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00597",
+      "Nombre": "Sof\u00E1 Seccional V597",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00598",
+      "Nombre": "Camisa Polo V598",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00599",
+      "Nombre": "Mu\u00F1eca Barbie V599",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00600",
+      "Nombre": "Tapete de Yoga V600",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00601",
+      "Nombre": "Juego de S\u00E1banas V601",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00602",
+      "Nombre": "Bicicleta Est\u00E1tica V602",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00603",
+      "Nombre": "Juego de S\u00E1banas V603",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00604",
+      "Nombre": "Raqueta de Tenis V604",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00605",
+      "Nombre": "Bicicleta Est\u00E1tica V605",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00606",
+      "Nombre": "Pelota de F\u00FAtbol V606",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00607",
+      "Nombre": "iPhone 15 Pro V607",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00608",
+      "Nombre": "Laptop HP Pavilion V608",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00609",
+      "Nombre": "Mu\u00F1eca Barbie V609",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00610",
+      "Nombre": "Aud\u00EDfonos Sony V610",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00611",
+      "Nombre": "L\u00E1mpara de Pie V611",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00612",
+      "Nombre": "Cafetera Nespresso V612",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00613",
+      "Nombre": "Tapete de Yoga V613",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00614",
+      "Nombre": "Consola PS5 V614",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00615",
+      "Nombre": "Juego de S\u00E1banas V615",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00616",
+      "Nombre": "Raqueta de Tenis V616",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00617",
+      "Nombre": "Rompecabezas 1000p V617",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00618",
+      "Nombre": "L\u00E1mpara de Pie V618",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00619",
+      "Nombre": "Pelota de F\u00FAtbol V619",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00620",
+      "Nombre": "Consola PS5 V620",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00621",
+      "Nombre": "Smart TV Samsung 55 V621",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00622",
+      "Nombre": "Rompecabezas 1000p V622",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00623",
+      "Nombre": "Jeans Levis V623",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00624",
+      "Nombre": "Mancuernas 10kg V624",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00625",
+      "Nombre": "Smart TV Samsung 55 V625",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00626",
+      "Nombre": "Rompecabezas 1000p V626",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00627",
+      "Nombre": "Lego Star Wars V627",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00628",
+      "Nombre": "Consola PS5 V628",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00629",
+      "Nombre": "Aspiradora Roomba V629",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00630",
+      "Nombre": "Mancuernas 10kg V630",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00631",
+      "Nombre": "Juego de S\u00E1banas V631",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00632",
+      "Nombre": "Lego Star Wars V632",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00633",
+      "Nombre": "Cafetera Nespresso V633",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00634",
+      "Nombre": "Mu\u00F1eca Barbie V634",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00635",
+      "Nombre": "Vestido Zara V635",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00636",
+      "Nombre": "Laptop HP Pavilion V636",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00637",
+      "Nombre": "Carro a Control Remoto V637",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00638",
+      "Nombre": "Tapete de Yoga V638",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00639",
+      "Nombre": "Sof\u00E1 Seccional V639",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00640",
+      "Nombre": "Mancuernas 10kg V640",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00641",
+      "Nombre": "Camisa Polo V641",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00642",
+      "Nombre": "Aspiradora Roomba V642",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00643",
+      "Nombre": "Chaqueta de Cuero V643",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00644",
+      "Nombre": "L\u00E1mpara de Pie V644",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00645",
+      "Nombre": "Mu\u00F1eca Barbie V645",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00646",
+      "Nombre": "iPhone 15 Pro V646",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00647",
+      "Nombre": "Aud\u00EDfonos Sony V647",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00648",
+      "Nombre": "Jeans Levis V648",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00649",
+      "Nombre": "Tapete de Yoga V649",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00650",
+      "Nombre": "Cafetera Nespresso V650",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00651",
+      "Nombre": "Guantes de Boxeo V651",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00652",
+      "Nombre": "Lego Star Wars V652",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00653",
+      "Nombre": "Carro a Control Remoto V653",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00654",
+      "Nombre": "Guantes de Boxeo V654",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00655",
+      "Nombre": "Aud\u00EDfonos Sony V655",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00656",
+      "Nombre": "Juego de S\u00E1banas V656",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00657",
+      "Nombre": "Camisa Polo V657",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00658",
+      "Nombre": "Vestido Zara V658",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00659",
+      "Nombre": "Cafetera Nespresso V659",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00660",
+      "Nombre": "Zapatillas Nike V660",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00661",
+      "Nombre": "Chaqueta de Cuero V661",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00662",
+      "Nombre": "Carro a Control Remoto V662",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00663",
+      "Nombre": "Camisa Polo V663",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00664",
+      "Nombre": "Smart TV Samsung 55 V664",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00665",
+      "Nombre": "Cafetera Nespresso V665",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00666",
+      "Nombre": "Pelota de F\u00FAtbol V666",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00667",
+      "Nombre": "Bicicleta Est\u00E1tica V667",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00668",
+      "Nombre": "Aud\u00EDfonos Sony V668",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00669",
+      "Nombre": "Pelota de F\u00FAtbol V669",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00670",
+      "Nombre": "Laptop HP Pavilion V670",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00671",
+      "Nombre": "Rompecabezas 1000p V671",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00672",
+      "Nombre": "Lego Star Wars V672",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00673",
+      "Nombre": "Guantes de Boxeo V673",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00674",
+      "Nombre": "Guantes de Boxeo V674",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00675",
+      "Nombre": "Camisa Polo V675",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00676",
+      "Nombre": "Guantes de Boxeo V676",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00677",
+      "Nombre": "iPhone 15 Pro V677",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00678",
+      "Nombre": "Guantes de Boxeo V678",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00679",
+      "Nombre": "Lego Star Wars V679",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00680",
+      "Nombre": "Mancuernas 10kg V680",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00681",
+      "Nombre": "iPhone 15 Pro V681",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00682",
+      "Nombre": "Mu\u00F1eca Barbie V682",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00683",
+      "Nombre": "Aspiradora Roomba V683",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00684",
+      "Nombre": "Zapatillas Nike V684",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00685",
+      "Nombre": "L\u00E1mpara de Pie V685",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00686",
+      "Nombre": "Zapatillas Nike V686",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00687",
+      "Nombre": "Tapete de Yoga V687",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00688",
+      "Nombre": "Vestido Zara V688",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00689",
+      "Nombre": "Cafetera Nespresso V689",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00690",
+      "Nombre": "Mu\u00F1eca Barbie V690",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00691",
+      "Nombre": "Vestido Zara V691",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00692",
+      "Nombre": "Smart TV Samsung 55 V692",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00693",
+      "Nombre": "Chaqueta de Cuero V693",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00694",
+      "Nombre": "Lego Star Wars V694",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00695",
+      "Nombre": "Camisa Polo V695",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00696",
+      "Nombre": "Rompecabezas 1000p V696",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00697",
+      "Nombre": "Rompecabezas 1000p V697",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00698",
+      "Nombre": "Vestido Zara V698",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00699",
+      "Nombre": "Raqueta de Tenis V699",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00700",
+      "Nombre": "Cafetera Nespresso V700",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00701",
+      "Nombre": "Zapatillas Nike V701",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00702",
+      "Nombre": "Consola PS5 V702",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00703",
+      "Nombre": "Smart TV Samsung 55 V703",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00704",
+      "Nombre": "Raqueta de Tenis V704",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00705",
+      "Nombre": "Lego Star Wars V705",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00706",
+      "Nombre": "Bicicleta Est\u00E1tica V706",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00707",
+      "Nombre": "Rompecabezas 1000p V707",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00708",
+      "Nombre": "Zapatillas Nike V708",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00709",
+      "Nombre": "Jeans Levis V709",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00710",
+      "Nombre": "Tapete de Yoga V710",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00711",
+      "Nombre": "Pelota de F\u00FAtbol V711",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00712",
+      "Nombre": "Pelota de F\u00FAtbol V712",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00713",
+      "Nombre": "Chaqueta de Cuero V713",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00714",
+      "Nombre": "Mu\u00F1eca Barbie V714",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00715",
+      "Nombre": "iPhone 15 Pro V715",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00716",
+      "Nombre": "Aspiradora Roomba V716",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00717",
+      "Nombre": "L\u00E1mpara de Pie V717",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00718",
+      "Nombre": "Tapete de Yoga V718",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00719",
+      "Nombre": "Mancuernas 10kg V719",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00720",
+      "Nombre": "Mancuernas 10kg V720",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00721",
+      "Nombre": "Aspiradora Roomba V721",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00722",
+      "Nombre": "Raqueta de Tenis V722",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00723",
+      "Nombre": "Lego Star Wars V723",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00724",
+      "Nombre": "Bicicleta Est\u00E1tica V724",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00725",
+      "Nombre": "Camisa Polo V725",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00726",
+      "Nombre": "Raqueta de Tenis V726",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00727",
+      "Nombre": "Lego Star Wars V727",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00728",
+      "Nombre": "Tapete de Yoga V728",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00729",
+      "Nombre": "Raqueta de Tenis V729",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00730",
+      "Nombre": "Juego de S\u00E1banas V730",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00731",
+      "Nombre": "Juego de S\u00E1banas V731",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00732",
+      "Nombre": "Sof\u00E1 Seccional V732",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00733",
+      "Nombre": "Cafetera Nespresso V733",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00734",
+      "Nombre": "Camisa Polo V734",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00735",
+      "Nombre": "Bicicleta Est\u00E1tica V735",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00736",
+      "Nombre": "Sof\u00E1 Seccional V736",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00737",
+      "Nombre": "Camisa Polo V737",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00738",
+      "Nombre": "Pelota de F\u00FAtbol V738",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00739",
+      "Nombre": "Lego Star Wars V739",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00740",
+      "Nombre": "Rompecabezas 1000p V740",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00741",
+      "Nombre": "Mancuernas 10kg V741",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00742",
+      "Nombre": "Chaqueta de Cuero V742",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00743",
+      "Nombre": "iPhone 15 Pro V743",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00744",
+      "Nombre": "Aspiradora Roomba V744",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00745",
+      "Nombre": "Vestido Zara V745",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00746",
+      "Nombre": "Guantes de Boxeo V746",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00747",
+      "Nombre": "Carro a Control Remoto V747",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00748",
+      "Nombre": "Juego de S\u00E1banas V748",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00749",
+      "Nombre": "Vestido Zara V749",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00750",
+      "Nombre": "Guantes de Boxeo V750",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00751",
+      "Nombre": "Pelota de F\u00FAtbol V751",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00752",
+      "Nombre": "iPhone 15 Pro V752",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00753",
+      "Nombre": "Lego Star Wars V753",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00754",
+      "Nombre": "Mu\u00F1eca Barbie V754",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00755",
+      "Nombre": "Consola PS5 V755",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00756",
+      "Nombre": "Smart TV Samsung 55 V756",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00757",
+      "Nombre": "Smart TV Samsung 55 V757",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00758",
+      "Nombre": "Aud\u00EDfonos Sony V758",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00759",
+      "Nombre": "Zapatillas Nike V759",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00760",
+      "Nombre": "Lego Star Wars V760",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00761",
+      "Nombre": "Aud\u00EDfonos Sony V761",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00762",
+      "Nombre": "Camisa Polo V762",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00763",
+      "Nombre": "Chaqueta de Cuero V763",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00764",
+      "Nombre": "Smart TV Samsung 55 V764",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00765",
+      "Nombre": "Mu\u00F1eca Barbie V765",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00766",
+      "Nombre": "Lego Star Wars V766",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00767",
+      "Nombre": "Juego de S\u00E1banas V767",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00768",
+      "Nombre": "Camisa Polo V768",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00769",
+      "Nombre": "Smart TV Samsung 55 V769",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00770",
+      "Nombre": "Lego Star Wars V770",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00771",
+      "Nombre": "Cafetera Nespresso V771",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00772",
+      "Nombre": "Mancuernas 10kg V772",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00773",
+      "Nombre": "Rompecabezas 1000p V773",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00774",
+      "Nombre": "Bicicleta Est\u00E1tica V774",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00775",
+      "Nombre": "Smart TV Samsung 55 V775",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00776",
+      "Nombre": "Mancuernas 10kg V776",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00777",
+      "Nombre": "Raqueta de Tenis V777",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00778",
+      "Nombre": "Cafetera Nespresso V778",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00779",
+      "Nombre": "Guantes de Boxeo V779",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00780",
+      "Nombre": "Tapete de Yoga V780",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00781",
+      "Nombre": "Jeans Levis V781",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00782",
+      "Nombre": "Pelota de F\u00FAtbol V782",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00783",
+      "Nombre": "L\u00E1mpara de Pie V783",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00784",
+      "Nombre": "iPhone 15 Pro V784",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00785",
+      "Nombre": "Rompecabezas 1000p V785",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00786",
+      "Nombre": "Carro a Control Remoto V786",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00787",
+      "Nombre": "Cafetera Nespresso V787",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00788",
+      "Nombre": "Sof\u00E1 Seccional V788",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00789",
+      "Nombre": "Tapete de Yoga V789",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00790",
+      "Nombre": "Aud\u00EDfonos Sony V790",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00791",
+      "Nombre": "Raqueta de Tenis V791",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00792",
+      "Nombre": "Lego Star Wars V792",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00793",
+      "Nombre": "Zapatillas Nike V793",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00794",
+      "Nombre": "Carro a Control Remoto V794",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00795",
+      "Nombre": "Laptop HP Pavilion V795",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00796",
+      "Nombre": "Raqueta de Tenis V796",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00797",
+      "Nombre": "Laptop HP Pavilion V797",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00798",
+      "Nombre": "Tapete de Yoga V798",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00799",
+      "Nombre": "Vestido Zara V799",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00800",
+      "Nombre": "Bicicleta Est\u00E1tica V800",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00801",
+      "Nombre": "Guantes de Boxeo V801",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00802",
+      "Nombre": "Aud\u00EDfonos Sony V802",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00803",
+      "Nombre": "Mancuernas 10kg V803",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00804",
+      "Nombre": "Lego Star Wars V804",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00805",
+      "Nombre": "Raqueta de Tenis V805",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00806",
+      "Nombre": "Raqueta de Tenis V806",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00807",
+      "Nombre": "Smart TV Samsung 55 V807",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00808",
+      "Nombre": "Camisa Polo V808",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00809",
+      "Nombre": "Chaqueta de Cuero V809",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00810",
+      "Nombre": "Vestido Zara V810",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00811",
+      "Nombre": "Mancuernas 10kg V811",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00812",
+      "Nombre": "Mancuernas 10kg V812",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00813",
+      "Nombre": "Vestido Zara V813",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00814",
+      "Nombre": "Smart TV Samsung 55 V814",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00815",
+      "Nombre": "L\u00E1mpara de Pie V815",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00816",
+      "Nombre": "Smart TV Samsung 55 V816",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00817",
+      "Nombre": "Guantes de Boxeo V817",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00818",
+      "Nombre": "Cafetera Nespresso V818",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00819",
+      "Nombre": "Raqueta de Tenis V819",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00820",
+      "Nombre": "Smart TV Samsung 55 V820",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00821",
+      "Nombre": "Vestido Zara V821",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00822",
+      "Nombre": "L\u00E1mpara de Pie V822",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00823",
+      "Nombre": "Juego de S\u00E1banas V823",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00824",
+      "Nombre": "Tapete de Yoga V824",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00825",
+      "Nombre": "Smart TV Samsung 55 V825",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00826",
+      "Nombre": "Camisa Polo V826",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00827",
+      "Nombre": "Consola PS5 V827",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00828",
+      "Nombre": "Cafetera Nespresso V828",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00829",
+      "Nombre": "Bicicleta Est\u00E1tica V829",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00830",
+      "Nombre": "Bicicleta Est\u00E1tica V830",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00831",
+      "Nombre": "Camisa Polo V831",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00832",
+      "Nombre": "Guantes de Boxeo V832",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00833",
+      "Nombre": "Rompecabezas 1000p V833",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00834",
+      "Nombre": "Sof\u00E1 Seccional V834",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00835",
+      "Nombre": "Carro a Control Remoto V835",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00836",
+      "Nombre": "Aspiradora Roomba V836",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00837",
+      "Nombre": "Camisa Polo V837",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00838",
+      "Nombre": "Zapatillas Nike V838",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00839",
+      "Nombre": "Juego de S\u00E1banas V839",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00840",
+      "Nombre": "Mancuernas 10kg V840",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00841",
+      "Nombre": "Mancuernas 10kg V841",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00842",
+      "Nombre": "Rompecabezas 1000p V842",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00843",
+      "Nombre": "Cafetera Nespresso V843",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00844",
+      "Nombre": "Raqueta de Tenis V844",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00845",
+      "Nombre": "Consola PS5 V845",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00846",
+      "Nombre": "iPhone 15 Pro V846",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00847",
+      "Nombre": "Cafetera Nespresso V847",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00848",
+      "Nombre": "Lego Star Wars V848",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00849",
+      "Nombre": "Vestido Zara V849",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00850",
+      "Nombre": "iPhone 15 Pro V850",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00851",
+      "Nombre": "Aspiradora Roomba V851",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00852",
+      "Nombre": "Mancuernas 10kg V852",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00853",
+      "Nombre": "Chaqueta de Cuero V853",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00854",
+      "Nombre": "Consola PS5 V854",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00855",
+      "Nombre": "Laptop HP Pavilion V855",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00856",
+      "Nombre": "Zapatillas Nike V856",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00857",
+      "Nombre": "Sof\u00E1 Seccional V857",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00858",
+      "Nombre": "Consola PS5 V858",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00859",
+      "Nombre": "Pelota de F\u00FAtbol V859",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00860",
+      "Nombre": "Smart TV Samsung 55 V860",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00861",
+      "Nombre": "Guantes de Boxeo V861",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00862",
+      "Nombre": "Zapatillas Nike V862",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00863",
+      "Nombre": "Lego Star Wars V863",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00864",
+      "Nombre": "Mu\u00F1eca Barbie V864",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00865",
+      "Nombre": "Sof\u00E1 Seccional V865",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00866",
+      "Nombre": "Aspiradora Roomba V866",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00867",
+      "Nombre": "iPhone 15 Pro V867",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00868",
+      "Nombre": "Guantes de Boxeo V868",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00869",
+      "Nombre": "Sof\u00E1 Seccional V869",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00870",
+      "Nombre": "Raqueta de Tenis V870",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00871",
+      "Nombre": "Vestido Zara V871",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00872",
+      "Nombre": "L\u00E1mpara de Pie V872",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00873",
+      "Nombre": "Carro a Control Remoto V873",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00874",
+      "Nombre": "Juego de S\u00E1banas V874",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00875",
+      "Nombre": "Smart TV Samsung 55 V875",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00876",
+      "Nombre": "Pelota de F\u00FAtbol V876",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00877",
+      "Nombre": "Juego de S\u00E1banas V877",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00878",
+      "Nombre": "Consola PS5 V878",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00879",
+      "Nombre": "Guantes de Boxeo V879",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00880",
+      "Nombre": "Mancuernas 10kg V880",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00881",
+      "Nombre": "Cafetera Nespresso V881",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00882",
+      "Nombre": "iPhone 15 Pro V882",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00883",
+      "Nombre": "Tapete de Yoga V883",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00884",
+      "Nombre": "Bicicleta Est\u00E1tica V884",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00885",
+      "Nombre": "Mu\u00F1eca Barbie V885",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00886",
+      "Nombre": "Lego Star Wars V886",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00887",
+      "Nombre": "Mancuernas 10kg V887",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00888",
+      "Nombre": "Bicicleta Est\u00E1tica V888",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00889",
+      "Nombre": "Mancuernas 10kg V889",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00890",
+      "Nombre": "Bicicleta Est\u00E1tica V890",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00891",
+      "Nombre": "Lego Star Wars V891",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00892",
+      "Nombre": "Zapatillas Nike V892",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00893",
+      "Nombre": "Carro a Control Remoto V893",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00894",
+      "Nombre": "Consola PS5 V894",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00895",
+      "Nombre": "Vestido Zara V895",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00896",
+      "Nombre": "Laptop HP Pavilion V896",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00897",
+      "Nombre": "Aspiradora Roomba V897",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00898",
+      "Nombre": "Camisa Polo V898",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00899",
+      "Nombre": "iPhone 15 Pro V899",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00900",
+      "Nombre": "Smart TV Samsung 55 V900",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00901",
+      "Nombre": "Aspiradora Roomba V901",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00902",
+      "Nombre": "Carro a Control Remoto V902",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00903",
+      "Nombre": "Tapete de Yoga V903",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00904",
+      "Nombre": "Consola PS5 V904",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00905",
+      "Nombre": "Camisa Polo V905",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00906",
+      "Nombre": "Aspiradora Roomba V906",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00907",
+      "Nombre": "Juego de S\u00E1banas V907",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00908",
+      "Nombre": "L\u00E1mpara de Pie V908",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00909",
+      "Nombre": "Aspiradora Roomba V909",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00910",
+      "Nombre": "Vestido Zara V910",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00911",
+      "Nombre": "Lego Star Wars V911",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00912",
+      "Nombre": "Mancuernas 10kg V912",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00913",
+      "Nombre": "Bicicleta Est\u00E1tica V913",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00914",
+      "Nombre": "iPhone 15 Pro V914",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00915",
+      "Nombre": "Jeans Levis V915",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00916",
+      "Nombre": "Sof\u00E1 Seccional V916",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00917",
+      "Nombre": "Sof\u00E1 Seccional V917",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00918",
+      "Nombre": "Smart TV Samsung 55 V918",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00919",
+      "Nombre": "Aspiradora Roomba V919",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00920",
+      "Nombre": "Guantes de Boxeo V920",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00921",
+      "Nombre": "Raqueta de Tenis V921",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00922",
+      "Nombre": "Camisa Polo V922",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00923",
+      "Nombre": "iPhone 15 Pro V923",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00924",
+      "Nombre": "Cafetera Nespresso V924",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00925",
+      "Nombre": "Sof\u00E1 Seccional V925",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00926",
+      "Nombre": "Aud\u00EDfonos Sony V926",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00927",
+      "Nombre": "Vestido Zara V927",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00928",
+      "Nombre": "Lego Star Wars V928",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00929",
+      "Nombre": "Rompecabezas 1000p V929",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00930",
+      "Nombre": "Carro a Control Remoto V930",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00931",
+      "Nombre": "Mu\u00F1eca Barbie V931",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00932",
+      "Nombre": "Mancuernas 10kg V932",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00933",
+      "Nombre": "Mancuernas 10kg V933",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00934",
+      "Nombre": "Camisa Polo V934",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00935",
+      "Nombre": "Rompecabezas 1000p V935",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00936",
+      "Nombre": "Lego Star Wars V936",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00937",
+      "Nombre": "Camisa Polo V937",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00938",
+      "Nombre": "iPhone 15 Pro V938",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00939",
+      "Nombre": "Aspiradora Roomba V939",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00940",
+      "Nombre": "Juego de S\u00E1banas V940",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00941",
+      "Nombre": "Consola PS5 V941",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00942",
+      "Nombre": "Juego de S\u00E1banas V942",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00943",
+      "Nombre": "Pelota de F\u00FAtbol V943",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00944",
+      "Nombre": "Cafetera Nespresso V944",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00945",
+      "Nombre": "Sof\u00E1 Seccional V945",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00946",
+      "Nombre": "Lego Star Wars V946",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00947",
+      "Nombre": "Smart TV Samsung 55 V947",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00948",
+      "Nombre": "Rompecabezas 1000p V948",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00949",
+      "Nombre": "Cafetera Nespresso V949",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00950",
+      "Nombre": "Smart TV Samsung 55 V950",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00951",
+      "Nombre": "Consola PS5 V951",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00952",
+      "Nombre": "Aud\u00EDfonos Sony V952",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00953",
+      "Nombre": "Smart TV Samsung 55 V953",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00954",
+      "Nombre": "Sof\u00E1 Seccional V954",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00955",
+      "Nombre": "Pelota de F\u00FAtbol V955",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00956",
+      "Nombre": "Rompecabezas 1000p V956",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00957",
+      "Nombre": "Bicicleta Est\u00E1tica V957",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00958",
+      "Nombre": "Cafetera Nespresso V958",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00959",
+      "Nombre": "Laptop HP Pavilion V959",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00960",
+      "Nombre": "Pelota de F\u00FAtbol V960",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00961",
+      "Nombre": "Aspiradora Roomba V961",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00962",
+      "Nombre": "Mu\u00F1eca Barbie V962",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00963",
+      "Nombre": "Guantes de Boxeo V963",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00964",
+      "Nombre": "Jeans Levis V964",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00965",
+      "Nombre": "Bicicleta Est\u00E1tica V965",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00966",
+      "Nombre": "Raqueta de Tenis V966",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00967",
+      "Nombre": "Zapatillas Nike V967",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00968",
+      "Nombre": "Zapatillas Nike V968",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00969",
+      "Nombre": "iPhone 15 Pro V969",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00970",
+      "Nombre": "Smart TV Samsung 55 V970",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00971",
+      "Nombre": "Vestido Zara V971",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00972",
+      "Nombre": "Aud\u00EDfonos Sony V972",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00973",
+      "Nombre": "Sof\u00E1 Seccional V973",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00974",
+      "Nombre": "Jeans Levis V974",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00975",
+      "Nombre": "L\u00E1mpara de Pie V975",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00976",
+      "Nombre": "Carro a Control Remoto V976",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00977",
+      "Nombre": "Mu\u00F1eca Barbie V977",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00978",
+      "Nombre": "Camisa Polo V978",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00979",
+      "Nombre": "Laptop HP Pavilion V979",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00980",
+      "Nombre": "Raqueta de Tenis V980",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00981",
+      "Nombre": "Juego de S\u00E1banas V981",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00982",
+      "Nombre": "Juego de S\u00E1banas V982",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00983",
+      "Nombre": "Juego de S\u00E1banas V983",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00984",
+      "Nombre": "Consola PS5 V984",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00985",
+      "Nombre": "Pelota de F\u00FAtbol V985",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00986",
+      "Nombre": "Mancuernas 10kg V986",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00987",
+      "Nombre": "Juego de S\u00E1banas V987",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00988",
+      "Nombre": "Mu\u00F1eca Barbie V988",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00989",
+      "Nombre": "Zapatillas Nike V989",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00990",
+      "Nombre": "Mu\u00F1eca Barbie V990",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00991",
+      "Nombre": "Aud\u00EDfonos Sony V991",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00992",
+      "Nombre": "Aud\u00EDfonos Sony V992",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00993",
+      "Nombre": "Raqueta de Tenis V993",
+      "Categor\u00EDa": "Deportes"
+    },
+    {
+      "IdProducto": "P00994",
+      "Nombre": "Pelota de F\u00FAtbol V994",
+      "Categor\u00EDa": "Juguetes"
+    },
+    {
+      "IdProducto": "P00995",
+      "Nombre": "L\u00E1mpara de Pie V995",
+      "Categor\u00EDa": "Hogar"
+    },
+    {
+      "IdProducto": "P00996",
+      "Nombre": "Camisa Polo V996",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00997",
+      "Nombre": "Camisa Polo V997",
+      "Categor\u00EDa": "Ropa"
+    },
+    {
+      "IdProducto": "P00998",
+      "Nombre": "Laptop HP Pavilion V998",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P00999",
+      "Nombre": "Consola PS5 V999",
+      "Categor\u00EDa": "Electr\u00F3nica"
+    },
+    {
+      "IdProducto": "P01000",
+      "Nombre": "Tapete de Yoga V1000",
+      "Categor\u00EDa": "Deportes"
     }
   ],
-  "ExtractedAtUtc": "2026-12-01T03:54:56.8345311Z",
-  "Duration": "00:00:00.0182041",
-  "Count": 200
+  "ExtractedAtUtc": "2026-12-01T06:25:04.2439798Z",
+  "Duration": "00:00:00.0244700",
+  "Count": 1000
 }
