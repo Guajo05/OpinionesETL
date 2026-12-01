@@ -2,1607 +2,4007 @@
   "SourceName": "api:social_comments",
   "Records": [
     {
-      "IdComment": "T0001",
-      "IdCliente": "C019",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-15",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
+      "IdComment": "T00001",
+      "IdCliente": "C06582",
+      "IdProducto": "P00701",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-14",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
     },
     {
-      "IdComment": "T0002",
+      "IdComment": "T00002",
+      "IdCliente": "C04083",
+      "IdProducto": "P00858",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-15",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00003",
       "IdCliente": "",
-      "IdProducto": "P006",
+      "IdProducto": "P00935",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-27",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00004",
+      "IdCliente": "C01113",
+      "IdProducto": "P00394",
       "Fuente": "Twitter",
-      "Fecha": "2025-08-27",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
+      "Fecha": "2025-12-18",
+      "Comentario": "Es regular, nada del otro mundo."
     },
     {
-      "IdComment": "T0003",
-      "IdCliente": "",
-      "IdProducto": "P008",
+      "IdComment": "T00005",
+      "IdCliente": "C04466",
+      "IdProducto": "P00820",
       "Fuente": "Instagram",
-      "Fecha": "2025-07-28",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
+      "Fecha": "2025-05-06",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
     },
     {
-      "IdComment": "T0004",
+      "IdComment": "T00006",
       "IdCliente": "",
-      "IdProducto": "P015",
+      "IdProducto": "P00432",
       "Fuente": "Twitter",
-      "Fecha": "2025-09-05",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
+      "Fecha": "2025-05-15",
+      "Comentario": "Muy buena calidad, lo recomiendo."
     },
     {
-      "IdComment": "T0005",
-      "IdCliente": "C031",
-      "IdProducto": "P010",
+      "IdComment": "T00007",
+      "IdCliente": "C03134",
+      "IdProducto": "P00408",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-21",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00008",
+      "IdCliente": "C09704",
+      "IdProducto": "P00956",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-11",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00009",
+      "IdCliente": "",
+      "IdProducto": "P00719",
       "Fuente": "Instagram",
-      "Fecha": "2025-09-04",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
+      "Fecha": "2025-02-16",
+      "Comentario": "No cumple con lo anunciado."
     },
     {
-      "IdComment": "T0006",
-      "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Facebook",
-      "Fecha": "2025-06-18",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0007",
-      "IdCliente": "C036",
-      "IdProducto": "P017",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-20",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0008",
-      "IdCliente": "",
-      "IdProducto": "P017",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-25",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0009",
-      "IdCliente": "C021",
-      "IdProducto": "P010",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-09",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0010",
-      "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-28",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0011",
-      "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-01",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0012",
-      "IdCliente": "C040",
-      "IdProducto": "P005",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-03",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0013",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-02",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0014",
-      "IdCliente": "",
-      "IdProducto": "P009",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-24",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0015",
-      "IdCliente": "C035",
-      "IdProducto": "P001",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-13",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0016",
-      "IdCliente": "C005",
-      "IdProducto": "P013",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-22",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0017",
-      "IdCliente": "C022",
-      "IdProducto": "P016",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-04",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0018",
-      "IdCliente": "",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-04",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0019",
-      "IdCliente": "C030",
-      "IdProducto": "P004",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-26",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0020",
-      "IdCliente": "C025",
-      "IdProducto": "P004",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-24",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0021",
-      "IdCliente": "",
-      "IdProducto": "P011",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-12",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0022",
-      "IdCliente": "C020",
-      "IdProducto": "P017",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-11",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0023",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-07",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0024",
-      "IdCliente": "C031",
-      "IdProducto": "P010",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-20",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0025",
-      "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-08",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0026",
-      "IdCliente": "C036",
-      "IdProducto": "P013",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-04",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0027",
-      "IdCliente": "C036",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-27",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0028",
-      "IdCliente": "C007",
-      "IdProducto": "P004",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-29",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0029",
-      "IdCliente": "C033",
-      "IdProducto": "P005",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-09",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0030",
-      "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-25",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0031",
-      "IdCliente": "",
-      "IdProducto": "P020",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-24",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0032",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-01",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0033",
-      "IdCliente": "",
-      "IdProducto": "P017",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-15",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0034",
-      "IdCliente": "C008",
-      "IdProducto": "P001",
-      "Fuente": "Facebook",
-      "Fecha": "2025-06-17",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0035",
-      "IdCliente": "C017",
-      "IdProducto": "P001",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-15",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0036",
-      "IdCliente": "C011",
-      "IdProducto": "P002",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-26",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0037",
-      "IdCliente": "C008",
-      "IdProducto": "P008",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-22",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0038",
-      "IdCliente": "C014",
-      "IdProducto": "P005",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-06",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0039",
-      "IdCliente": "C036",
-      "IdProducto": "P005",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-27",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0040",
-      "IdCliente": "",
-      "IdProducto": "P011",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-06",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0041",
-      "IdCliente": "",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-14",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0042",
-      "IdCliente": "",
-      "IdProducto": "P007",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-06",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0043",
-      "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-14",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0044",
-      "IdCliente": "C018",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-06",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0045",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-07",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0046",
-      "IdCliente": "C006",
-      "IdProducto": "P002",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-12",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0047",
-      "IdCliente": "C035",
-      "IdProducto": "P016",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-10",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0048",
-      "IdCliente": "C038",
-      "IdProducto": "P005",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-08",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0049",
-      "IdCliente": "",
-      "IdProducto": "P008",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-15",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0050",
-      "IdCliente": "",
-      "IdProducto": "P004",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-23",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0051",
-      "IdCliente": "C013",
-      "IdProducto": "P016",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-08",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0052",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-07",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0053",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-25",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0054",
-      "IdCliente": "C019",
-      "IdProducto": "P016",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-03",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0055",
-      "IdCliente": "C022",
-      "IdProducto": "P020",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-12",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0056",
-      "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-02",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0057",
-      "IdCliente": "",
-      "IdProducto": "P006",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-01",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0058",
-      "IdCliente": "C013",
-      "IdProducto": "P010",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-10",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0059",
-      "IdCliente": "C007",
-      "IdProducto": "P011",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-03",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0060",
-      "IdCliente": "C025",
-      "IdProducto": "P008",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-06",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0061",
-      "IdCliente": "",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-14",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0062",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Facebook",
-      "Fecha": "2025-06-18",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0063",
-      "IdCliente": "",
-      "IdProducto": "P017",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-29",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0064",
-      "IdCliente": "C015",
-      "IdProducto": "P010",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-25",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0065",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-05",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0066",
-      "IdCliente": "",
-      "IdProducto": "P016",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-18",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0067",
-      "IdCliente": "",
-      "IdProducto": "P020",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-15",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0068",
-      "IdCliente": "C037",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-19",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0069",
-      "IdCliente": "C011",
-      "IdProducto": "P019",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-30",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0070",
-      "IdCliente": "",
-      "IdProducto": "P007",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-06",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0071",
-      "IdCliente": "C027",
-      "IdProducto": "P015",
+      "IdComment": "T00010",
+      "IdCliente": "C01436",
+      "IdProducto": "P00492",
       "Fuente": "Instagram",
       "Fecha": "2025-07-16",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
     },
     {
-      "IdComment": "T0072",
+      "IdComment": "T00011",
+      "IdCliente": "C06743",
+      "IdProducto": "P00766",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-06",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00012",
       "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-17",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0073",
-      "IdCliente": "C028",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-06",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0074",
-      "IdCliente": "",
-      "IdProducto": "P003",
+      "IdProducto": "P00873",
       "Fuente": "Facebook",
-      "Fecha": "2025-08-21",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
+      "Fecha": "2025-03-09",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
     },
     {
-      "IdComment": "T0075",
-      "IdCliente": "",
-      "IdProducto": "P005",
+      "IdComment": "T00013",
+      "IdCliente": "C00589",
+      "IdProducto": "P00679",
       "Fuente": "Facebook",
-      "Fecha": "2025-07-27",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
+      "Fecha": "2025-06-25",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
     },
     {
-      "IdComment": "T0076",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-18",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0077",
-      "IdCliente": "C023",
-      "IdProducto": "P018",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-08",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0078",
-      "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-06",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0079",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-15",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0080",
-      "IdCliente": "C010",
-      "IdProducto": "P008",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-21",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0081",
-      "IdCliente": "",
-      "IdProducto": "P014",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-18",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0082",
-      "IdCliente": "C003",
-      "IdProducto": "P003",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-08",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0083",
-      "IdCliente": "C035",
-      "IdProducto": "P013",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-11",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0084",
-      "IdCliente": "C037",
-      "IdProducto": "P010",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-03",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0085",
-      "IdCliente": "C010",
-      "IdProducto": "P008",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-23",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0086",
-      "IdCliente": "C036",
-      "IdProducto": "P010",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-19",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0087",
-      "IdCliente": "C004",
-      "IdProducto": "P014",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-04",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0088",
-      "IdCliente": "C020",
-      "IdProducto": "P014",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-14",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0089",
-      "IdCliente": "C010",
-      "IdProducto": "P008",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-23",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0090",
-      "IdCliente": "C009",
-      "IdProducto": "P014",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-02",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0091",
-      "IdCliente": "",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-20",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0092",
-      "IdCliente": "C039",
-      "IdProducto": "P002",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-30",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0093",
-      "IdCliente": "C014",
-      "IdProducto": "P018",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-12",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0094",
-      "IdCliente": "",
-      "IdProducto": "P007",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-14",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0095",
-      "IdCliente": "",
-      "IdProducto": "P008",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-05",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0096",
-      "IdCliente": "",
-      "IdProducto": "P011",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-30",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0097",
-      "IdCliente": "C033",
-      "IdProducto": "P010",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-15",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0098",
-      "IdCliente": "",
-      "IdProducto": "P011",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-03",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0099",
-      "IdCliente": "",
-      "IdProducto": "P008",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-01",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0100",
-      "IdCliente": "C013",
-      "IdProducto": "P014",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-13",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0101",
-      "IdCliente": "C022",
-      "IdProducto": "P016",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-23",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0102",
-      "IdCliente": "C023",
-      "IdProducto": "P016",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-21",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0103",
-      "IdCliente": "",
-      "IdProducto": "P018",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-04",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0104",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-15",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0105",
-      "IdCliente": "C033",
-      "IdProducto": "P005",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-24",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0106",
-      "IdCliente": "",
-      "IdProducto": "P020",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-07",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0107",
-      "IdCliente": "C002",
-      "IdProducto": "P018",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-08",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0108",
-      "IdCliente": "C028",
-      "IdProducto": "P001",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-01",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0109",
-      "IdCliente": "C013",
-      "IdProducto": "P017",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-10",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0110",
-      "IdCliente": "C026",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-16",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0111",
-      "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-24",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0112",
-      "IdCliente": "C031",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-23",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0113",
-      "IdCliente": "C028",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-01",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0114",
-      "IdCliente": "",
-      "IdProducto": "P017",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-10",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0115",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-03",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0116",
-      "IdCliente": "C021",
-      "IdProducto": "P002",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-26",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0117",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-03",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0118",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-27",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0119",
-      "IdCliente": "C023",
-      "IdProducto": "P003",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-04",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0120",
-      "IdCliente": "",
-      "IdProducto": "P011",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-03",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0121",
-      "IdCliente": "",
-      "IdProducto": "P001",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-15",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0122",
-      "IdCliente": "C025",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-27",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0123",
-      "IdCliente": "",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-04",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0124",
-      "IdCliente": "C025",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-26",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0125",
-      "IdCliente": "C006",
-      "IdProducto": "P011",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-29",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0126",
-      "IdCliente": "C006",
-      "IdProducto": "P009",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-04",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0127",
-      "IdCliente": "C002",
-      "IdProducto": "P017",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-29",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0128",
-      "IdCliente": "",
-      "IdProducto": "P020",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-23",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0129",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-02",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0130",
-      "IdCliente": "C025",
-      "IdProducto": "P017",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-10",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0131",
-      "IdCliente": "C011",
-      "IdProducto": "P016",
+      "IdComment": "T00014",
+      "IdCliente": "C01856",
+      "IdProducto": "P00491",
       "Fuente": "Facebook",
       "Fecha": "2025-07-14",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
+      "Comentario": "Funciona como se describe."
     },
     {
-      "IdComment": "T0132",
-      "IdCliente": "C016",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-27",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0133",
-      "IdCliente": "C009",
-      "IdProducto": "P007",
-      "Fuente": "Facebook",
-      "Fecha": "2025-06-26",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0134",
+      "IdComment": "T00015",
       "IdCliente": "",
-      "IdProducto": "P013",
+      "IdProducto": "P00895",
       "Fuente": "Facebook",
-      "Fecha": "2025-06-22",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
+      "Fecha": "2025-04-14",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
     },
     {
-      "IdComment": "T0135",
-      "IdCliente": "C021",
-      "IdProducto": "P020",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-04",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0136",
-      "IdCliente": "",
-      "IdProducto": "P006",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-17",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0137",
-      "IdCliente": "",
-      "IdProducto": "P016",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-09",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0138",
-      "IdCliente": "C037",
-      "IdProducto": "P013",
+      "IdComment": "T00016",
+      "IdCliente": "C09306",
+      "IdProducto": "P00823",
       "Fuente": "Twitter",
-      "Fecha": "2025-06-18",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
+      "Fecha": "2025-11-10",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
     },
     {
-      "IdComment": "T0139",
-      "IdCliente": "C030",
-      "IdProducto": "P018",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-07",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
+      "IdComment": "T00017",
+      "IdCliente": "C00423",
+      "IdProducto": "P00610",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-27",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
     },
     {
-      "IdComment": "T0140",
+      "IdComment": "T00018",
       "IdCliente": "",
-      "IdProducto": "P003",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-12",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0141",
-      "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-21",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0142",
-      "IdCliente": "C039",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-11",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0143",
-      "IdCliente": "C024",
-      "IdProducto": "P014",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-24",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0144",
-      "IdCliente": "C016",
-      "IdProducto": "P003",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-23",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0145",
-      "IdCliente": "C026",
-      "IdProducto": "P020",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-31",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0146",
-      "IdCliente": "C015",
-      "IdProducto": "P001",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-01",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0147",
-      "IdCliente": "C024",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-11",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0148",
-      "IdCliente": "C002",
-      "IdProducto": "P005",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-03",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0149",
-      "IdCliente": "",
-      "IdProducto": "P004",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-01",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0150",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-01",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0151",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-08",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0152",
-      "IdCliente": "C022",
-      "IdProducto": "P004",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-13",
-      "Comentario": "No funciona como esperaba, decepcionado"
-    },
-    {
-      "IdComment": "T0153",
-      "IdCliente": "C011",
-      "IdProducto": "P017",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-15",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0154",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-10",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0155",
-      "IdCliente": "",
-      "IdProducto": "P020",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-13",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0156",
-      "IdCliente": "C005",
-      "IdProducto": "P007",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-29",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0157",
-      "IdCliente": "C008",
-      "IdProducto": "P011",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-24",
-      "Comentario": "Calidad superior, muy contento"
-    },
-    {
-      "IdComment": "T0158",
-      "IdCliente": "C040",
-      "IdProducto": "P011",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-30",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0159",
-      "IdCliente": "",
-      "IdProducto": "P015",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-30",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0160",
-      "IdCliente": "",
-      "IdProducto": "P003",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-30",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0161",
-      "IdCliente": "C010",
-      "IdProducto": "P006",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-27",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0162",
-      "IdCliente": "C012",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-23",
-      "Comentario": "P\u00E9sima atenci\u00F3n al cliente"
-    },
-    {
-      "IdComment": "T0163",
-      "IdCliente": "C032",
-      "IdProducto": "P006",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-18",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0164",
-      "IdCliente": "C023",
-      "IdProducto": "P020",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-20",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0165",
-      "IdCliente": "",
-      "IdProducto": "P013",
-      "Fuente": "Facebook",
-      "Fecha": "2025-06-18",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0166",
-      "IdCliente": "C029",
-      "IdProducto": "P016",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-10",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0167",
-      "IdCliente": "C018",
-      "IdProducto": "P008",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-17",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
-    },
-    {
-      "IdComment": "T0168",
-      "IdCliente": "",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-30",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0169",
-      "IdCliente": "C035",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-08",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0170",
-      "IdCliente": "C028",
-      "IdProducto": "P015",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-09",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0171",
-      "IdCliente": "C006",
-      "IdProducto": "P015",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-18",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0172",
-      "IdCliente": "",
-      "IdProducto": "P019",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-21",
-      "Comentario": "Satisface lo b\u00E1sico"
-    },
-    {
-      "IdComment": "T0173",
-      "IdCliente": "",
-      "IdProducto": "P006",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-03",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0174",
-      "IdCliente": "C039",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-07",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0175",
-      "IdCliente": "C033",
-      "IdProducto": "P010",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-23",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0176",
-      "IdCliente": "",
-      "IdProducto": "P002",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-28",
-      "Comentario": "Informaci\u00F3n suficiente, sin mayor novedad"
-    },
-    {
-      "IdComment": "T0177",
-      "IdCliente": "C021",
-      "IdProducto": "P008",
-      "Fuente": "Facebook",
-      "Fecha": "2025-08-26",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0178",
-      "IdCliente": "",
-      "IdProducto": "P019",
-      "Fuente": "Facebook",
-      "Fecha": "2025-09-04",
-      "Comentario": "No cumple con lo anunciado, insatisfecho"
-    },
-    {
-      "IdComment": "T0179",
-      "IdCliente": "C018",
-      "IdProducto": "P003",
-      "Fuente": "Facebook",
-      "Fecha": "2025-07-13",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0180",
-      "IdCliente": "C006",
-      "IdProducto": "P011",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-20",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0181",
-      "IdCliente": "",
-      "IdProducto": "P012",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-21",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0182",
-      "IdCliente": "C021",
-      "IdProducto": "P007",
-      "Fuente": "Instagram",
-      "Fecha": "2025-07-02",
-      "Comentario": "Es lo que esperaba, nada excepcional"
-    },
-    {
-      "IdComment": "T0183",
-      "IdCliente": "C032",
-      "IdProducto": "P005",
-      "Fuente": "Twitter",
-      "Fecha": "2025-09-01",
-      "Comentario": "Producto recibido, cumple su funci\u00F3n"
-    },
-    {
-      "IdComment": "T0184",
-      "IdCliente": "C011",
-      "IdProducto": "P015",
-      "Fuente": "Facebook",
+      "IdProducto": "P00607",
+      "Fuente": "TikTok",
       "Fecha": "2025-08-19",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
+      "Comentario": "No es lo que esperaba, muy decepcionado."
     },
     {
-      "IdComment": "T0185",
+      "IdComment": "T00019",
+      "IdCliente": "C06152",
+      "IdProducto": "P00772",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-13",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00020",
+      "IdCliente": "C09964",
+      "IdProducto": "P00226",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-11",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00021",
       "IdCliente": "",
-      "IdProducto": "P005",
-      "Fuente": "Twitter",
-      "Fecha": "2025-06-22",
-      "Comentario": "Producto lleg\u00F3 r\u00E1pido y funciona perfecto"
+      "IdProducto": "P00164",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-16",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
     },
     {
-      "IdComment": "T0186",
-      "IdCliente": "C024",
-      "IdProducto": "P012",
+      "IdComment": "T00022",
+      "IdCliente": "C02671",
+      "IdProducto": "P00627",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-07",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00023",
+      "IdCliente": "C03413",
+      "IdProducto": "P00133",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-25",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00024",
+      "IdCliente": "",
+      "IdProducto": "P00324",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-04",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00025",
+      "IdCliente": "C09223",
+      "IdProducto": "P00609",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-28",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00026",
+      "IdCliente": "C04977",
+      "IdProducto": "P00634",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-01",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00027",
+      "IdCliente": "",
+      "IdProducto": "P00629",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-07",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00028",
+      "IdCliente": "C03933",
+      "IdProducto": "P00382",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-06",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00029",
+      "IdCliente": "C06006",
+      "IdProducto": "P00900",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-16",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00030",
+      "IdCliente": "",
+      "IdProducto": "P00764",
+      "Fuente": "Instagram",
+      "Fecha": "2025-11-18",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00031",
+      "IdCliente": "C07816",
+      "IdProducto": "P00603",
       "Fuente": "Twitter",
       "Fecha": "2025-07-25",
-      "Comentario": "No funciona como esperaba, decepcionado"
+      "Comentario": "Es regular, nada del otro mundo."
     },
     {
-      "IdComment": "T0187",
-      "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-02",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0188",
-      "IdCliente": "C031",
-      "IdProducto": "P004",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-09",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0189",
-      "IdCliente": "C022",
-      "IdProducto": "P015",
-      "Fuente": "Instagram",
-      "Fecha": "2025-08-28",
-      "Comentario": "Entrega correcta, sin comentarios adicionales"
-    },
-    {
-      "IdComment": "T0190",
-      "IdCliente": "C025",
-      "IdProducto": "P016",
-      "Fuente": "Twitter",
-      "Fecha": "2025-08-04",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0191",
-      "IdCliente": "",
-      "IdProducto": "P012",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-19",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
-    },
-    {
-      "IdComment": "T0192",
-      "IdCliente": "C037",
-      "IdProducto": "P005",
+      "IdComment": "T00032",
+      "IdCliente": "C06047",
+      "IdProducto": "P00397",
       "Fuente": "Facebook",
-      "Fecha": "2025-07-31",
-      "Comentario": "Muy satisfecho con la compra, lo recomiendo"
+      "Fecha": "2025-03-02",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
     },
     {
-      "IdComment": "T0193",
+      "IdComment": "T00033",
       "IdCliente": "",
-      "IdProducto": "P007",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-18",
-      "Comentario": "Calidad superior, muy contento"
+      "IdProducto": "P00723",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-11",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
     },
     {
-      "IdComment": "T0194",
-      "IdCliente": "",
-      "IdProducto": "P015",
+      "IdComment": "T00034",
+      "IdCliente": "C08993",
+      "IdProducto": "P00056",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-19",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00035",
+      "IdCliente": "C03003",
+      "IdProducto": "P00044",
       "Fuente": "Twitter",
-      "Fecha": "2025-08-29",
-      "Comentario": "Me encanta este producto, excelente calidad"
+      "Fecha": "2025-10-12",
+      "Comentario": "Muy buena calidad, lo recomiendo."
     },
     {
-      "IdComment": "T0195",
+      "IdComment": "T00036",
       "IdCliente": "",
-      "IdProducto": "P019",
+      "IdProducto": "P00371",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-23",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00037",
+      "IdCliente": "C09096",
+      "IdProducto": "P00047",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-25",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00038",
+      "IdCliente": "C04742",
+      "IdProducto": "P00619",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-16",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00039",
+      "IdCliente": "",
+      "IdProducto": "P00519",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-11",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00040",
+      "IdCliente": "C02971",
+      "IdProducto": "P00289",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-17",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00041",
+      "IdCliente": "C05338",
+      "IdProducto": "P00441",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-19",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00042",
+      "IdCliente": "",
+      "IdProducto": "P00845",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-18",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00043",
+      "IdCliente": "C02577",
+      "IdProducto": "P00453",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-10",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00044",
+      "IdCliente": "C05877",
+      "IdProducto": "P00230",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-26",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00045",
+      "IdCliente": "",
+      "IdProducto": "P00445",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-16",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00046",
+      "IdCliente": "C08516",
+      "IdProducto": "P00722",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-25",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00047",
+      "IdCliente": "C04244",
+      "IdProducto": "P00781",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-23",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00048",
+      "IdCliente": "",
+      "IdProducto": "P00635",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-23",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00049",
+      "IdCliente": "C08306",
+      "IdProducto": "P00722",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-15",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00050",
+      "IdCliente": "C00633",
+      "IdProducto": "P00009",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-04",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00051",
+      "IdCliente": "",
+      "IdProducto": "P00795",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-15",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00052",
+      "IdCliente": "C03231",
+      "IdProducto": "P00672",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-12",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00053",
+      "IdCliente": "C08450",
+      "IdProducto": "P00062",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-02",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00054",
+      "IdCliente": "",
+      "IdProducto": "P00706",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-10",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00055",
+      "IdCliente": "C02507",
+      "IdProducto": "P00594",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-14",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00056",
+      "IdCliente": "C06749",
+      "IdProducto": "P00904",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-13",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00057",
+      "IdCliente": "",
+      "IdProducto": "P00897",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-02",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00058",
+      "IdCliente": "C07804",
+      "IdProducto": "P00851",
+      "Fuente": "Instagram",
+      "Fecha": "2025-11-04",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00059",
+      "IdCliente": "C04851",
+      "IdProducto": "P00823",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-27",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00060",
+      "IdCliente": "",
+      "IdProducto": "P00526",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-05",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00061",
+      "IdCliente": "C05488",
+      "IdProducto": "P00744",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-27",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00062",
+      "IdCliente": "C08067",
+      "IdProducto": "P00009",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-04",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00063",
+      "IdCliente": "",
+      "IdProducto": "P00410",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-06",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00064",
+      "IdCliente": "C08612",
+      "IdProducto": "P00956",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-27",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00065",
+      "IdCliente": "C05523",
+      "IdProducto": "P00947",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-17",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00066",
+      "IdCliente": "",
+      "IdProducto": "P00343",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-16",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00067",
+      "IdCliente": "C09779",
+      "IdProducto": "P00707",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-19",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00068",
+      "IdCliente": "C07650",
+      "IdProducto": "P00695",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-25",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00069",
+      "IdCliente": "",
+      "IdProducto": "P00093",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-10",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00070",
+      "IdCliente": "C05820",
+      "IdProducto": "P00203",
+      "Fuente": "Instagram",
+      "Fecha": "2025-07-13",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00071",
+      "IdCliente": "C03605",
+      "IdProducto": "P00541",
+      "Fuente": "Instagram",
+      "Fecha": "2025-09-16",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00072",
+      "IdCliente": "",
+      "IdProducto": "P00189",
+      "Fuente": "Instagram",
+      "Fecha": "2025-02-18",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00073",
+      "IdCliente": "C05226",
+      "IdProducto": "P00956",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-16",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00074",
+      "IdCliente": "C06887",
+      "IdProducto": "P00544",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00075",
+      "IdCliente": "",
+      "IdProducto": "P00423",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-13",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00076",
+      "IdCliente": "C00454",
+      "IdProducto": "P00757",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-21",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00077",
+      "IdCliente": "C04291",
+      "IdProducto": "P00775",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-07",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00078",
+      "IdCliente": "",
+      "IdProducto": "P00097",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-28",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00079",
+      "IdCliente": "C03868",
+      "IdProducto": "P00550",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-09",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00080",
+      "IdCliente": "C07909",
+      "IdProducto": "P00384",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-01",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00081",
+      "IdCliente": "",
+      "IdProducto": "P00966",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-27",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00082",
+      "IdCliente": "C06649",
+      "IdProducto": "P00130",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-01",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00083",
+      "IdCliente": "C02103",
+      "IdProducto": "P00945",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-10",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00084",
+      "IdCliente": "",
+      "IdProducto": "P00853",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-15",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00085",
+      "IdCliente": "C03683",
+      "IdProducto": "P00781",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-15",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00086",
+      "IdCliente": "C07280",
+      "IdProducto": "P00993",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-07",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00087",
+      "IdCliente": "",
+      "IdProducto": "P00583",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-06",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00088",
+      "IdCliente": "C01782",
+      "IdProducto": "P00359",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-27",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00089",
+      "IdCliente": "C04124",
+      "IdProducto": "P00948",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-16",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00090",
+      "IdCliente": "",
+      "IdProducto": "P00490",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-13",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00091",
+      "IdCliente": "C02108",
+      "IdProducto": "P00761",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-10",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00092",
+      "IdCliente": "C07263",
+      "IdProducto": "P00922",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-10",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00093",
+      "IdCliente": "",
+      "IdProducto": "P00526",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-27",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00094",
+      "IdCliente": "C00538",
+      "IdProducto": "P00301",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-10",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00095",
+      "IdCliente": "C08963",
+      "IdProducto": "P00651",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-14",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00096",
+      "IdCliente": "",
+      "IdProducto": "P00612",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-02",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00097",
+      "IdCliente": "C07519",
+      "IdProducto": "P00487",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-15",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00098",
+      "IdCliente": "C07974",
+      "IdProducto": "P00510",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-20",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00099",
+      "IdCliente": "",
+      "IdProducto": "P00157",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-12",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00100",
+      "IdCliente": "C05072",
+      "IdProducto": "P00318",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-26",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00101",
+      "IdCliente": "C09132",
+      "IdProducto": "P00540",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00102",
+      "IdCliente": "",
+      "IdProducto": "P00670",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-13",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00103",
+      "IdCliente": "C06707",
+      "IdProducto": "P00918",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-18",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00104",
+      "IdCliente": "C01040",
+      "IdProducto": "P00710",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-10",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00105",
+      "IdCliente": "",
+      "IdProducto": "P00607",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-24",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00106",
+      "IdCliente": "C02478",
+      "IdProducto": "P00969",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-09",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00107",
+      "IdCliente": "C04202",
+      "IdProducto": "P00369",
+      "Fuente": "Instagram",
+      "Fecha": "2025-02-15",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00108",
+      "IdCliente": "",
+      "IdProducto": "P00383",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-16",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00109",
+      "IdCliente": "C07417",
+      "IdProducto": "P00120",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-18",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00110",
+      "IdCliente": "C06963",
+      "IdProducto": "P00177",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-26",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00111",
+      "IdCliente": "",
+      "IdProducto": "P00034",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-20",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00112",
+      "IdCliente": "C04452",
+      "IdProducto": "P00182",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-04",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00113",
+      "IdCliente": "C03328",
+      "IdProducto": "P00045",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-16",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00114",
+      "IdCliente": "",
+      "IdProducto": "P00009",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-28",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00115",
+      "IdCliente": "C08337",
+      "IdProducto": "P00482",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-21",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00116",
+      "IdCliente": "C07004",
+      "IdProducto": "P00945",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-12",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00117",
+      "IdCliente": "",
+      "IdProducto": "P00482",
+      "Fuente": "Instagram",
+      "Fecha": "2025-07-26",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00118",
+      "IdCliente": "C01241",
+      "IdProducto": "P00497",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-28",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00119",
+      "IdCliente": "C09971",
+      "IdProducto": "P00736",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-19",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00120",
+      "IdCliente": "",
+      "IdProducto": "P00922",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-01",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00121",
+      "IdCliente": "C09121",
+      "IdProducto": "P00225",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-02",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00122",
+      "IdCliente": "C02875",
+      "IdProducto": "P00324",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-05",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00123",
+      "IdCliente": "",
+      "IdProducto": "P00306",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-01",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00124",
+      "IdCliente": "C00141",
+      "IdProducto": "P00777",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-23",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00125",
+      "IdCliente": "C08094",
+      "IdProducto": "P00719",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-21",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00126",
+      "IdCliente": "",
+      "IdProducto": "P00291",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-10",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00127",
+      "IdCliente": "C05082",
+      "IdProducto": "P00927",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-24",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00128",
+      "IdCliente": "C08528",
+      "IdProducto": "P00114",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-15",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00129",
+      "IdCliente": "",
+      "IdProducto": "P00187",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-15",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00130",
+      "IdCliente": "C06067",
+      "IdProducto": "P00276",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-18",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00131",
+      "IdCliente": "C06441",
+      "IdProducto": "P00171",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-14",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00132",
+      "IdCliente": "",
+      "IdProducto": "P00050",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-02",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00133",
+      "IdCliente": "C07214",
+      "IdProducto": "P00920",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-14",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00134",
+      "IdCliente": "C01131",
+      "IdProducto": "P00729",
+      "Fuente": "Instagram",
+      "Fecha": "2025-07-15",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00135",
+      "IdCliente": "",
+      "IdProducto": "P00008",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-12",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00136",
+      "IdCliente": "C02334",
+      "IdProducto": "P00195",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-22",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00137",
+      "IdCliente": "C07387",
+      "IdProducto": "P00345",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-05",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00138",
+      "IdCliente": "",
+      "IdProducto": "P00706",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-01",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00139",
+      "IdCliente": "C01172",
+      "IdProducto": "P00836",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-20",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00140",
+      "IdCliente": "C05050",
+      "IdProducto": "P00693",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-14",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00141",
+      "IdCliente": "",
+      "IdProducto": "P00981",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-17",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00142",
+      "IdCliente": "C00861",
+      "IdProducto": "P00991",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-02",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00143",
+      "IdCliente": "C01358",
+      "IdProducto": "P00576",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-23",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00144",
+      "IdCliente": "",
+      "IdProducto": "P00309",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-23",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00145",
+      "IdCliente": "C03359",
+      "IdProducto": "P00103",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-11",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00146",
+      "IdCliente": "C07796",
+      "IdProducto": "P00448",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-20",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00147",
+      "IdCliente": "",
+      "IdProducto": "P00413",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-07",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00148",
+      "IdCliente": "C04607",
+      "IdProducto": "P00671",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-05",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00149",
+      "IdCliente": "C09028",
+      "IdProducto": "P00351",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-03",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00150",
+      "IdCliente": "",
+      "IdProducto": "P00562",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-12",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00151",
+      "IdCliente": "C09229",
+      "IdProducto": "P00677",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-05",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00152",
+      "IdCliente": "C09557",
+      "IdProducto": "P00226",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-22",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00153",
+      "IdCliente": "",
+      "IdProducto": "P00942",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-03",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00154",
+      "IdCliente": "C04491",
+      "IdProducto": "P00582",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-21",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00155",
+      "IdCliente": "C00093",
+      "IdProducto": "P00915",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-01",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00156",
+      "IdCliente": "",
+      "IdProducto": "P00394",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-11",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00157",
+      "IdCliente": "C04158",
+      "IdProducto": "P00867",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-25",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00158",
+      "IdCliente": "C09991",
+      "IdProducto": "P00273",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-24",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00159",
+      "IdCliente": "",
+      "IdProducto": "P00646",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-17",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00160",
+      "IdCliente": "C00745",
+      "IdProducto": "P00811",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-18",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00161",
+      "IdCliente": "C09138",
+      "IdProducto": "P00549",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-16",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00162",
+      "IdCliente": "",
+      "IdProducto": "P00455",
+      "Fuente": "Instagram",
+      "Fecha": "2025-09-15",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00163",
+      "IdCliente": "C05460",
+      "IdProducto": "P00804",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-07",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00164",
+      "IdCliente": "C08421",
+      "IdProducto": "P00297",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-06",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00165",
+      "IdCliente": "",
+      "IdProducto": "P00678",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-01",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00166",
+      "IdCliente": "C04081",
+      "IdProducto": "P00768",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-15",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00167",
+      "IdCliente": "C06037",
+      "IdProducto": "P00986",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-12",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00168",
+      "IdCliente": "",
+      "IdProducto": "P00434",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-25",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00169",
+      "IdCliente": "C03049",
+      "IdProducto": "P00390",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-25",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00170",
+      "IdCliente": "C09848",
+      "IdProducto": "P00251",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-16",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00171",
+      "IdCliente": "",
+      "IdProducto": "P00858",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-24",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00172",
+      "IdCliente": "C04901",
+      "IdProducto": "P00457",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-22",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00173",
+      "IdCliente": "C07677",
+      "IdProducto": "P00007",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-12",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00174",
+      "IdCliente": "",
+      "IdProducto": "P00734",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-21",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00175",
+      "IdCliente": "C04594",
+      "IdProducto": "P00174",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-21",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00176",
+      "IdCliente": "C06212",
+      "IdProducto": "P00807",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-16",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00177",
+      "IdCliente": "",
+      "IdProducto": "P00478",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-12",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00178",
+      "IdCliente": "C08382",
+      "IdProducto": "P00170",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-02",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00179",
+      "IdCliente": "C09845",
+      "IdProducto": "P00555",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-18",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00180",
+      "IdCliente": "",
+      "IdProducto": "P00655",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-09",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00181",
+      "IdCliente": "C05488",
+      "IdProducto": "P00787",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-21",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00182",
+      "IdCliente": "C01995",
+      "IdProducto": "P00943",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-10",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00183",
+      "IdCliente": "",
+      "IdProducto": "P00028",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-23",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00184",
+      "IdCliente": "C03448",
+      "IdProducto": "P00909",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-23",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00185",
+      "IdCliente": "C01819",
+      "IdProducto": "P00041",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-24",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00186",
+      "IdCliente": "",
+      "IdProducto": "P00606",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-21",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00187",
+      "IdCliente": "C06241",
+      "IdProducto": "P00908",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-11",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00188",
+      "IdCliente": "C01653",
+      "IdProducto": "P00873",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-07",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00189",
+      "IdCliente": "",
+      "IdProducto": "P00236",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-23",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00190",
+      "IdCliente": "C07683",
+      "IdProducto": "P00797",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-25",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00191",
+      "IdCliente": "C07989",
+      "IdProducto": "P00778",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-08",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00192",
+      "IdCliente": "",
+      "IdProducto": "P00378",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-16",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00193",
+      "IdCliente": "C01251",
+      "IdProducto": "P00621",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00194",
+      "IdCliente": "C01930",
+      "IdProducto": "P00979",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-16",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00195",
+      "IdCliente": "",
+      "IdProducto": "P00587",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-01",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00196",
+      "IdCliente": "C07789",
+      "IdProducto": "P00296",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-27",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00197",
+      "IdCliente": "C04269",
+      "IdProducto": "P00178",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-20",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00198",
+      "IdCliente": "",
+      "IdProducto": "P00050",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-19",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00199",
+      "IdCliente": "C08616",
+      "IdProducto": "P00359",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-02",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00200",
+      "IdCliente": "C07889",
+      "IdProducto": "P00763",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-04",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00201",
+      "IdCliente": "",
+      "IdProducto": "P00915",
+      "Fuente": "Instagram",
+      "Fecha": "2025-02-13",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00202",
+      "IdCliente": "C05579",
+      "IdProducto": "P00775",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-17",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00203",
+      "IdCliente": "C09118",
+      "IdProducto": "P00737",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-27",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00204",
+      "IdCliente": "",
+      "IdProducto": "P00809",
+      "Fuente": "Instagram",
+      "Fecha": "2025-02-09",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00205",
+      "IdCliente": "C01569",
+      "IdProducto": "P00614",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-07",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00206",
+      "IdCliente": "C02133",
+      "IdProducto": "P00983",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-09",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00207",
+      "IdCliente": "",
+      "IdProducto": "P00419",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-01",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00208",
+      "IdCliente": "C07366",
+      "IdProducto": "P00377",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-06",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00209",
+      "IdCliente": "C08563",
+      "IdProducto": "P00853",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-18",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00210",
+      "IdCliente": "",
+      "IdProducto": "P00462",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-07",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00211",
+      "IdCliente": "C07098",
+      "IdProducto": "P00180",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-25",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00212",
+      "IdCliente": "C04150",
+      "IdProducto": "P00959",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-09",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00213",
+      "IdCliente": "",
+      "IdProducto": "P00079",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-12",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00214",
+      "IdCliente": "C07095",
+      "IdProducto": "P00802",
+      "Fuente": "Instagram",
+      "Fecha": "2025-02-25",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00215",
+      "IdCliente": "C08154",
+      "IdProducto": "P00604",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-18",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00216",
+      "IdCliente": "",
+      "IdProducto": "P00597",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-24",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00217",
+      "IdCliente": "C00859",
+      "IdProducto": "P00954",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00218",
+      "IdCliente": "C01104",
+      "IdProducto": "P00967",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-21",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00219",
+      "IdCliente": "",
+      "IdProducto": "P00984",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-23",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00220",
+      "IdCliente": "C08263",
+      "IdProducto": "P00532",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-22",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00221",
+      "IdCliente": "C04219",
+      "IdProducto": "P00498",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-06",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00222",
+      "IdCliente": "",
+      "IdProducto": "P00567",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-12",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00223",
+      "IdCliente": "C09205",
+      "IdProducto": "P00916",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-08",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00224",
+      "IdCliente": "C00532",
+      "IdProducto": "P00422",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-02",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00225",
+      "IdCliente": "",
+      "IdProducto": "P00448",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-14",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00226",
+      "IdCliente": "C07637",
+      "IdProducto": "P00372",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-21",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00227",
+      "IdCliente": "C00259",
+      "IdProducto": "P00155",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-11",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00228",
+      "IdCliente": "",
+      "IdProducto": "P00061",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-24",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00229",
+      "IdCliente": "C08094",
+      "IdProducto": "P00510",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-06",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00230",
+      "IdCliente": "C09070",
+      "IdProducto": "P00576",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-08",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00231",
+      "IdCliente": "",
+      "IdProducto": "P00919",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-08",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00232",
+      "IdCliente": "C09651",
+      "IdProducto": "P00325",
+      "Fuente": "Instagram",
+      "Fecha": "2025-07-25",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00233",
+      "IdCliente": "C01388",
+      "IdProducto": "P00061",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-21",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00234",
+      "IdCliente": "",
+      "IdProducto": "P00603",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-05",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00235",
+      "IdCliente": "C06069",
+      "IdProducto": "P00351",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-16",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00236",
+      "IdCliente": "C01214",
+      "IdProducto": "P00281",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-06",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00237",
+      "IdCliente": "",
+      "IdProducto": "P00052",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-14",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00238",
+      "IdCliente": "C05545",
+      "IdProducto": "P00944",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-12",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00239",
+      "IdCliente": "C01140",
+      "IdProducto": "P00791",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-05",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00240",
+      "IdCliente": "",
+      "IdProducto": "P00038",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-04",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00241",
+      "IdCliente": "C00176",
+      "IdProducto": "P00155",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-24",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00242",
+      "IdCliente": "C07341",
+      "IdProducto": "P00152",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-04",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00243",
+      "IdCliente": "",
+      "IdProducto": "P00979",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-11",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00244",
+      "IdCliente": "C08369",
+      "IdProducto": "P00558",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-07",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00245",
+      "IdCliente": "C05336",
+      "IdProducto": "P00671",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-12",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00246",
+      "IdCliente": "",
+      "IdProducto": "P00498",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-13",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00247",
+      "IdCliente": "C06679",
+      "IdProducto": "P00898",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-05",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00248",
+      "IdCliente": "C03086",
+      "IdProducto": "P00439",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-25",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00249",
+      "IdCliente": "",
+      "IdProducto": "P00002",
+      "Fuente": "Instagram",
+      "Fecha": "2025-11-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00250",
+      "IdCliente": "C07637",
+      "IdProducto": "P00097",
+      "Fuente": "Instagram",
+      "Fecha": "2025-11-22",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00251",
+      "IdCliente": "C07951",
+      "IdProducto": "P00776",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-06",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00252",
+      "IdCliente": "",
+      "IdProducto": "P00235",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-04",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00253",
+      "IdCliente": "C01453",
+      "IdProducto": "P00673",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-06",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00254",
+      "IdCliente": "C09452",
+      "IdProducto": "P00776",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-23",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00255",
+      "IdCliente": "",
+      "IdProducto": "P00444",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-05",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00256",
+      "IdCliente": "C03076",
+      "IdProducto": "P00960",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-24",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00257",
+      "IdCliente": "C04398",
+      "IdProducto": "P00387",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-17",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00258",
+      "IdCliente": "",
+      "IdProducto": "P00324",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-13",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00259",
+      "IdCliente": "C02784",
+      "IdProducto": "P00881",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-19",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00260",
+      "IdCliente": "C07646",
+      "IdProducto": "P00469",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-03",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00261",
+      "IdCliente": "",
+      "IdProducto": "P00108",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-15",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00262",
+      "IdCliente": "C04148",
+      "IdProducto": "P00902",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-07",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00263",
+      "IdCliente": "C00665",
+      "IdProducto": "P00046",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-27",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00264",
+      "IdCliente": "",
+      "IdProducto": "P00385",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00265",
+      "IdCliente": "C05562",
+      "IdProducto": "P00037",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-24",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00266",
+      "IdCliente": "C07282",
+      "IdProducto": "P00579",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-25",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00267",
+      "IdCliente": "",
+      "IdProducto": "P00026",
       "Fuente": "Facebook",
       "Fecha": "2025-08-27",
-      "Comentario": "Calidad superior, muy contento"
+      "Comentario": "Muy buena calidad, lo recomiendo."
     },
     {
-      "IdComment": "T0196",
-      "IdCliente": "C006",
-      "IdProducto": "P008",
-      "Fuente": "Instagram",
-      "Fecha": "2025-06-28",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
-    },
-    {
-      "IdComment": "T0197",
-      "IdCliente": "",
-      "IdProducto": "P010",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-09",
-      "Comentario": "Env\u00EDo tard\u00EDo y producto da\u00F1ado"
-    },
-    {
-      "IdComment": "T0198",
-      "IdCliente": "C026",
-      "IdProducto": "P020",
-      "Fuente": "Twitter",
-      "Fecha": "2025-07-12",
-      "Comentario": "Me encanta este producto, excelente calidad"
-    },
-    {
-      "IdComment": "T0199",
-      "IdCliente": "C032",
-      "IdProducto": "P013",
-      "Fuente": "Instagram",
-      "Fecha": "2025-09-12",
-      "Comentario": "Muy mala calidad, se rompi\u00F3 r\u00E1pido"
-    },
-    {
-      "IdComment": "T0200",
-      "IdCliente": "",
-      "IdProducto": "P012",
+      "IdComment": "T00268",
+      "IdCliente": "C06915",
+      "IdProducto": "P00598",
       "Fuente": "Facebook",
-      "Fecha": "2025-07-29",
-      "Comentario": "Gran relaci\u00F3n calidad-precio"
+      "Fecha": "2025-11-25",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00269",
+      "IdCliente": "C00895",
+      "IdProducto": "P00543",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-26",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00270",
+      "IdCliente": "",
+      "IdProducto": "P00997",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-12",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00271",
+      "IdCliente": "C05263",
+      "IdProducto": "P00655",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-06",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00272",
+      "IdCliente": "C08163",
+      "IdProducto": "P00219",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-28",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00273",
+      "IdCliente": "",
+      "IdProducto": "P00834",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-15",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00274",
+      "IdCliente": "C05111",
+      "IdProducto": "P00147",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-24",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00275",
+      "IdCliente": "C01603",
+      "IdProducto": "P00360",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-12",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00276",
+      "IdCliente": "",
+      "IdProducto": "P00509",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-24",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00277",
+      "IdCliente": "C04911",
+      "IdProducto": "P00135",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-07",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00278",
+      "IdCliente": "C05290",
+      "IdProducto": "P00989",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-16",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00279",
+      "IdCliente": "",
+      "IdProducto": "P00596",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-16",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00280",
+      "IdCliente": "C04069",
+      "IdProducto": "P00433",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-26",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00281",
+      "IdCliente": "C09564",
+      "IdProducto": "P00306",
+      "Fuente": "Instagram",
+      "Fecha": "2025-09-14",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00282",
+      "IdCliente": "",
+      "IdProducto": "P00223",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-23",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00283",
+      "IdCliente": "C01500",
+      "IdProducto": "P00268",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-13",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00284",
+      "IdCliente": "C01609",
+      "IdProducto": "P00048",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-11",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00285",
+      "IdCliente": "",
+      "IdProducto": "P00862",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-19",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00286",
+      "IdCliente": "C04170",
+      "IdProducto": "P00321",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-21",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00287",
+      "IdCliente": "C08880",
+      "IdProducto": "P00338",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-11",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00288",
+      "IdCliente": "",
+      "IdProducto": "P00460",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-02",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00289",
+      "IdCliente": "C04117",
+      "IdProducto": "P00056",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-19",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00290",
+      "IdCliente": "C04570",
+      "IdProducto": "P00423",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-07",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00291",
+      "IdCliente": "",
+      "IdProducto": "P00704",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-18",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00292",
+      "IdCliente": "C08304",
+      "IdProducto": "P00701",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-14",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00293",
+      "IdCliente": "C09547",
+      "IdProducto": "P00246",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-22",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00294",
+      "IdCliente": "",
+      "IdProducto": "P00149",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-25",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00295",
+      "IdCliente": "C02497",
+      "IdProducto": "P00951",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-25",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00296",
+      "IdCliente": "C01459",
+      "IdProducto": "P00047",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-19",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00297",
+      "IdCliente": "",
+      "IdProducto": "P00701",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-20",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00298",
+      "IdCliente": "C09164",
+      "IdProducto": "P00848",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-14",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00299",
+      "IdCliente": "C02576",
+      "IdProducto": "P00471",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-03",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00300",
+      "IdCliente": "",
+      "IdProducto": "P00452",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-27",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00301",
+      "IdCliente": "C06449",
+      "IdProducto": "P00095",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-09",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00302",
+      "IdCliente": "C06762",
+      "IdProducto": "P00245",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-26",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00303",
+      "IdCliente": "",
+      "IdProducto": "P00805",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-10",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00304",
+      "IdCliente": "C09440",
+      "IdProducto": "P00082",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-13",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00305",
+      "IdCliente": "C00615",
+      "IdProducto": "P00501",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-12",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00306",
+      "IdCliente": "",
+      "IdProducto": "P00120",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-10",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00307",
+      "IdCliente": "C07054",
+      "IdProducto": "P00646",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-17",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00308",
+      "IdCliente": "C04862",
+      "IdProducto": "P00620",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-05",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00309",
+      "IdCliente": "",
+      "IdProducto": "P00922",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-11",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00310",
+      "IdCliente": "C05520",
+      "IdProducto": "P00309",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-27",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00311",
+      "IdCliente": "C05379",
+      "IdProducto": "P00293",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-23",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00312",
+      "IdCliente": "",
+      "IdProducto": "P00553",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-28",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00313",
+      "IdCliente": "C03074",
+      "IdProducto": "P00990",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-25",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00314",
+      "IdCliente": "C08711",
+      "IdProducto": "P00189",
+      "Fuente": "Instagram",
+      "Fecha": "2025-07-17",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00315",
+      "IdCliente": "",
+      "IdProducto": "P00103",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-15",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00316",
+      "IdCliente": "C02152",
+      "IdProducto": "P00594",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-19",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00317",
+      "IdCliente": "C00744",
+      "IdProducto": "P00499",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-02",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00318",
+      "IdCliente": "",
+      "IdProducto": "P00194",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-24",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00319",
+      "IdCliente": "C02464",
+      "IdProducto": "P00241",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-07",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00320",
+      "IdCliente": "C00895",
+      "IdProducto": "P00730",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-02",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00321",
+      "IdCliente": "",
+      "IdProducto": "P00225",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-19",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00322",
+      "IdCliente": "C06378",
+      "IdProducto": "P00402",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-22",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00323",
+      "IdCliente": "C04799",
+      "IdProducto": "P00901",
+      "Fuente": "Instagram",
+      "Fecha": "2025-02-10",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00324",
+      "IdCliente": "",
+      "IdProducto": "P00039",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-23",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00325",
+      "IdCliente": "C02970",
+      "IdProducto": "P00862",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-12",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00326",
+      "IdCliente": "C04939",
+      "IdProducto": "P00416",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-06",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00327",
+      "IdCliente": "",
+      "IdProducto": "P00293",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-20",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00328",
+      "IdCliente": "C04055",
+      "IdProducto": "P00148",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-09",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00329",
+      "IdCliente": "C06349",
+      "IdProducto": "P00686",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-05",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00330",
+      "IdCliente": "",
+      "IdProducto": "P00728",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-25",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00331",
+      "IdCliente": "C02592",
+      "IdProducto": "P00620",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-25",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00332",
+      "IdCliente": "C09935",
+      "IdProducto": "P00003",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-19",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00333",
+      "IdCliente": "",
+      "IdProducto": "P00422",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-14",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00334",
+      "IdCliente": "C06486",
+      "IdProducto": "P00393",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-23",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00335",
+      "IdCliente": "C06825",
+      "IdProducto": "P00537",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-05",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00336",
+      "IdCliente": "",
+      "IdProducto": "P00400",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-02",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00337",
+      "IdCliente": "C07347",
+      "IdProducto": "P00025",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-16",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00338",
+      "IdCliente": "C08423",
+      "IdProducto": "P00454",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-25",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00339",
+      "IdCliente": "",
+      "IdProducto": "P00386",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-15",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00340",
+      "IdCliente": "C06393",
+      "IdProducto": "P00966",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-25",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00341",
+      "IdCliente": "C07687",
+      "IdProducto": "P00105",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-27",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00342",
+      "IdCliente": "",
+      "IdProducto": "P00857",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-06",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00343",
+      "IdCliente": "C01653",
+      "IdProducto": "P00613",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-04",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00344",
+      "IdCliente": "C06025",
+      "IdProducto": "P00508",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-26",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00345",
+      "IdCliente": "",
+      "IdProducto": "P00273",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-20",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00346",
+      "IdCliente": "C04917",
+      "IdProducto": "P00294",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-23",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00347",
+      "IdCliente": "C06028",
+      "IdProducto": "P00575",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-01",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00348",
+      "IdCliente": "",
+      "IdProducto": "P00633",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-14",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00349",
+      "IdCliente": "C02863",
+      "IdProducto": "P00685",
+      "Fuente": "Instagram",
+      "Fecha": "2025-11-10",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00350",
+      "IdCliente": "C04039",
+      "IdProducto": "P00275",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-04",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00351",
+      "IdCliente": "",
+      "IdProducto": "P00345",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-14",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00352",
+      "IdCliente": "C02540",
+      "IdProducto": "P00228",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-09",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00353",
+      "IdCliente": "C00749",
+      "IdProducto": "P00537",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-15",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00354",
+      "IdCliente": "",
+      "IdProducto": "P00642",
+      "Fuente": "Instagram",
+      "Fecha": "2025-11-28",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00355",
+      "IdCliente": "C00408",
+      "IdProducto": "P00678",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-26",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00356",
+      "IdCliente": "C07318",
+      "IdProducto": "P00364",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-01",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00357",
+      "IdCliente": "",
+      "IdProducto": "P00520",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-26",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00358",
+      "IdCliente": "C02188",
+      "IdProducto": "P00162",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-28",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00359",
+      "IdCliente": "C03017",
+      "IdProducto": "P00892",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-17",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00360",
+      "IdCliente": "",
+      "IdProducto": "P00214",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-26",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00361",
+      "IdCliente": "C09690",
+      "IdProducto": "P00393",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-19",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00362",
+      "IdCliente": "C09369",
+      "IdProducto": "P00380",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-18",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00363",
+      "IdCliente": "",
+      "IdProducto": "P00934",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-02",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00364",
+      "IdCliente": "C06507",
+      "IdProducto": "P00108",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-07",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00365",
+      "IdCliente": "C00834",
+      "IdProducto": "P00145",
+      "Fuente": "Twitter",
+      "Fecha": "2025-03-17",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00366",
+      "IdCliente": "",
+      "IdProducto": "P00830",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-17",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00367",
+      "IdCliente": "C09643",
+      "IdProducto": "P00685",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-02",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00368",
+      "IdCliente": "C01469",
+      "IdProducto": "P00409",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-18",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00369",
+      "IdCliente": "",
+      "IdProducto": "P00954",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-24",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00370",
+      "IdCliente": "C04084",
+      "IdProducto": "P00840",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-03",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00371",
+      "IdCliente": "C08781",
+      "IdProducto": "P00786",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-13",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00372",
+      "IdCliente": "",
+      "IdProducto": "P00333",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-13",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00373",
+      "IdCliente": "C07258",
+      "IdProducto": "P00138",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-22",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00374",
+      "IdCliente": "C08226",
+      "IdProducto": "P00886",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-12",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00375",
+      "IdCliente": "",
+      "IdProducto": "P00659",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-01",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00376",
+      "IdCliente": "C06396",
+      "IdProducto": "P00701",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-02",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00377",
+      "IdCliente": "C05484",
+      "IdProducto": "P00306",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-28",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00378",
+      "IdCliente": "",
+      "IdProducto": "P00498",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-07",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00379",
+      "IdCliente": "C02644",
+      "IdProducto": "P00197",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-02",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00380",
+      "IdCliente": "C02384",
+      "IdProducto": "P00320",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-11",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00381",
+      "IdCliente": "",
+      "IdProducto": "P00679",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-26",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00382",
+      "IdCliente": "C04666",
+      "IdProducto": "P00261",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-05",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00383",
+      "IdCliente": "C04388",
+      "IdProducto": "P00671",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-14",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00384",
+      "IdCliente": "",
+      "IdProducto": "P00820",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-21",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00385",
+      "IdCliente": "C08610",
+      "IdProducto": "P00928",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-23",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00386",
+      "IdCliente": "C07355",
+      "IdProducto": "P00433",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-09",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00387",
+      "IdCliente": "",
+      "IdProducto": "P00936",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-21",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00388",
+      "IdCliente": "C03928",
+      "IdProducto": "P00157",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-21",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00389",
+      "IdCliente": "C01321",
+      "IdProducto": "P00877",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-23",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00390",
+      "IdCliente": "",
+      "IdProducto": "P00045",
+      "Fuente": "Facebook",
+      "Fecha": "2025-01-05",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00391",
+      "IdCliente": "C04297",
+      "IdProducto": "P00827",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-27",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00392",
+      "IdCliente": "C05876",
+      "IdProducto": "P00986",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-07",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00393",
+      "IdCliente": "",
+      "IdProducto": "P00484",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-16",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00394",
+      "IdCliente": "C04233",
+      "IdProducto": "P00123",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-28",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00395",
+      "IdCliente": "C05795",
+      "IdProducto": "P00072",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-09",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00396",
+      "IdCliente": "",
+      "IdProducto": "P00891",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-08",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00397",
+      "IdCliente": "C05092",
+      "IdProducto": "P00192",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-08",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00398",
+      "IdCliente": "C07447",
+      "IdProducto": "P00230",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-17",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00399",
+      "IdCliente": "",
+      "IdProducto": "P00401",
+      "Fuente": "Twitter",
+      "Fecha": "2025-05-28",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00400",
+      "IdCliente": "C06744",
+      "IdProducto": "P00111",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-07",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00401",
+      "IdCliente": "C04264",
+      "IdProducto": "P00378",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-20",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00402",
+      "IdCliente": "",
+      "IdProducto": "P00272",
+      "Fuente": "Instagram",
+      "Fecha": "2025-04-06",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00403",
+      "IdCliente": "C07799",
+      "IdProducto": "P00625",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-09",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00404",
+      "IdCliente": "C03068",
+      "IdProducto": "P00500",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-07",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00405",
+      "IdCliente": "",
+      "IdProducto": "P00629",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-16",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00406",
+      "IdCliente": "C01916",
+      "IdProducto": "P00349",
+      "Fuente": "TikTok",
+      "Fecha": "2025-03-27",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00407",
+      "IdCliente": "C06004",
+      "IdProducto": "P00427",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-05",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00408",
+      "IdCliente": "",
+      "IdProducto": "P00958",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-23",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00409",
+      "IdCliente": "C03450",
+      "IdProducto": "P00881",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-11",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00410",
+      "IdCliente": "C09580",
+      "IdProducto": "P00481",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-25",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00411",
+      "IdCliente": "",
+      "IdProducto": "P00353",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-16",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00412",
+      "IdCliente": "C07889",
+      "IdProducto": "P00413",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-02",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00413",
+      "IdCliente": "C03538",
+      "IdProducto": "P00746",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-02",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00414",
+      "IdCliente": "",
+      "IdProducto": "P00740",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-02",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00415",
+      "IdCliente": "C09571",
+      "IdProducto": "P00648",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-27",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00416",
+      "IdCliente": "C01787",
+      "IdProducto": "P00312",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-22",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00417",
+      "IdCliente": "",
+      "IdProducto": "P00932",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-27",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00418",
+      "IdCliente": "C08654",
+      "IdProducto": "P00043",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-15",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00419",
+      "IdCliente": "C07640",
+      "IdProducto": "P00714",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-08",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00420",
+      "IdCliente": "",
+      "IdProducto": "P00655",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-20",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00421",
+      "IdCliente": "C07174",
+      "IdProducto": "P00203",
+      "Fuente": "Facebook",
+      "Fecha": "2025-04-05",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00422",
+      "IdCliente": "C01692",
+      "IdProducto": "P00696",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-16",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00423",
+      "IdCliente": "",
+      "IdProducto": "P00536",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-27",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00424",
+      "IdCliente": "C04005",
+      "IdProducto": "P00925",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-20",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00425",
+      "IdCliente": "C00289",
+      "IdProducto": "P00022",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-12",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00426",
+      "IdCliente": "",
+      "IdProducto": "P00539",
+      "Fuente": "Instagram",
+      "Fecha": "2025-06-03",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00427",
+      "IdCliente": "C00449",
+      "IdProducto": "P00085",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-12",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00428",
+      "IdCliente": "C04739",
+      "IdProducto": "P00579",
+      "Fuente": "Twitter",
+      "Fecha": "2025-06-10",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00429",
+      "IdCliente": "",
+      "IdProducto": "P00325",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-12",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00430",
+      "IdCliente": "C04180",
+      "IdProducto": "P00453",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-07",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00431",
+      "IdCliente": "C08702",
+      "IdProducto": "P00054",
+      "Fuente": "Facebook",
+      "Fecha": "2025-12-10",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00432",
+      "IdCliente": "",
+      "IdProducto": "P00045",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-17",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00433",
+      "IdCliente": "C08724",
+      "IdProducto": "P00844",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-21",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00434",
+      "IdCliente": "C04916",
+      "IdProducto": "P00637",
+      "Fuente": "TikTok",
+      "Fecha": "2025-07-03",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00435",
+      "IdCliente": "",
+      "IdProducto": "P00853",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-13",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00436",
+      "IdCliente": "C06732",
+      "IdProducto": "P00023",
+      "Fuente": "Instagram",
+      "Fecha": "2025-07-26",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00437",
+      "IdCliente": "C00806",
+      "IdProducto": "P00350",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-18",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00438",
+      "IdCliente": "",
+      "IdProducto": "P00143",
+      "Fuente": "TikTok",
+      "Fecha": "2025-11-28",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00439",
+      "IdCliente": "C00147",
+      "IdProducto": "P00231",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-27",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00440",
+      "IdCliente": "C07106",
+      "IdProducto": "P00493",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-13",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00441",
+      "IdCliente": "",
+      "IdProducto": "P00943",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-18",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00442",
+      "IdCliente": "C06700",
+      "IdProducto": "P00433",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-11",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00443",
+      "IdCliente": "C07425",
+      "IdProducto": "P00252",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-14",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00444",
+      "IdCliente": "",
+      "IdProducto": "P00607",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-05",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00445",
+      "IdCliente": "C07183",
+      "IdProducto": "P00255",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-18",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00446",
+      "IdCliente": "C01349",
+      "IdProducto": "P00915",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-11",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00447",
+      "IdCliente": "",
+      "IdProducto": "P00202",
+      "Fuente": "TikTok",
+      "Fecha": "2025-04-21",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00448",
+      "IdCliente": "C02973",
+      "IdProducto": "P00650",
+      "Fuente": "TikTok",
+      "Fecha": "2025-05-13",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00449",
+      "IdCliente": "C07282",
+      "IdProducto": "P00738",
+      "Fuente": "Twitter",
+      "Fecha": "2025-09-01",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00450",
+      "IdCliente": "",
+      "IdProducto": "P00195",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-18",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00451",
+      "IdCliente": "C06097",
+      "IdProducto": "P00348",
+      "Fuente": "Instagram",
+      "Fecha": "2025-12-10",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00452",
+      "IdCliente": "C07752",
+      "IdProducto": "P00235",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-25",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00453",
+      "IdCliente": "",
+      "IdProducto": "P00485",
+      "Fuente": "Facebook",
+      "Fecha": "2025-09-15",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00454",
+      "IdCliente": "C09010",
+      "IdProducto": "P00290",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-01",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00455",
+      "IdCliente": "C07669",
+      "IdProducto": "P00348",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-10",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00456",
+      "IdCliente": "",
+      "IdProducto": "P00953",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-23",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00457",
+      "IdCliente": "C04843",
+      "IdProducto": "P00868",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-17",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00458",
+      "IdCliente": "C01955",
+      "IdProducto": "P00269",
+      "Fuente": "Twitter",
+      "Fecha": "2025-02-24",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00459",
+      "IdCliente": "",
+      "IdProducto": "P00590",
+      "Fuente": "Twitter",
+      "Fecha": "2025-01-10",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00460",
+      "IdCliente": "C03392",
+      "IdProducto": "P00586",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-22",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00461",
+      "IdCliente": "C01166",
+      "IdProducto": "P00137",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-03",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00462",
+      "IdCliente": "",
+      "IdProducto": "P00958",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-07",
+      "Comentario": "Lleg\u00F3 en el tiempo estimado, OK."
+    },
+    {
+      "IdComment": "T00463",
+      "IdCliente": "C05917",
+      "IdProducto": "P00100",
+      "Fuente": "Instagram",
+      "Fecha": "2025-09-07",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00464",
+      "IdCliente": "C05691",
+      "IdProducto": "P00862",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-05",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00465",
+      "IdCliente": "",
+      "IdProducto": "P00403",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-24",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00466",
+      "IdCliente": "C09188",
+      "IdProducto": "P00025",
+      "Fuente": "Instagram",
+      "Fecha": "2025-03-04",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00467",
+      "IdCliente": "C00178",
+      "IdProducto": "P00382",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-01",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00468",
+      "IdCliente": "",
+      "IdProducto": "P00755",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-18",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00469",
+      "IdCliente": "C07997",
+      "IdProducto": "P00701",
+      "Fuente": "Instagram",
+      "Fecha": "2025-05-11",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00470",
+      "IdCliente": "C02700",
+      "IdProducto": "P00100",
+      "Fuente": "Facebook",
+      "Fecha": "2025-03-28",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00471",
+      "IdCliente": "",
+      "IdProducto": "P00035",
+      "Fuente": "Facebook",
+      "Fecha": "2025-02-21",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00472",
+      "IdCliente": "C00388",
+      "IdProducto": "P00337",
+      "Fuente": "Twitter",
+      "Fecha": "2025-04-17",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00473",
+      "IdCliente": "C02632",
+      "IdProducto": "P00805",
+      "Fuente": "Twitter",
+      "Fecha": "2025-11-25",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00474",
+      "IdCliente": "",
+      "IdProducto": "P00301",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-22",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00475",
+      "IdCliente": "C06309",
+      "IdProducto": "P00666",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-11",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00476",
+      "IdCliente": "C05693",
+      "IdProducto": "P00530",
+      "Fuente": "Twitter",
+      "Fecha": "2025-12-02",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00477",
+      "IdCliente": "",
+      "IdProducto": "P00975",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-05",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00478",
+      "IdCliente": "C01417",
+      "IdProducto": "P00856",
+      "Fuente": "Facebook",
+      "Fecha": "2025-07-03",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00479",
+      "IdCliente": "C04248",
+      "IdProducto": "P00294",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-07",
+      "Comentario": "Me encant\u00F3, volver\u00E9 a comprar."
+    },
+    {
+      "IdComment": "T00480",
+      "IdCliente": "",
+      "IdProducto": "P00510",
+      "Fuente": "TikTok",
+      "Fecha": "2025-02-15",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00481",
+      "IdCliente": "C01730",
+      "IdProducto": "P00535",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-20",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00482",
+      "IdCliente": "C02292",
+      "IdProducto": "P00739",
+      "Fuente": "Facebook",
+      "Fecha": "2025-05-25",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00483",
+      "IdCliente": "",
+      "IdProducto": "P00837",
+      "Fuente": "TikTok",
+      "Fecha": "2025-09-26",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00484",
+      "IdCliente": "C01733",
+      "IdProducto": "P00177",
+      "Fuente": "TikTok",
+      "Fecha": "2025-01-17",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00485",
+      "IdCliente": "C04147",
+      "IdProducto": "P00551",
+      "Fuente": "TikTok",
+      "Fecha": "2025-12-26",
+      "Comentario": "El producto est\u00E1 bien, cumple su funci\u00F3n."
+    },
+    {
+      "IdComment": "T00486",
+      "IdCliente": "",
+      "IdProducto": "P00983",
+      "Fuente": "TikTok",
+      "Fecha": "2025-10-11",
+      "Comentario": "Funciona como se describe."
+    },
+    {
+      "IdComment": "T00487",
+      "IdCliente": "C05670",
+      "IdProducto": "P00171",
+      "Fuente": "Twitter",
+      "Fecha": "2025-10-16",
+      "Comentario": "P\u00E9sima calidad, se rompi\u00F3 al d\u00EDa siguiente."
+    },
+    {
+      "IdComment": "T00488",
+      "IdCliente": "C07761",
+      "IdProducto": "P00040",
+      "Fuente": "TikTok",
+      "Fecha": "2025-06-05",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00489",
+      "IdCliente": "",
+      "IdProducto": "P00252",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-10",
+      "Comentario": "Lleg\u00F3 r\u00E1pido y en perfecto estado."
+    },
+    {
+      "IdComment": "T00490",
+      "IdCliente": "C06578",
+      "IdProducto": "P00428",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-14",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00491",
+      "IdCliente": "C03405",
+      "IdProducto": "P00599",
+      "Fuente": "Twitter",
+      "Fecha": "2025-08-16",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00492",
+      "IdCliente": "",
+      "IdProducto": "P00940",
+      "Fuente": "Facebook",
+      "Fecha": "2025-08-03",
+      "Comentario": "No es lo que esperaba, muy decepcionado."
+    },
+    {
+      "IdComment": "T00493",
+      "IdCliente": "C00726",
+      "IdProducto": "P00621",
+      "Fuente": "Instagram",
+      "Fecha": "2025-10-23",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00494",
+      "IdCliente": "C08853",
+      "IdProducto": "P00280",
+      "Fuente": "Instagram",
+      "Fecha": "2025-01-12",
+      "Comentario": "El env\u00EDo tard\u00F3 demasiado y lleg\u00F3 da\u00F1ado."
+    },
+    {
+      "IdComment": "T00495",
+      "IdCliente": "",
+      "IdProducto": "P00378",
+      "Fuente": "Twitter",
+      "Fecha": "2025-07-23",
+      "Comentario": "Es regular, nada del otro mundo."
+    },
+    {
+      "IdComment": "T00496",
+      "IdCliente": "C06581",
+      "IdProducto": "P00361",
+      "Fuente": "Facebook",
+      "Fecha": "2025-11-13",
+      "Comentario": "Excelente producto, super\u00F3 mis expectativas."
+    },
+    {
+      "IdComment": "T00497",
+      "IdCliente": "C00927",
+      "IdProducto": "P00643",
+      "Fuente": "Facebook",
+      "Fecha": "2025-10-16",
+      "Comentario": "Muy buena calidad, lo recomiendo."
+    },
+    {
+      "IdComment": "T00498",
+      "IdCliente": "",
+      "IdProducto": "P00992",
+      "Fuente": "Instagram",
+      "Fecha": "2025-08-01",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00499",
+      "IdCliente": "C09254",
+      "IdProducto": "P00775",
+      "Fuente": "TikTok",
+      "Fecha": "2025-08-20",
+      "Comentario": "No cumple con lo anunciado."
+    },
+    {
+      "IdComment": "T00500",
+      "IdCliente": "C01511",
+      "IdProducto": "P00837",
+      "Fuente": "Facebook",
+      "Fecha": "2025-06-15",
+      "Comentario": "Es regular, nada del otro mundo."
     }
   ],
-  "ExtractedAtUtc": "2026-11-21T04:44:18.3537419Z",
-  "Duration": "00:00:00.2602648",
-  "Count": 200
+  "ExtractedAtUtc": "2026-12-01T06:25:04.9592931Z",
+  "Duration": "00:00:00.4517551",
+  "Count": 500
 }

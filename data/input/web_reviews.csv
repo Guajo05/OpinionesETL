@@ -1,201 +1,502 @@
-IdReview,IdCliente,IdProducto,Fecha,Comentario,Rating
-W0001,C007,P016,2024-10-23,Producto llegó rápido y funciona perfecto. Muy recomendable.,4
-W0002,C028,P005,2024-10-15,Gran relación calidad-precio. Muy recomendable.,3
-W0003,C035,P020,2025-02-02,"Entrega correcta, sin comentarios adicionales. OK.",5
-W0004,C021,P009,2025-04-24,"Producto recibido, cumple su función. OK.",4
-W0005,C030,P008,2025-03-25,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",1
-W0006,C021,P016,2025-03-16,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",3
-W0007,C018,P011,2024-12-03,"Es lo que esperaba, nada excepcional. OK.",1
-W0008,C013,P017,2025-01-06,"Calidad superior, muy contento. Muy recomendable.",5
-W0009,C031,P008,2025-01-27,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",1
-W0010,C019,P003,2025-04-10,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",5
-W0011,C031,P012,2025-02-08,Envío tardío y producto dañado. No volvería a comprar.,5
-W0012,C023,P011,2025-04-10,"Es lo que esperaba, nada excepcional. OK.",3
-W0013,C008,P008,2025-07-14,"Es lo que esperaba, nada excepcional. OK.",5
-W0014,C013,P006,2025-04-25,"Calidad superior, muy contento. Muy recomendable.",5
-W0015,C039,P017,2025-06-06,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0016,C024,P008,2024-09-16,"Me encanta este producto, excelente calidad. Muy recomendable.",5
-W0017,C018,P005,2024-12-04,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0018,C032,P005,2024-11-24,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0019,C031,P016,2025-08-18,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",3
-W0020,C008,P016,2025-01-05,"Entrega correcta, sin comentarios adicionales. OK.",1
-W0021,C004,P019,2025-04-11,Gran relación calidad-precio. Muy recomendable.,1
-W0022,C008,P008,2024-11-07,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",5
-W0023,C015,P020,2025-01-26,"Entrega correcta, sin comentarios adicionales. OK.",4
-W0024,C038,P010,2024-11-26,"Es lo que esperaba, nada excepcional. OK.",5
-W0025,C040,P002,2025-05-30,"Producto recibido, cumple su función. OK.",2
-W0026,C006,P009,2024-12-05,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",1
-W0027,C001,P006,2025-01-16,Gran relación calidad-precio. Muy recomendable.,3
-W0028,C015,P002,2024-09-19,Producto llegó rápido y funciona perfecto. Muy recomendable.,4
-W0029,C015,P003,2024-10-10,Satisface lo básico. OK.,2
-W0030,C008,P014,2025-04-30,"No funciona como esperaba, decepcionado. No volvería a comprar.",2
-W0031,C004,P003,2024-11-13,Producto llegó rápido y funciona perfecto. Muy recomendable.,5
-W0032,C029,P010,2024-09-20,Producto llegó rápido y funciona perfecto. Muy recomendable.,4
-W0033,C033,P009,2025-08-03,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",5
-W0034,C028,P002,2025-05-08,Satisface lo básico. OK.,1
-W0035,C015,P003,2024-11-17,Satisface lo básico. OK.,1
-W0036,C037,P009,2025-01-16,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",5
-W0037,C018,P015,2025-02-02,Gran relación calidad-precio. Muy recomendable.,4
-W0038,C031,P003,2025-04-02,Producto llegó rápido y funciona perfecto. Muy recomendable.,1
-W0039,C022,P006,2025-04-19,"Calidad superior, muy contento. Muy recomendable.",4
-W0040,C003,P018,2025-05-07,Envío tardío y producto dañado. No volvería a comprar.,3
-W0041,C026,P004,2024-10-12,"Producto recibido, cumple su función. OK.",5
-W0042,C027,P015,2025-03-12,Gran relación calidad-precio. Muy recomendable.,5
-W0043,C029,P016,2025-04-30,"Información suficiente, sin mayor novedad. OK.",5
-W0044,C019,P005,2025-07-13,"Calidad superior, muy contento. Muy recomendable.",1
-W0045,C016,P020,2024-12-05,"Es lo que esperaba, nada excepcional. OK.",1
-W0046,C027,P018,2025-01-20,"Me encanta este producto, excelente calidad. Muy recomendable.",1
-W0047,C032,P005,2024-12-27,"Es lo que esperaba, nada excepcional. OK.",3
-W0048,C031,P014,2025-01-23,"Información suficiente, sin mayor novedad. OK.",5
-W0049,C025,P005,2024-12-27,Gran relación calidad-precio. Muy recomendable.,2
-W0050,C018,P003,2025-03-23,"Entrega correcta, sin comentarios adicionales. OK.",5
-W0051,C001,P009,2024-11-17,Producto llegó rápido y funciona perfecto. Muy recomendable.,5
-W0052,C010,P016,2025-03-21,"Calidad superior, muy contento. Muy recomendable.",3
-W0053,C035,P018,2025-06-09,Producto llegó rápido y funciona perfecto. Muy recomendable.,2
-W0054,C025,P019,2025-08-22,"Calidad superior, muy contento. Muy recomendable.",3
-W0055,C025,P016,2025-01-03,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",1
-W0056,C033,P005,2025-07-24,"Es lo que esperaba, nada excepcional. OK.",4
-W0057,C034,P004,2025-07-02,"Producto recibido, cumple su función. OK.",4
-W0058,C005,P005,2025-03-24,Envío tardío y producto dañado. No volvería a comprar.,5
-W0059,C006,P013,2025-03-03,Satisface lo básico. OK.,3
-W0060,C035,P016,2025-05-16,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0061,C006,P008,2024-10-24,"Me encanta este producto, excelente calidad. Muy recomendable.",1
-W0062,C011,P015,2025-08-21,"Muy mala calidad, se rompió rápido. No volvería a comprar.",3
-W0063,C019,P002,2025-07-01,"Calidad superior, muy contento. Muy recomendable.",2
-W0064,C027,P017,2025-06-18,"No funciona como esperaba, decepcionado. No volvería a comprar.",2
-W0065,C040,P003,2024-09-29,Satisface lo básico. OK.,2
-W0066,C038,P016,2024-10-22,"Calidad superior, muy contento. Muy recomendable.",3
-W0067,C017,P015,2025-04-19,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",5
-W0068,C005,P006,2024-11-17,Producto llegó rápido y funciona perfecto. Muy recomendable.,3
-W0069,C017,P014,2025-06-04,Envío tardío y producto dañado. No volvería a comprar.,4
-W0070,C007,P016,2025-03-14,Gran relación calidad-precio. Muy recomendable.,5
-W0071,C019,P010,2025-04-26,"Calidad superior, muy contento. Muy recomendable.",1
-W0072,C004,P019,2025-04-20,"Entrega correcta, sin comentarios adicionales. OK.",2
-W0073,C023,P020,2024-10-31,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",3
-W0074,C007,P005,2025-04-08,"Producto recibido, cumple su función. OK.",4
-W0075,C038,P002,2025-07-29,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",3
-W0076,C027,P011,2024-12-11,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",3
-W0077,C033,P017,2025-05-05,"Información suficiente, sin mayor novedad. OK.",4
-W0078,C022,P010,2025-08-06,"Entrega correcta, sin comentarios adicionales. OK.",2
-W0079,C026,P008,2025-03-10,Satisface lo básico. OK.,1
-W0080,C001,P013,2025-01-24,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0081,C038,P009,2025-07-20,Producto llegó rápido y funciona perfecto. Muy recomendable.,2
-W0082,C002,P016,2025-03-30,Pésima atención al cliente. No volvería a comprar.,5
-W0083,C005,P008,2024-09-20,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",3
-W0084,C008,P014,2025-04-11,"Me encanta este producto, excelente calidad. Muy recomendable.",4
-W0085,C007,P004,2025-07-06,Gran relación calidad-precio. Muy recomendable.,4
-W0086,C024,P015,2025-02-11,Pésima atención al cliente. No volvería a comprar.,5
-W0087,C027,P005,2024-11-02,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",4
-W0088,C003,P009,2025-01-29,"No funciona como esperaba, decepcionado. No volvería a comprar.",4
-W0089,C024,P008,2024-12-09,Producto llegó rápido y funciona perfecto. Muy recomendable.,3
-W0090,C026,P002,2025-01-24,"Me encanta este producto, excelente calidad. Muy recomendable.",1
-W0091,C039,P007,2025-03-27,"Producto recibido, cumple su función. OK.",2
-W0092,C037,P005,2025-05-30,Gran relación calidad-precio. Muy recomendable.,5
-W0093,C015,P007,2024-11-12,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",1
-W0094,C010,P009,2025-05-08,Satisface lo básico. OK.,2
-W0095,C002,P004,2025-05-15,Producto llegó rápido y funciona perfecto. Muy recomendable.,5
-W0096,C002,P011,2025-07-11,"Me encanta este producto, excelente calidad. Muy recomendable.",4
-W0097,C008,P017,2025-01-27,"Entrega correcta, sin comentarios adicionales. OK.",3
-W0098,C038,P017,2025-05-23,Gran relación calidad-precio. Muy recomendable.,5
-W0099,C034,P002,2025-08-13,"Me encanta este producto, excelente calidad. Muy recomendable.",4
-W0100,C028,P013,2024-09-14,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",4
-W0101,C006,P003,2025-08-11,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",2
-W0102,C040,P009,2024-09-14,Pésima atención al cliente. No volvería a comprar.,3
-W0103,C039,P013,2024-12-29,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",5
-W0104,C007,P014,2024-10-13,"Producto recibido, cumple su función. OK.",5
-W0105,C028,P007,2025-02-14,"No funciona como esperaba, decepcionado. No volvería a comprar.",3
-W0106,C026,P015,2025-04-06,"Me encanta este producto, excelente calidad. Muy recomendable.",4
-W0107,C017,P011,2024-09-27,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",4
-W0108,C006,P003,2025-02-04,"Producto recibido, cumple su función. OK.",1
-W0109,C009,P012,2024-11-30,Pésima atención al cliente. No volvería a comprar.,5
-W0110,C008,P011,2025-08-18,"Calidad superior, muy contento. Muy recomendable.",3
-W0111,C020,P020,2024-12-28,Gran relación calidad-precio. Muy recomendable.,2
-W0112,C031,P005,2025-03-18,"Me encanta este producto, excelente calidad. Muy recomendable.",5
-W0113,C008,P012,2025-05-21,Satisface lo básico. OK.,4
-W0114,C040,P018,2025-08-31,Pésima atención al cliente. No volvería a comprar.,5
-W0115,C002,P009,2025-03-24,Producto llegó rápido y funciona perfecto. Muy recomendable.,3
-W0116,C012,P001,2024-10-12,Satisface lo básico. OK.,4
-W0117,C010,P003,2025-07-29,"Producto recibido, cumple su función. OK.",5
-W0118,C025,P007,2025-06-25,Producto llegó rápido y funciona perfecto. Muy recomendable.,3
-W0119,C021,P010,2024-11-12,Satisface lo básico. OK.,1
-W0120,C010,P002,2025-08-19,Gran relación calidad-precio. Muy recomendable.,1
-W0121,C029,P009,2024-11-07,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",4
-W0122,C018,P014,2025-07-17,Gran relación calidad-precio. Muy recomendable.,3
-W0123,C008,P014,2025-01-07,Gran relación calidad-precio. Muy recomendable.,5
-W0124,C003,P010,2025-08-16,Gran relación calidad-precio. Muy recomendable.,1
-W0125,C020,P007,2025-05-06,"Información suficiente, sin mayor novedad. OK.",3
-W0126,C008,P011,2025-06-16,"Calidad superior, muy contento. Muy recomendable.",2
-W0127,C035,P013,2024-12-01,Satisface lo básico. OK.,3
-W0128,C026,P003,2025-02-02,"Producto recibido, cumple su función. OK.",1
-W0129,C005,P015,2025-02-06,Satisface lo básico. OK.,5
-W0130,C027,P013,2025-09-03,"Calidad superior, muy contento. Muy recomendable.",3
-W0131,C040,P006,2025-07-30,Envío tardío y producto dañado. No volvería a comprar.,4
-W0132,C016,P004,2024-12-19,"Calidad superior, muy contento. Muy recomendable.",1
-W0133,C020,P013,2025-03-27,"Información suficiente, sin mayor novedad. OK.",2
-W0134,C033,P003,2024-12-26,Pésima atención al cliente. No volvería a comprar.,2
-W0135,C023,P012,2025-05-16,"Información suficiente, sin mayor novedad. OK.",1
-W0136,C017,P005,2025-06-27,Gran relación calidad-precio. Muy recomendable.,1
-W0137,C032,P006,2024-11-21,Pésima atención al cliente. No volvería a comprar.,4
-W0138,C040,P019,2025-06-28,Producto llegó rápido y funciona perfecto. Muy recomendable.,4
-W0139,C031,P003,2025-04-26,Producto llegó rápido y funciona perfecto. Muy recomendable.,5
-W0140,C023,P002,2025-01-20,Envío tardío y producto dañado. No volvería a comprar.,4
-W0141,C004,P002,2025-08-05,Producto llegó rápido y funciona perfecto. Muy recomendable.,1
-W0142,C039,P020,2024-11-20,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",5
-W0143,C029,P002,2024-10-15,Satisface lo básico. OK.,2
-W0144,C039,P011,2025-08-13,"No funciona como esperaba, decepcionado. No volvería a comprar.",4
-W0145,C022,P004,2024-12-29,"Producto recibido, cumple su función. OK.",2
-W0146,C016,P002,2024-12-19,"Entrega correcta, sin comentarios adicionales. OK.",5
-W0147,C011,P020,2025-02-27,Producto llegó rápido y funciona perfecto. Muy recomendable.,4
-W0148,C039,P011,2025-08-11,Producto llegó rápido y funciona perfecto. Muy recomendable.,3
-W0149,C036,P004,2025-05-07,Envío tardío y producto dañado. No volvería a comprar.,5
-W0150,C022,P005,2025-03-18,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",3
-W0151,C009,P013,2025-04-08,"Muy mala calidad, se rompió rápido. No volvería a comprar.",5
-W0152,C022,P013,2025-07-28,Satisface lo básico. OK.,4
-W0153,C024,P017,2025-06-13,Producto llegó rápido y funciona perfecto. Muy recomendable.,2
-W0154,C032,P011,2025-06-26,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",1
-W0155,C007,P010,2024-12-18,Pésima atención al cliente. No volvería a comprar.,1
-W0156,C040,P011,2025-06-27,"Calidad superior, muy contento. Muy recomendable.",2
-W0157,C040,P006,2025-02-01,"Información suficiente, sin mayor novedad. OK.",1
-W0158,C024,P014,2025-01-29,"No funciona como esperaba, decepcionado. No volvería a comprar.",5
-W0159,C029,P010,2025-04-08,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",4
-W0160,C024,P007,2025-01-31,Pésima atención al cliente. No volvería a comprar.,4
-W0161,C025,P010,2025-06-23,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",2
-W0162,C009,P020,2024-10-20,"Producto recibido, cumple su función. OK.",4
-W0163,C036,P012,2025-07-12,Satisface lo básico. OK.,3
-W0164,C011,P003,2025-06-30,Gran relación calidad-precio. Muy recomendable.,4
-W0165,C015,P003,2025-08-31,"Es lo que esperaba, nada excepcional. OK.",4
-W0166,C026,P002,2025-02-28,"No funciona como esperaba, decepcionado. No volvería a comprar.",1
-W0167,C015,P012,2024-09-13,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0168,C009,P005,2024-09-22,"Calidad superior, muy contento. Muy recomendable.",2
-W0169,C029,P016,2025-09-04,"Muy mala calidad, se rompió rápido. No volvería a comprar.",3
-W0170,C010,P007,2024-12-17,Pésima atención al cliente. No volvería a comprar.,4
-W0171,C019,P004,2025-08-20,"Me encanta este producto, excelente calidad. Muy recomendable.",2
-W0172,C040,P014,2025-01-01,"Muy mala calidad, se rompió rápido. No volvería a comprar.",5
-W0173,C002,P018,2025-05-13,Pésima atención al cliente. No volvería a comprar.,2
-W0174,C028,P010,2025-05-13,Producto llegó rápido y funciona perfecto. Muy recomendable.,5
-W0175,C012,P014,2024-12-19,"Muy mala calidad, se rompió rápido. No volvería a comprar.",3
-W0176,C034,P003,2024-12-04,Pésima atención al cliente. No volvería a comprar.,1
-W0177,C031,P013,2025-03-06,"Calidad superior, muy contento. Muy recomendable.",3
-W0178,C023,P001,2025-05-13,"Es lo que esperaba, nada excepcional. OK.",1
-W0179,C022,P019,2024-12-08,Producto llegó rápido y funciona perfecto. Muy recomendable.,3
-W0180,C030,P006,2024-10-25,"Entrega correcta, sin comentarios adicionales. OK.",2
-W0181,C005,P005,2025-08-26,"Entrega correcta, sin comentarios adicionales. OK.",3
-W0182,C003,P007,2025-04-05,"Producto recibido, cumple su función. OK.",3
-W0183,C026,P017,2025-01-14,Satisface lo básico. OK.,3
-W0184,C013,P002,2024-10-13,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0185,C008,P009,2025-02-21,"Entrega correcta, sin comentarios adicionales. OK.",4
-W0186,C022,P013,2024-09-24,"Entrega correcta, sin comentarios adicionales. OK.",4
-W0187,C034,P012,2025-02-08,"Me encanta este producto, excelente calidad. Muy recomendable.",1
-W0188,C039,P014,2024-12-08,"Información suficiente, sin mayor novedad. OK.",3
-W0189,C007,P011,2025-04-10,Producto llegó rápido y funciona perfecto. Muy recomendable.,4
-W0190,C028,P020,2025-03-18,"Calidad superior, muy contento. Muy recomendable.",4
-W0191,C023,P002,2025-04-26,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",1
-W0192,C026,P003,2025-08-29,"Muy satisfecho con la compra, lo recomiendo. Muy recomendable.",2
-W0193,C029,P020,2025-05-16,"Me encanta este producto, excelente calidad. Muy recomendable.",3
-W0194,C025,P012,2024-11-08,"Producto recibido, cumple su función. OK.",2
-W0195,C024,P015,2024-11-24,"Me encanta este producto, excelente calidad. Muy recomendable.",2
-W0196,C024,P017,2025-05-09,Producto llegó rápido y funciona perfecto. Muy recomendable.,1
-W0197,C012,P001,2024-11-30,"No cumple con lo anunciado, insatisfecho. No volvería a comprar.",1
-W0198,C017,P009,2024-11-04,"Información suficiente, sin mayor novedad. OK.",3
-W0199,C013,P016,2025-01-25,"Me encanta este producto, excelente calidad. Muy recomendable.",2
-W0200,C006,P015,2024-10-07,"Es lo que esperaba, nada excepcional. OK.",3
+﻿IdReview,IdCliente,IdProducto,Fecha,Comentario,Rating
+W00001,C02320,P00954,2025-04-09,"Es regular, nada del otro mundo.",3
+W00002,C08077,P00339,2025-09-19,"El producto está bien, cumple su función.",3
+W00003,C03280,P00169,2025-06-08,"Llegó rápido y en perfecto estado.",5
+W00004,C05132,P00494,2025-03-27,"El envío tardó demasiado y llegó dañado.",1
+W00005,C08442,P00601,2025-01-25,"Funciona como se describe.",3
+W00006,C00111,P00932,2025-04-12,"Llegó rápido y en perfecto estado.",4
+W00007,C01967,P00485,2025-01-22,"Excelente producto, superó mis expectativas.",4
+W00008,C02947,P00071,2025-06-28,"Muy buena calidad, lo recomiendo.",4
+W00009,C05048,P00939,2025-08-12,"Muy buena calidad, lo recomiendo.",4
+W00010,C05005,P00886,2025-01-26,"No cumple con lo anunciado.",2
+W00011,C00191,P00428,2025-07-21,"Funciona como se describe.",3
+W00012,C05686,P00023,2025-09-18,"Excelente producto, superó mis expectativas.",5
+W00013,C02085,P00749,2025-12-15,"No cumple con lo anunciado.",1
+W00014,C01059,P00458,2025-01-08,"Me encantó, volveré a comprar.",4
+W00015,C04232,P00313,2025-11-14,"El envío tardó demasiado y llegó dañado.",2
+W00016,C09815,P00344,2025-08-01,"Me encantó, volveré a comprar.",5
+W00017,C04600,P00406,2025-07-27,"Pésima calidad, se rompió al día siguiente.",1
+W00018,C09733,P00985,2025-12-16,"Me encantó, volveré a comprar.",5
+W00019,C00324,P00654,2025-12-05,"No es lo que esperaba, muy decepcionado.",2
+W00020,C00278,P00672,2025-10-02,"Muy buena calidad, lo recomiendo.",5
+W00021,C03700,P00233,2025-03-17,"El envío tardó demasiado y llegó dañado.",1
+W00022,C09470,P00341,2025-11-22,"Es regular, nada del otro mundo.",3
+W00023,C01516,P00994,2025-12-28,"Me encantó, volveré a comprar.",4
+W00024,C07171,P00282,2025-11-22,"Muy buena calidad, lo recomiendo.",5
+W00025,C00474,P00043,2025-05-26,"Excelente producto, superó mis expectativas.",4
+W00026,C09439,P00962,2025-11-09,"Llegó rápido y en perfecto estado.",4
+W00027,C02931,P00787,2025-01-05,"Funciona como se describe.",3
+W00028,C03963,P00058,2025-07-03,"Llegó en el tiempo estimado, OK.",3
+W00029,C05600,P00384,2025-08-06,"El envío tardó demasiado y llegó dañado.",1
+W00030,C03974,P00977,2025-11-05,"Llegó rápido y en perfecto estado.",5
+W00031,C03979,P00681,2025-03-19,"Llegó rápido y en perfecto estado.",5
+W00032,C06972,P00707,2025-04-13,"Llegó en el tiempo estimado, OK.",3
+W00033,C07921,P00545,2025-03-06,"Funciona como se describe.",3
+W00034,C04465,P00283,2025-12-27,"El envío tardó demasiado y llegó dañado.",1
+W00035,C01591,P00993,2025-12-10,"El envío tardó demasiado y llegó dañado.",2
+W00036,C01510,P00553,2025-02-17,"El envío tardó demasiado y llegó dañado.",1
+W00037,C01557,P00579,2025-06-22,"No es lo que esperaba, muy decepcionado.",1
+W00038,C08350,P00217,2025-10-08,"Pésima calidad, se rompió al día siguiente.",2
+W00039,C01213,P00901,2025-05-01,"El producto está bien, cumple su función.",3
+W00040,C07891,P00559,2025-05-09,"Excelente producto, superó mis expectativas.",5
+W00041,C06401,P00409,2025-12-17,"Llegó rápido y en perfecto estado.",4
+W00042,C09518,P00358,2025-09-07,"No es lo que esperaba, muy decepcionado.",2
+W00043,C07397,P00830,2025-06-20,"Excelente producto, superó mis expectativas.",5
+W00044,C05595,P00678,2025-08-08,"Me encantó, volveré a comprar.",4
+W00045,C08044,P00045,2025-09-16,"Excelente producto, superó mis expectativas.",4
+W00046,C09052,P00578,2025-12-16,"Pésima calidad, se rompió al día siguiente.",2
+W00047,C07066,P00326,2025-02-28,"Llegó en el tiempo estimado, OK.",3
+W00048,C07752,P00305,2025-11-18,"El envío tardó demasiado y llegó dañado.",1
+W00049,C08309,P00766,2025-06-09,"Muy buena calidad, lo recomiendo.",4
+W00050,C05328,P00257,2025-10-07,"Es regular, nada del otro mundo.",3
+W00051,C07050,P00462,2025-05-25,"Muy buena calidad, lo recomiendo.",5
+W00052,C02409,P00796,2025-08-10,"Excelente producto, superó mis expectativas.",5
+W00053,C09925,P00300,2025-02-01,"Muy buena calidad, lo recomiendo.",4
+W00054,C02372,P00442,2025-01-28,"Es regular, nada del otro mundo.",3
+W00055,C07763,P00605,2025-11-06,"El producto está bien, cumple su función.",3
+W00056,C09912,P00719,2025-09-09,"Es regular, nada del otro mundo.",3
+W00057,C06317,P00009,2025-01-04,"Funciona como se describe.",3
+W00058,C00800,P00694,2025-11-25,"No es lo que esperaba, muy decepcionado.",2
+W00059,C02318,P00821,2025-03-16,"Pésima calidad, se rompió al día siguiente.",2
+W00060,C08591,P00104,2025-06-17,"Muy buena calidad, lo recomiendo.",5
+W00061,C03579,P00537,2025-11-04,"No es lo que esperaba, muy decepcionado.",2
+W00062,C01305,P00681,2025-12-23,"Muy buena calidad, lo recomiendo.",5
+W00063,C00691,P00985,2025-11-25,"Llegó rápido y en perfecto estado.",5
+W00064,C00824,P00630,2025-05-11,"El envío tardó demasiado y llegó dañado.",2
+W00065,C02266,P00356,2025-04-21,"Pésima calidad, se rompió al día siguiente.",2
+W00066,C02864,P00984,2025-09-16,"Muy buena calidad, lo recomiendo.",5
+W00067,C01236,P00322,2025-03-17,"Pésima calidad, se rompió al día siguiente.",1
+W00068,C08647,P00290,2025-08-24,"No es lo que esperaba, muy decepcionado.",2
+W00069,C07143,P00128,2025-03-06,"Funciona como se describe.",3
+W00070,C00631,P00550,2025-04-02,"Me encantó, volveré a comprar.",4
+W00071,C09405,P00843,2025-07-09,"Funciona como se describe.",3
+W00072,C05372,P00612,2025-06-20,"El envío tardó demasiado y llegó dañado.",1
+W00073,C08876,P00376,2025-09-26,"Pésima calidad, se rompió al día siguiente.",1
+W00074,C05965,P00837,2025-09-25,"No es lo que esperaba, muy decepcionado.",2
+W00075,C05660,P00629,2025-09-07,"El envío tardó demasiado y llegó dañado.",1
+W00076,C04256,P00806,2025-04-20,"Muy buena calidad, lo recomiendo.",4
+W00077,C03584,P00636,2025-11-11,"Pésima calidad, se rompió al día siguiente.",2
+W00078,C06734,P00412,2025-01-22,"El envío tardó demasiado y llegó dañado.",1
+W00079,C07841,P00065,2025-07-15,"No es lo que esperaba, muy decepcionado.",1
+W00080,C00163,P00855,2025-02-28,"Funciona como se describe.",3
+W00081,C09614,P00367,2025-10-20,"Llegó rápido y en perfecto estado.",5
+W00082,C01192,P00618,2025-06-04,"Es regular, nada del otro mundo.",3
+W00083,C06475,P00760,2025-04-03,"El envío tardó demasiado y llegó dañado.",2
+W00084,C05934,P00387,2025-09-21,"Muy buena calidad, lo recomiendo.",4
+W00085,C01502,P00957,2025-07-15,"Me encantó, volveré a comprar.",5
+W00086,C02679,P00905,2025-02-24,"Funciona como se describe.",3
+W00087,C05236,P00416,2025-07-01,"El envío tardó demasiado y llegó dañado.",2
+W00088,C04187,P00376,2025-05-19,"Es regular, nada del otro mundo.",3
+W00089,C02792,P00694,2025-08-12,"No cumple con lo anunciado.",1
+W00090,C07226,P00788,2025-08-22,"Llegó rápido y en perfecto estado.",4
+W00091,C01652,P00556,2025-01-09,"El producto está bien, cumple su función.",3
+W00092,C06132,P00596,2025-05-21,"Me encantó, volveré a comprar.",4
+W00093,C00269,P00810,2025-08-01,"El envío tardó demasiado y llegó dañado.",1
+W00094,C00924,P00812,2025-12-26,"Llegó rápido y en perfecto estado.",4
+W00095,C06630,P00024,2025-09-12,"Pésima calidad, se rompió al día siguiente.",2
+W00096,C07605,P00237,2025-04-14,"Llegó en el tiempo estimado, OK.",3
+W00097,C07718,P00610,2025-07-21,"Muy buena calidad, lo recomiendo.",5
+W00098,C00012,P00994,2025-02-24,"Muy buena calidad, lo recomiendo.",4
+W00099,C00719,P00235,2025-10-03,"Excelente producto, superó mis expectativas.",5
+W00100,C06901,P00105,2025-10-17,"No cumple con lo anunciado.",1
+W00101,C01876,P00817,2025-11-17,"El envío tardó demasiado y llegó dañado.",1
+W00102,C04107,P00768,2025-03-04,"Excelente producto, superó mis expectativas.",5
+W00103,C04677,P00939,2025-02-08,"Pésima calidad, se rompió al día siguiente.",1
+W00104,C05300,P00827,2025-12-21,"Pésima calidad, se rompió al día siguiente.",1
+W00105,C03689,P00455,2025-08-24,"No cumple con lo anunciado.",2
+W00106,C01762,P00543,2025-06-28,"No es lo que esperaba, muy decepcionado.",2
+W00107,C01303,P00610,2025-01-28,"Me encantó, volveré a comprar.",4
+W00108,C00212,P00705,2025-09-15,"Llegó en el tiempo estimado, OK.",3
+W00109,C09896,P00277,2025-04-13,"Funciona como se describe.",3
+W00110,C01544,P00545,2025-07-11,"Pésima calidad, se rompió al día siguiente.",2
+W00111,C04097,P00380,2025-03-19,"Excelente producto, superó mis expectativas.",4
+W00112,C04547,P00530,2025-04-21,"No cumple con lo anunciado.",2
+W00113,C02899,P00229,2025-03-17,"Llegó en el tiempo estimado, OK.",3
+W00114,C01603,P00500,2025-09-13,"Muy buena calidad, lo recomiendo.",4
+W00115,C01033,P00120,2025-08-24,"El envío tardó demasiado y llegó dañado.",1
+W00116,C03693,P00927,2025-12-27,"Pésima calidad, se rompió al día siguiente.",2
+W00117,C02493,P00167,2025-02-09,"Llegó rápido y en perfecto estado.",4
+W00118,C09893,P00892,2025-10-05,"El producto está bien, cumple su función.",3
+W00119,C08291,P00165,2025-04-26,"No es lo que esperaba, muy decepcionado.",1
+W00120,C09290,P00143,2025-12-22,"Me encantó, volveré a comprar.",5
+W00121,C08193,P00163,2025-02-25,"Muy buena calidad, lo recomiendo.",5
+W00122,C07819,P00109,2025-09-10,"Pésima calidad, se rompió al día siguiente.",1
+W00123,C06539,P00142,2025-12-28,"Es regular, nada del otro mundo.",3
+W00124,C03533,P00879,2025-06-14,"Llegó rápido y en perfecto estado.",5
+W00125,C03947,P00878,2025-12-13,"Funciona como se describe.",3
+W00126,C04484,P00245,2025-05-06,"Llegó rápido y en perfecto estado.",4
+W00127,C05529,P00721,2025-06-02,"Pésima calidad, se rompió al día siguiente.",2
+W00128,C03298,P00064,2025-10-02,"No cumple con lo anunciado.",2
+W00129,C09567,P00244,2025-02-04,"Llegó rápido y en perfecto estado.",4
+W00130,C01746,P00847,2025-12-16,"Llegó rápido y en perfecto estado.",5
+W00131,C06936,P00715,2025-01-01,"No cumple con lo anunciado.",2
+W00132,C06261,P00122,2025-11-26,"No cumple con lo anunciado.",1
+W00133,C00624,P00276,2025-02-14,"No cumple con lo anunciado.",2
+W00134,C09531,P00998,2025-05-26,"El producto está bien, cumple su función.",3
+W00135,C06665,P00018,2025-09-15,"Llegó en el tiempo estimado, OK.",3
+W00136,C03634,P00644,2025-04-06,"El envío tardó demasiado y llegó dañado.",2
+W00137,C05063,P00969,2025-10-27,"No cumple con lo anunciado.",1
+W00138,C02463,P00568,2025-02-02,"No cumple con lo anunciado.",1
+W00139,C01480,P00092,2025-01-11,"No es lo que esperaba, muy decepcionado.",1
+W00140,C07787,P00035,2025-10-18,"Llegó rápido y en perfecto estado.",5
+W00141,C09366,P00270,2025-12-09,"No cumple con lo anunciado.",2
+W00142,C02415,P00037,2025-08-04,"Pésima calidad, se rompió al día siguiente.",2
+W00143,C07649,P00483,2025-02-05,"Excelente producto, superó mis expectativas.",5
+W00144,C08689,P00247,2025-04-06,"No es lo que esperaba, muy decepcionado.",1
+W00145,C05963,P00264,2025-04-21,"No cumple con lo anunciado.",2
+W00146,C00030,P00382,2025-04-12,"Muy buena calidad, lo recomiendo.",5
+W00147,C02410,P00426,2025-02-13,"Pésima calidad, se rompió al día siguiente.",2
+W00148,C05694,P00912,2025-10-13,"Llegó rápido y en perfecto estado.",4
+W00149,C00206,P00651,2025-12-05,"Pésima calidad, se rompió al día siguiente.",2
+W00150,C09995,P00691,2025-11-19,"Excelente producto, superó mis expectativas.",5
+W00151,C03458,P00801,2025-05-27,"El envío tardó demasiado y llegó dañado.",2
+W00152,C06694,P00610,2025-06-06,"El envío tardó demasiado y llegó dañado.",1
+W00153,C03107,P00028,2025-05-14,"Excelente producto, superó mis expectativas.",4
+W00154,C04236,P00917,2025-06-08,"Pésima calidad, se rompió al día siguiente.",1
+W00155,C01715,P00599,2025-09-27,"Muy buena calidad, lo recomiendo.",5
+W00156,C02760,P00008,2025-05-27,"El producto está bien, cumple su función.",3
+W00157,C06286,P00219,2025-05-14,"Llegó rápido y en perfecto estado.",5
+W00158,C04536,P00515,2025-03-08,"Muy buena calidad, lo recomiendo.",5
+W00159,C03371,P00679,2025-02-25,"Llegó rápido y en perfecto estado.",4
+W00160,C03873,P00976,2025-09-04,"El envío tardó demasiado y llegó dañado.",1
+W00161,C01060,P00840,2025-02-20,"Excelente producto, superó mis expectativas.",4
+W00162,C06629,P00086,2025-07-26,"Me encantó, volveré a comprar.",5
+W00163,C01618,P00805,2025-01-18,"Muy buena calidad, lo recomiendo.",4
+W00164,C03023,P00668,2025-06-19,"Pésima calidad, se rompió al día siguiente.",2
+W00165,C09075,P00028,2025-09-25,"Muy buena calidad, lo recomiendo.",4
+W00166,C02533,P00572,2025-08-22,"Llegó rápido y en perfecto estado.",5
+W00167,C04512,P00449,2025-06-20,"Llegó rápido y en perfecto estado.",5
+W00168,C01736,P00514,2025-05-07,"Llegó rápido y en perfecto estado.",4
+W00169,C04283,P00407,2025-03-18,"Llegó en el tiempo estimado, OK.",3
+W00170,C07629,P00688,2025-01-26,"Me encantó, volveré a comprar.",4
+W00171,C05165,P00886,2025-09-04,"No cumple con lo anunciado.",1
+W00172,C00968,P00864,2025-08-09,"Pésima calidad, se rompió al día siguiente.",1
+W00173,C02623,P00251,2025-10-26,"No cumple con lo anunciado.",1
+W00174,C08783,P00873,2025-06-18,"Es regular, nada del otro mundo.",3
+W00175,C01308,P00857,2025-03-15,"El envío tardó demasiado y llegó dañado.",2
+W00176,C00760,P00796,2025-06-01,"El envío tardó demasiado y llegó dañado.",2
+W00177,C07388,P00814,2025-04-10,"El producto está bien, cumple su función.",3
+W00178,C06655,P00731,2025-10-22,"Pésima calidad, se rompió al día siguiente.",2
+W00179,C03084,P00519,2025-08-18,"No cumple con lo anunciado.",1
+W00180,C09378,P00161,2025-04-24,"Llegó en el tiempo estimado, OK.",3
+W00181,C00658,P00184,2025-08-09,"Es regular, nada del otro mundo.",3
+W00182,C09717,P00669,2025-03-28,"El envío tardó demasiado y llegó dañado.",2
+W00183,C05893,P00599,2025-11-07,"Pésima calidad, se rompió al día siguiente.",1
+W00184,C02036,P00361,2025-12-15,"Es regular, nada del otro mundo.",3
+W00185,C05969,P00948,2025-01-16,"Llegó en el tiempo estimado, OK.",3
+W00186,C06613,P00663,2025-04-02,"Llegó rápido y en perfecto estado.",5
+W00187,C06720,P00117,2025-01-12,"Llegó rápido y en perfecto estado.",4
+W00188,C09834,P00825,2025-12-22,"Excelente producto, superó mis expectativas.",4
+W00189,C04315,P00650,2025-04-06,"Pésima calidad, se rompió al día siguiente.",2
+W00190,C04239,P00025,2025-01-21,"No cumple con lo anunciado.",1
+W00191,C02010,P00568,2025-07-20,"Llegó rápido y en perfecto estado.",5
+W00192,C04955,P00525,2025-10-10,"Muy buena calidad, lo recomiendo.",4
+W00193,C06484,P00043,2025-03-03,"Funciona como se describe.",3
+W00194,C03029,P00905,2025-02-13,"No cumple con lo anunciado.",2
+W00195,C05595,P00017,2025-01-16,"Muy buena calidad, lo recomiendo.",5
+W00196,C05331,P00439,2025-12-24,"Es regular, nada del otro mundo.",3
+W00197,C07105,P00837,2025-12-14,"No es lo que esperaba, muy decepcionado.",1
+W00198,C02810,P00934,2025-07-11,"No cumple con lo anunciado.",2
+W00199,C01037,P00586,2025-05-02,"El producto está bien, cumple su función.",3
+W00200,C01896,P00998,2025-07-11,"El envío tardó demasiado y llegó dañado.",2
+W00201,C06164,P00294,2025-05-20,"Es regular, nada del otro mundo.",3
+W00202,C01991,P00690,2025-02-26,"Me encantó, volveré a comprar.",5
+W00203,C06441,P00464,2025-06-24,"El envío tardó demasiado y llegó dañado.",1
+W00204,C05148,P00260,2025-03-24,"Muy buena calidad, lo recomiendo.",4
+W00205,C06137,P00966,2025-09-24,"El envío tardó demasiado y llegó dañado.",1
+W00206,C03163,P00248,2025-06-28,"Es regular, nada del otro mundo.",3
+W00207,C05291,P00174,2025-05-05,"No cumple con lo anunciado.",1
+W00208,C05937,P00984,2025-07-22,"No cumple con lo anunciado.",1
+W00209,C09068,P00936,2025-04-01,"Muy buena calidad, lo recomiendo.",5
+W00210,C07901,P00172,2025-09-27,"Pésima calidad, se rompió al día siguiente.",1
+W00211,C07322,P00713,2025-03-07,"Me encantó, volveré a comprar.",5
+W00212,C07686,P00821,2025-05-11,"Pésima calidad, se rompió al día siguiente.",1
+W00213,C06871,P00877,2025-04-17,"El envío tardó demasiado y llegó dañado.",1
+W00214,C06026,P00696,2025-04-13,"El envío tardó demasiado y llegó dañado.",1
+W00215,C07966,P00919,2025-09-16,"Es regular, nada del otro mundo.",3
+W00216,C08201,P00449,2025-12-13,"El envío tardó demasiado y llegó dañado.",2
+W00217,C01735,P00673,2025-11-23,"Me encantó, volveré a comprar.",4
+W00218,C09193,P00523,2025-07-22,"No cumple con lo anunciado.",1
+W00219,C02817,P00920,2025-12-28,"Es regular, nada del otro mundo.",3
+W00220,C04702,P00172,2025-03-19,"No cumple con lo anunciado.",1
+W00221,C04008,P00581,2025-07-16,"El envío tardó demasiado y llegó dañado.",1
+W00222,C08026,P00775,2025-08-20,"El envío tardó demasiado y llegó dañado.",2
+W00223,C00130,P00511,2025-06-09,"Llegó rápido y en perfecto estado.",5
+W00224,C01413,P00398,2025-03-16,"Pésima calidad, se rompió al día siguiente.",2
+W00225,C06780,P00888,2025-11-14,"Llegó rápido y en perfecto estado.",5
+W00226,C02387,P00652,2025-10-28,"Excelente producto, superó mis expectativas.",5
+W00227,C08054,P00974,2025-05-28,"Es regular, nada del otro mundo.",3
+W00228,C03310,P00305,2025-05-11,"Funciona como se describe.",3
+W00229,C06392,P00960,2025-12-20,"Funciona como se describe.",3
+W00230,C03986,P00699,2025-10-20,"Funciona como se describe.",3
+W00231,C09930,P00504,2025-01-07,"Pésima calidad, se rompió al día siguiente.",1
+W00232,C09432,P00901,2025-12-15,"El producto está bien, cumple su función.",3
+W00233,C05587,P00081,2025-10-09,"Pésima calidad, se rompió al día siguiente.",2
+W00234,C06725,P00186,2025-10-01,"No cumple con lo anunciado.",2
+W00235,C06752,P00600,2025-07-02,"Llegó en el tiempo estimado, OK.",3
+W00236,C07950,P00155,2025-01-23,"Excelente producto, superó mis expectativas.",5
+W00237,C00699,P00379,2025-04-27,"No cumple con lo anunciado.",2
+W00238,C03893,P00955,2025-07-17,"Excelente producto, superó mis expectativas.",4
+W00239,C04933,P00031,2025-03-18,"Llegó en el tiempo estimado, OK.",3
+W00240,C04778,P00251,2025-04-09,"Llegó rápido y en perfecto estado.",4
+W00241,C03469,P00789,2025-03-22,"Muy buena calidad, lo recomiendo.",4
+W00242,C07517,P00110,2025-05-12,"Excelente producto, superó mis expectativas.",4
+W00243,C03471,P00034,2025-10-11,"Excelente producto, superó mis expectativas.",5
+W00244,C01461,P00294,2025-09-02,"Llegó rápido y en perfecto estado.",4
+W00245,C02471,P00672,2025-04-12,"El producto está bien, cumple su función.",3
+W00246,C09179,P00360,2025-01-14,"El envío tardó demasiado y llegó dañado.",1
+W00247,C06657,P00956,2025-05-14,"Llegó rápido y en perfecto estado.",4
+W00248,C08694,P00055,2025-12-12,"Me encantó, volveré a comprar.",5
+W00249,C07003,P00109,2025-05-17,"Llegó rápido y en perfecto estado.",5
+W00250,C05088,P00759,2025-11-09,"El envío tardó demasiado y llegó dañado.",1
+W00251,C08384,P00055,2025-08-17,"No cumple con lo anunciado.",2
+W00252,C07737,P00948,2025-03-14,"No es lo que esperaba, muy decepcionado.",1
+W00253,C01765,P00284,2025-10-01,"Funciona como se describe.",3
+W00254,C09335,P00511,2025-04-08,"Es regular, nada del otro mundo.",3
+W00255,C05916,P00483,2025-08-13,"Pésima calidad, se rompió al día siguiente.",1
+W00256,C09017,P00637,2025-01-19,"No es lo que esperaba, muy decepcionado.",2
+W00257,C08624,P00543,2025-06-16,"No cumple con lo anunciado.",2
+W00258,C01399,P00445,2025-11-02,"Llegó rápido y en perfecto estado.",5
+W00259,C06763,P00959,2025-08-20,"Llegó rápido y en perfecto estado.",4
+W00260,C06890,P00283,2025-10-20,"El envío tardó demasiado y llegó dañado.",1
+W00261,C00055,P00932,2025-02-26,"Llegó en el tiempo estimado, OK.",3
+W00262,C09441,P00603,2025-09-10,"Llegó rápido y en perfecto estado.",5
+W00263,C02434,P00061,2025-01-20,"Llegó rápido y en perfecto estado.",4
+W00264,C04539,P00840,2025-09-22,"No cumple con lo anunciado.",1
+W00265,C09593,P00679,2025-01-05,"Es regular, nada del otro mundo.",3
+W00266,C04687,P00360,2025-02-10,"Funciona como se describe.",3
+W00267,C09445,P00852,2025-12-10,"No es lo que esperaba, muy decepcionado.",2
+W00268,C04921,P00975,2025-02-03,"Muy buena calidad, lo recomiendo.",4
+W00269,C00696,P00998,2025-03-27,"Muy buena calidad, lo recomiendo.",5
+W00270,C08572,P00760,2025-02-09,"No cumple con lo anunciado.",2
+W00271,C01862,P00206,2025-05-05,"No es lo que esperaba, muy decepcionado.",2
+W00272,C05183,P00228,2025-01-28,"El producto está bien, cumple su función.",3
+W00273,C07711,P00661,2025-06-05,"Pésima calidad, se rompió al día siguiente.",1
+W00274,C01083,P00553,2025-04-07,"No cumple con lo anunciado.",1
+W00275,C07829,P00798,2025-09-06,"No cumple con lo anunciado.",2
+W00276,C01734,P00899,2025-02-25,"Excelente producto, superó mis expectativas.",4
+W00277,C02668,P00688,2025-12-05,"No es lo que esperaba, muy decepcionado.",2
+W00278,C09327,P00380,2025-08-28,"No cumple con lo anunciado.",1
+W00279,C09690,P00764,2025-05-23,"Excelente producto, superó mis expectativas.",4
+W00280,C02283,P00839,2025-09-03,"El producto está bien, cumple su función.",3
+W00281,C03988,P00374,2025-03-03,"Llegó rápido y en perfecto estado.",4
+W00282,C06357,P00948,2025-02-16,"Excelente producto, superó mis expectativas.",4
+W00283,C00478,P00096,2025-09-23,"Llegó en el tiempo estimado, OK.",3
+W00284,C04803,P00841,2025-03-22,"Muy buena calidad, lo recomiendo.",5
+W00285,C07699,P00894,2025-10-08,"Pésima calidad, se rompió al día siguiente.",1
+W00286,C09990,P00384,2025-12-05,"Excelente producto, superó mis expectativas.",5
+W00287,C06271,P00261,2025-05-24,"El envío tardó demasiado y llegó dañado.",2
+W00288,C09356,P00874,2025-07-03,"Me encantó, volveré a comprar.",5
+W00289,C08801,P00549,2025-12-07,"No cumple con lo anunciado.",2
+W00290,C08914,P00087,2025-05-04,"Excelente producto, superó mis expectativas.",5
+W00291,C08588,P00274,2025-03-07,"No es lo que esperaba, muy decepcionado.",1
+W00292,C06130,P00655,2025-08-03,"El envío tardó demasiado y llegó dañado.",2
+W00293,C08872,P00732,2025-07-18,"Llegó rápido y en perfecto estado.",5
+W00294,C04636,P00435,2025-05-11,"Pésima calidad, se rompió al día siguiente.",1
+W00295,C06328,P00696,2025-11-24,"Pésima calidad, se rompió al día siguiente.",1
+W00296,C00203,P00230,2025-10-04,"Muy buena calidad, lo recomiendo.",4
+W00297,C07150,P00798,2025-08-02,"Llegó rápido y en perfecto estado.",5
+W00298,C07467,P00386,2025-04-12,"Es regular, nada del otro mundo.",3
+W00299,C01339,P00167,2025-08-22,"Me encantó, volveré a comprar.",4
+W00300,C07665,P00929,2025-05-09,"Funciona como se describe.",3
+W00301,C01246,P00223,2025-02-03,"Llegó en el tiempo estimado, OK.",3
+W00302,C08840,P00162,2025-02-12,"No es lo que esperaba, muy decepcionado.",2
+W00303,C03393,P00503,2025-11-04,"El producto está bien, cumple su función.",3
+W00304,C02236,P00481,2025-04-01,"El envío tardó demasiado y llegó dañado.",2
+W00305,C04951,P00338,2025-12-23,"Llegó rápido y en perfecto estado.",4
+W00306,C00218,P00808,2025-05-18,"El envío tardó demasiado y llegó dañado.",2
+W00307,C00366,P00161,2025-08-27,"Muy buena calidad, lo recomiendo.",4
+W00308,C09807,P00860,2025-10-25,"Me encantó, volveré a comprar.",5
+W00309,C02017,P00647,2025-04-10,"Llegó rápido y en perfecto estado.",5
+W00310,C04971,P00235,2025-03-04,"Muy buena calidad, lo recomiendo.",4
+W00311,C09400,P00778,2025-09-24,"Llegó en el tiempo estimado, OK.",3
+W00312,C01787,P00398,2025-06-06,"Me encantó, volveré a comprar.",5
+W00313,C07411,P00050,2025-06-22,"El producto está bien, cumple su función.",3
+W00314,C03506,P00731,2025-11-22,"Muy buena calidad, lo recomiendo.",4
+W00315,C02191,P00832,2025-01-21,"Llegó rápido y en perfecto estado.",5
+W00316,C01934,P00747,2025-05-25,"El envío tardó demasiado y llegó dañado.",1
+W00317,C02755,P00966,2025-04-15,"No cumple con lo anunciado.",2
+W00318,C02939,P00856,2025-07-21,"El envío tardó demasiado y llegó dañado.",1
+W00319,C08603,P00015,2025-10-12,"Excelente producto, superó mis expectativas.",4
+W00320,C00609,P00584,2025-12-04,"Excelente producto, superó mis expectativas.",4
+W00321,C02415,P00102,2025-12-04,"Me encantó, volveré a comprar.",5
+W00322,C06320,P00504,2025-10-13,"Excelente producto, superó mis expectativas.",4
+W00323,C04357,P00294,2025-09-19,"Muy buena calidad, lo recomiendo.",4
+W00324,C00060,P00275,2025-09-28,"El envío tardó demasiado y llegó dañado.",2
+W00325,C03999,P00461,2025-05-11,"Llegó en el tiempo estimado, OK.",3
+W00326,C00887,P00628,2025-06-11,"Pésima calidad, se rompió al día siguiente.",2
+W00327,C05372,P00455,2025-02-04,"Es regular, nada del otro mundo.",3
+W00328,C06362,P00934,2025-10-16,"Llegó en el tiempo estimado, OK.",3
+W00329,C00512,P00422,2025-12-03,"Me encantó, volveré a comprar.",5
+W00330,C01075,P00055,2025-04-07,"El envío tardó demasiado y llegó dañado.",2
+W00331,C06146,P00761,2025-02-04,"No cumple con lo anunciado.",1
+W00332,C02087,P00078,2025-04-22,"El envío tardó demasiado y llegó dañado.",2
+W00333,C01263,P00064,2025-05-20,"Muy buena calidad, lo recomiendo.",5
+W00334,C03243,P00835,2025-07-17,"Llegó en el tiempo estimado, OK.",3
+W00335,C00408,P00371,2025-11-11,"Funciona como se describe.",3
+W00336,C07800,P00153,2025-05-24,"El producto está bien, cumple su función.",3
+W00337,C06188,P00936,2025-09-15,"Muy buena calidad, lo recomiendo.",4
+W00338,C07843,P00215,2025-11-05,"No es lo que esperaba, muy decepcionado.",2
+W00339,C03959,P00861,2025-09-16,"Es regular, nada del otro mundo.",3
+W00340,C05591,P00139,2025-01-05,"Funciona como se describe.",3
+W00341,C06573,P00489,2025-11-16,"No es lo que esperaba, muy decepcionado.",2
+W00342,C06205,P00276,2025-03-24,"Llegó rápido y en perfecto estado.",4
+W00343,C06477,P00804,2025-01-23,"No cumple con lo anunciado.",1
+W00344,C05593,P00766,2025-07-21,"Llegó en el tiempo estimado, OK.",3
+W00345,C09839,P00229,2025-01-19,"Me encantó, volveré a comprar.",5
+W00346,C06208,P00789,2025-04-20,"Me encantó, volveré a comprar.",4
+W00347,C05375,P00758,2025-12-12,"Me encantó, volveré a comprar.",5
+W00348,C04671,P00476,2025-02-19,"Excelente producto, superó mis expectativas.",5
+W00349,C03711,P00199,2025-01-08,"No es lo que esperaba, muy decepcionado.",2
+W00350,C09923,P00467,2025-01-28,"Muy buena calidad, lo recomiendo.",4
+W00351,C05337,P00097,2025-02-25,"Llegó rápido y en perfecto estado.",4
+W00352,C05926,P00231,2025-03-03,"Excelente producto, superó mis expectativas.",5
+W00353,C01091,P00873,2025-02-18,"Muy buena calidad, lo recomiendo.",5
+W00354,C01175,P00589,2025-02-12,"Llegó rápido y en perfecto estado.",4
+W00355,C07930,P00458,2025-06-17,"Llegó en el tiempo estimado, OK.",3
+W00356,C09809,P00434,2025-01-08,"El producto está bien, cumple su función.",3
+W00357,C08634,P00353,2025-04-02,"Llegó rápido y en perfecto estado.",5
+W00358,C03245,P00283,2025-06-28,"Pésima calidad, se rompió al día siguiente.",1
+W00359,C09097,P00319,2025-05-01,"Me encantó, volveré a comprar.",5
+W00360,C07257,P00170,2025-12-04,"No es lo que esperaba, muy decepcionado.",2
+W00361,C07290,P00633,2025-09-07,"El envío tardó demasiado y llegó dañado.",2
+W00362,C05740,P00493,2025-04-27,"Muy buena calidad, lo recomiendo.",5
+W00363,C09771,P00033,2025-08-03,"Excelente producto, superó mis expectativas.",4
+W00364,C03692,P00877,2025-03-13,"Llegó rápido y en perfecto estado.",5
+W00365,C08187,P00826,2025-01-28,"Llegó rápido y en perfecto estado.",4
+W00366,C08124,P00475,2025-12-19,"Es regular, nada del otro mundo.",3
+W00367,C08742,P00486,2025-12-02,"Funciona como se describe.",3
+W00368,C05831,P00478,2025-07-07,"Excelente producto, superó mis expectativas.",4
+W00369,C01862,P00538,2025-02-17,"Me encantó, volveré a comprar.",4
+W00370,C00526,P00535,2025-05-24,"No es lo que esperaba, muy decepcionado.",2
+W00371,C03129,P00253,2025-04-19,"No es lo que esperaba, muy decepcionado.",1
+W00372,C02050,P00974,2025-09-18,"El envío tardó demasiado y llegó dañado.",2
+W00373,C00314,P00424,2025-06-16,"No es lo que esperaba, muy decepcionado.",1
+W00374,C04616,P00891,2025-05-05,"Muy buena calidad, lo recomiendo.",5
+W00375,C06369,P00346,2025-10-02,"Me encantó, volveré a comprar.",5
+W00376,C02379,P00787,2025-09-08,"Excelente producto, superó mis expectativas.",5
+W00377,C06474,P00311,2025-02-16,"Excelente producto, superó mis expectativas.",4
+W00378,C05150,P00616,2025-02-01,"Muy buena calidad, lo recomiendo.",4
+W00379,C02391,P00227,2025-05-16,"No es lo que esperaba, muy decepcionado.",1
+W00380,C02335,P00368,2025-06-16,"No es lo que esperaba, muy decepcionado.",2
+W00381,C02596,P00248,2025-10-15,"Llegó en el tiempo estimado, OK.",3
+W00382,C08982,P00269,2025-05-03,"Funciona como se describe.",3
+W00383,C02245,P00887,2025-03-16,"Pésima calidad, se rompió al día siguiente.",1
+W00384,C00153,P00043,2025-02-17,"Llegó rápido y en perfecto estado.",5
+W00385,C05124,P00764,2025-10-01,"Excelente producto, superó mis expectativas.",5
+W00386,C03439,P00182,2025-06-28,"Es regular, nada del otro mundo.",3
+W00387,C04115,P00251,2025-07-15,"El producto está bien, cumple su función.",3
+W00388,C09682,P00218,2025-09-12,"Llegó en el tiempo estimado, OK.",3
+W00389,C01672,P00840,2025-12-15,"Funciona como se describe.",3
+W00390,C05750,P00401,2025-08-20,"No es lo que esperaba, muy decepcionado.",1
+W00391,C08756,P00653,2025-11-24,"Muy buena calidad, lo recomiendo.",4
+W00392,C08721,P00221,2025-01-02,"Es regular, nada del otro mundo.",3
+W00393,C03202,P00409,2025-07-18,"No es lo que esperaba, muy decepcionado.",1
+W00394,C05103,P00108,2025-05-03,"No cumple con lo anunciado.",2
+W00395,C02843,P00135,2025-04-17,"Muy buena calidad, lo recomiendo.",5
+W00396,C07263,P00952,2025-09-08,"No es lo que esperaba, muy decepcionado.",2
+W00397,C06261,P00307,2025-10-23,"Llegó rápido y en perfecto estado.",5
+W00398,C05903,P00451,2025-04-18,"Me encantó, volveré a comprar.",5
+W00399,C06268,P00168,2025-07-26,"El producto está bien, cumple su función.",3
+W00400,C03756,P00486,2025-09-10,"Muy buena calidad, lo recomiendo.",5
+W00401,C09997,P00826,2025-12-24,"Pésima calidad, se rompió al día siguiente.",2
+W00402,C09440,P00957,2025-01-02,"Llegó rápido y en perfecto estado.",5
+W00403,C09898,P00977,2025-05-04,"Llegó rápido y en perfecto estado.",5
+W00404,C08057,P00786,2025-11-22,"Llegó en el tiempo estimado, OK.",3
+W00405,C02698,P00989,2025-01-10,"Pésima calidad, se rompió al día siguiente.",2
+W00406,C06049,P00039,2025-05-26,"Muy buena calidad, lo recomiendo.",4
+W00407,C05687,P00951,2025-01-11,"Es regular, nada del otro mundo.",3
+W00408,C00681,P00257,2025-07-28,"Muy buena calidad, lo recomiendo.",5
+W00409,C05848,P00164,2025-06-16,"El envío tardó demasiado y llegó dañado.",2
+W00410,C00599,P00306,2025-02-04,"Funciona como se describe.",3
+W00411,C04803,P00292,2025-10-25,"Excelente producto, superó mis expectativas.",5
+W00412,C01579,P00519,2025-05-20,"Me encantó, volveré a comprar.",4
+W00413,C04051,P00530,2025-04-20,"El producto está bien, cumple su función.",3
+W00414,C07854,P00357,2025-11-20,"El envío tardó demasiado y llegó dañado.",2
+W00415,C04511,P00666,2025-02-27,"El envío tardó demasiado y llegó dañado.",1
+W00416,C05897,P00322,2025-03-27,"No es lo que esperaba, muy decepcionado.",1
+W00417,C02589,P00091,2025-03-11,"El producto está bien, cumple su función.",3
+W00418,C05302,P00560,2025-11-10,"El producto está bien, cumple su función.",3
+W00419,C01474,P00161,2025-02-04,"Es regular, nada del otro mundo.",3
+W00420,C07769,P00541,2025-10-26,"Excelente producto, superó mis expectativas.",5
+W00421,C08837,P00938,2025-01-28,"Es regular, nada del otro mundo.",3
+W00422,C00489,P00042,2025-07-15,"Llegó en el tiempo estimado, OK.",3
+W00423,C03289,P00743,2025-02-12,"El envío tardó demasiado y llegó dañado.",1
+W00424,C01636,P00646,2025-04-09,"Funciona como se describe.",3
+W00425,C01167,P00935,2025-10-08,"Pésima calidad, se rompió al día siguiente.",2
+W00426,C09024,P00284,2025-08-11,"El envío tardó demasiado y llegó dañado.",1
+W00427,C06432,P00634,2025-07-14,"Funciona como se describe.",3
+W00428,C04903,P00268,2025-04-16,"El envío tardó demasiado y llegó dañado.",2
+W00429,C03693,P00422,2025-06-25,"Muy buena calidad, lo recomiendo.",4
+W00430,C04834,P00454,2025-06-10,"Llegó rápido y en perfecto estado.",4
+W00431,C07148,P00051,2025-07-03,"No es lo que esperaba, muy decepcionado.",2
+W00432,C04859,P00199,2025-12-07,"Me encantó, volveré a comprar.",5
+W00433,C04340,P00696,2025-06-22,"Me encantó, volveré a comprar.",4
+W00434,C05861,P00874,2025-10-23,"Llegó rápido y en perfecto estado.",4
+W00435,C01853,P00936,2025-02-23,"El producto está bien, cumple su función.",3
+W00436,C03910,P00825,2025-04-19,"Llegó rápido y en perfecto estado.",4
+W00437,C00160,P00671,2025-01-04,"El producto está bien, cumple su función.",3
+W00438,C01200,P00855,2025-09-22,"Excelente producto, superó mis expectativas.",4
+W00439,C00990,P00116,2025-08-02,"Pésima calidad, se rompió al día siguiente.",2
+W00440,C02270,P00540,2025-01-20,"Muy buena calidad, lo recomiendo.",4
+W00441,C03659,P00519,2025-04-19,"Pésima calidad, se rompió al día siguiente.",2
+W00442,C06131,P00854,2025-11-21,"No cumple con lo anunciado.",1
+W00443,C01991,P00228,2025-02-24,"Es regular, nada del otro mundo.",3
+W00444,C09883,P00367,2025-05-18,"Funciona como se describe.",3
+W00445,C02234,P00473,2025-07-08,"No cumple con lo anunciado.",1
+W00446,C05722,P00487,2025-12-08,"Me encantó, volveré a comprar.",5
+W00447,C03748,P00968,2025-10-17,"Muy buena calidad, lo recomiendo.",4
+W00448,C04956,P00534,2025-11-09,"No cumple con lo anunciado.",2
+W00449,C04318,P00417,2025-10-03,"No cumple con lo anunciado.",2
+W00450,C00555,P00465,2025-07-20,"El envío tardó demasiado y llegó dañado.",1
+W00451,C00201,P00575,2025-04-16,"No cumple con lo anunciado.",1
+W00452,C01228,P00790,2025-11-06,"Muy buena calidad, lo recomiendo.",5
+W00453,C06567,P00525,2025-03-19,"No cumple con lo anunciado.",2
+W00454,C08034,P00819,2025-08-02,"El producto está bien, cumple su función.",3
+W00455,C06832,P00911,2025-06-07,"Me encantó, volveré a comprar.",4
+W00456,C01148,P00619,2025-07-15,"Excelente producto, superó mis expectativas.",5
+W00457,C09985,P00417,2025-03-12,"Excelente producto, superó mis expectativas.",5
+W00458,C05134,P00071,2025-02-06,"Excelente producto, superó mis expectativas.",5
+W00459,C00070,P00076,2025-11-25,"El producto está bien, cumple su función.",3
+W00460,C05114,P00319,2025-06-06,"Llegó rápido y en perfecto estado.",4
+W00461,C03273,P00848,2025-10-17,"Me encantó, volveré a comprar.",4
+W00462,C02150,P00504,2025-05-28,"Pésima calidad, se rompió al día siguiente.",1
+W00463,C03528,P00789,2025-05-03,"Funciona como se describe.",3
+W00464,C04816,P00104,2025-08-09,"Excelente producto, superó mis expectativas.",5
+W00465,C07555,P00368,2025-01-21,"Funciona como se describe.",3
+W00466,C05495,P00211,2025-03-11,"Excelente producto, superó mis expectativas.",4
+W00467,C09527,P00960,2025-11-16,"Excelente producto, superó mis expectativas.",4
+W00468,C08012,P00185,2025-10-26,"Llegó en el tiempo estimado, OK.",3
+W00469,C08275,P00028,2025-04-05,"No es lo que esperaba, muy decepcionado.",1
+W00470,C01923,P00177,2025-12-03,"Me encantó, volveré a comprar.",4
+W00471,C02786,P00629,2025-11-15,"Excelente producto, superó mis expectativas.",5
+W00472,C07843,P00258,2025-07-10,"Muy buena calidad, lo recomiendo.",5
+W00473,C09041,P00653,2025-05-26,"No es lo que esperaba, muy decepcionado.",2
+W00474,C00680,P00751,2025-07-10,"Muy buena calidad, lo recomiendo.",5
+W00475,C06260,P00707,2025-07-14,"Llegó en el tiempo estimado, OK.",3
+W00476,C01140,P00129,2025-10-05,"El envío tardó demasiado y llegó dañado.",2
+W00477,C00786,P00013,2025-02-07,"Llegó en el tiempo estimado, OK.",3
+W00478,C03837,P00534,2025-06-28,"No cumple con lo anunciado.",1
+W00479,C00465,P00919,2025-02-26,"Muy buena calidad, lo recomiendo.",4
+W00480,C06261,P00437,2025-05-08,"Funciona como se describe.",3
+W00481,C04269,P00656,2025-11-17,"Llegó rápido y en perfecto estado.",4
+W00482,C08435,P00380,2025-04-04,"Muy buena calidad, lo recomiendo.",5
+W00483,C05248,P00446,2025-03-12,"Es regular, nada del otro mundo.",3
+W00484,C05101,P00858,2025-09-08,"Pésima calidad, se rompió al día siguiente.",2
+W00485,C08154,P00174,2025-12-28,"Excelente producto, superó mis expectativas.",4
+W00486,C07585,P00961,2025-01-12,"Pésima calidad, se rompió al día siguiente.",1
+W00487,C09435,P00588,2025-01-11,"El envío tardó demasiado y llegó dañado.",2
+W00488,C01282,P00251,2025-12-26,"No cumple con lo anunciado.",1
+W00489,C09513,P00748,2025-06-16,"No es lo que esperaba, muy decepcionado.",1
+W00490,C02147,P00646,2025-10-08,"No cumple con lo anunciado.",1
+W00491,C07970,P00334,2025-12-08,"No es lo que esperaba, muy decepcionado.",2
+W00492,C09589,P00610,2025-09-07,"Muy buena calidad, lo recomiendo.",4
+W00493,C08128,P00760,2025-03-13,"No cumple con lo anunciado.",2
+W00494,C03440,P00773,2025-09-11,"Muy buena calidad, lo recomiendo.",5
+W00495,C04045,P00444,2025-07-18,"Llegó en el tiempo estimado, OK.",3
+W00496,C07595,P00837,2025-08-13,"Pésima calidad, se rompió al día siguiente.",1
+W00497,C01919,P00665,2025-12-05,"Pésima calidad, se rompió al día siguiente.",1
+W00498,C02654,P00097,2025-10-12,"Llegó en el tiempo estimado, OK.",3
+W00499,C00324,P00985,2025-09-26,"Me encantó, volveré a comprar.",5
+W00500,C00675,P00892,2025-08-27,"Es regular, nada del otro mundo.",3
+
